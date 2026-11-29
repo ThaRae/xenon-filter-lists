@@ -2,8 +2,8 @@
 ! Source: https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt
 ! Homepage: https://github.com/AdguardTeam/AdguardFilters#adguard-filters
 ! License: GPL-3.0 (https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-11-28 14:15 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 55862 of 56713 upstream filters, as 56343 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-11-29 14:19 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 55863 of 56714 upstream filters, as 56344 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||adfractal.com^$all
@@ -28087,7 +28087,7 @@ asilmedia.org##.site-wrap:style(margin-top: 0 !important;)
 ||yangi-kinolar.ru/*/pc.gif
 ||yangi-kinolar.ru/vast/*.xml
 asilmedia.org###banner
-cobephim.wiki##.sspp-area
+cobephim.art##.sspp-area
 motchille.ws##+js(set-constant, HTMLAnchorElement.prototype.click, noopFunc)
 motchille.ws##div.fixed.inset-0
 damconuong.uno##+js(no-window-open-if, _blank)
@@ -31843,6 +31843,7 @@ $subdocument,3p,domain=love4u.net
 $image,3p,domain=vipbox1.org
 @@||googleapis.com^$image,3p,domain=vipbox1.org
 ||linksconsole.com/ad-system/
+polybuzz.ai##.role-list > div:has(> .flow-card > .ad-wrap)
 luciferdonghua.in###sidebar > .widget_text > .custom-html-widget
 functioncube.com##tbody > tr > td > div[style]:has(> script + ins.adsbygoogle)
 sheepesports.com##a[href="https://polymarket.com"]
