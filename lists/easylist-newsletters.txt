@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-11-29 14:19 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6098 of 6098 upstream filters, as 6097 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-11-30 16:59 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6105 of 6105 upstream filters, as 6104 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -1651,6 +1651,7 @@ metalsucks.net###ms-newsletter-3
 consumerreports.org###mtExitModalPopup
 hevodata.com###multi-type-downloadable-resource-exit-intent-backdrop
 upolitics.com,usports.org,utrips.com###myNewsModal
+aboutamazon.com###myNewsletterContainer
 visualistan.com###na-wrapper
 nationalgeographic.com###natgeo-marketing-inline-email-footer-frame1-module2
 nascar.ca###ndms-newsletter_widget
@@ -1754,6 +1755,7 @@ kyivindependent.com###popup-banner-subscription-store
 inhope.org###popup-home
 getvitaminlab.com###popup-mask
 timeout.com###popup-newsletter
+emarketer.com###popup-with-sfdc-iframe-wrapper
 peoplesworld.org###popupModal
 vax-before-travel.com###popupSurvey_background
 vax-before-travel.com###popupSurvey_wrapper
@@ -1832,6 +1834,7 @@ bamsmackpow.com,gamesided.com,gojoebruin.com###sub-footer
 spectator.com.au,theroar.com.au###subForm
 soundandvision.com###sub_pop
 dynomight.net###submitForm
+theretailbulletin.com###subs-banner-wrap
 screendaily.com###subs-ribbon
 beforeitsnews.com,celebrity.red,codastory.com,dailygood.org,databricks.com,evero.com,fjolt.com,homeofdirectcommerce.com,knowledge.wharton.upenn.edu,marineelectronics.com,swimswam.com,technostall.com,u.today###subscribe
 behaviouralinvestment.com###subscribe-blog
@@ -1845,6 +1848,7 @@ usrtk.org###subscribe-modal
 thefabricator.com###subscribe-pop-wrapper
 crisisgroup.org,every.to###subscribe-popup
 californiawaterblog.com###subscribe-submit
+theretailbulletin.com###subscribe-teaser
 githubstatus.com###subscribe-to-newsletter
 intomore.com###subscribe-wide-side
 fivebooks.com###subscribeButton
@@ -4064,6 +4068,7 @@ digg.com##[data-cy="namespace-home-newsletter"]
 nationalpost.com##[data-evt-val*="author_newsletter"]
 psyche.co##[data-ga-view-prompt="psyche_cta_pop_up_subscribe"]
 nytimes.com##[data-gtm-element="newsletter_loaf_form"]
+health.clevelandclinic.org##[data-identity="subscription-card"]
 wsj.com##[data-inset_type="newsletterinset"]
 insideottawavalley.com##[data-lpos="headlines-newsletter"]
 theringer.com##[data-module="newsletter"]
@@ -4609,6 +4614,8 @@ foreignaffairs.com##.newsletter-backdrop
 foreignaffairs.com##body,html:style(overflow: auto !important; position: initial !important;)
 newrepublic.com##.blink-sdk-widget-container
 newrepublic.com##html:style(overflow: auto !important)
+aboutamazon.com###notifications-banner
+aboutamazon.com###notifications-banner-wrapper:style(height:0 !important)
 publish0x.com###registerPopup
 publish0x.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 brighteon.com##.overlay
