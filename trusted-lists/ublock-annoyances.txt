@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/annoyances.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-11-30 16:59 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 3368 of 3422 upstream filters, as 3365 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-01 23:56 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 3367 of 3421 upstream filters, as 3364 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ilovevaldinon.it##+js(acs, document.oncontextmenu)
@@ -3346,19 +3346,18 @@ dejure.org##+js(remove-cookie, adblock_counter)
 readcomicsonline.lol##+js(nano-stb, e=>e-1)
 t3.chat##+js(nostif, .abort();, 1000)
 parsatv.com##+js(rmnt, script, .offsetHeight)
-firestream.to##+js(set, console.clear, trueFunc)
-firestream.to##+js(set, console.table, trueFunc)
-firestream.to##+js(set, console.log, trueFunc)
 investidor10.com.br##+js(trusted-set-local-storage-item, guest_user_banner_aon_closed, $now$)
 snowcrows.com##+js(rmnt, script, .onerror)
 dokkandb.com##+js(trusted-set-local-storage-item, adBlockPromptDismissedAt, $now$)
 streamdumpling.cyou,flixdrop.cyou##+js(trusted-click-element, button#b, '', 1750)
 flixdrop.cyou##+js(rmnt, script, location.pathname, includes, hv=)
 alensat.com##+js(aeld, contextmenu, preventDefault)
-firestream.site##+js(set, console.clear, trueFunc)
-firestream.site##+js(set, console.log, trueFunc)
-firestream.site##+js(set, console.table, trueFunc)
+firestream.to,firestream.site##+js(set, console.clear, trueFunc)
+firestream.to,firestream.site##+js(set, console.log, trueFunc)
+firestream.to,firestream.site##+js(set, console.table, trueFunc)
 firestream.site##+js(aeld, keydown, ||_0x)
+||frstream.life/assets/js/*.min.js|$script,1p
+frstream.life##+js(aeld, contextmenu)
 ||thehindu.com/assets/deferred.min.js
 tvivu.com##+js(nostif, .adsbygoogle?.loaded)
 perlentaucher.de##+js(set, adblockerIsEnabled, false)
