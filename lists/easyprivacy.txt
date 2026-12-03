@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-01 23:56 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 56883 of 56887 upstream filters, as 56879 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-03 05:06 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 56902 of 56906 upstream filters, as 56898 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 &&sub19=undefined&sub20=undefined
@@ -677,6 +677,7 @@
 /CofinaHits.js
 /cogi-etracker.js
 /cohesion-latest.min.js
+/cohesion-tpo.min.js
 /cohesion/xs2.html
 /coinhive.min.js
 /coinimp-cache/*
@@ -6032,6 +6033,7 @@ omni.soundestlink.com$image
 ||siteapps.com^$third-party
 ||sitebro.com^$third-party
 ||sitebro.net^$third-party
+||sitebuilderanalytics.com^$third-party
 ||sitecompass.com^$third-party
 ||siteimprove.com^$third-party
 ||siteimproveanalytics.com^$third-party
@@ -6830,6 +6832,7 @@ omni.soundestlink.com$image
 ||allthelogs.com^
 ||alltypo.com^
 ||alluringbucket.com^
+||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
 ||alohamiles.com^
@@ -6988,6 +6991,7 @@ omni.soundestlink.com$image
 ||biocatalysts.net^
 ||biologylog.com^
 ||biotechnologysciences.com^
+||birdskeeper.com^
 ||birthdaybelief.com^
 ||biscuitbox.net^
 ||biztoolsbrief.com^
@@ -7026,6 +7030,7 @@ omni.soundestlink.com$image
 ||boldbars.com^
 ||bonuscomplex.com^
 ||bookbeef.com^
+||bookroadtest.com^
 ||boomboomcloud.com^
 ||boostbehavior.com^
 ||boredcrown.com^
@@ -7209,6 +7214,7 @@ omni.soundestlink.com$image
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
+||coachingalerts.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -7799,6 +7805,7 @@ omni.soundestlink.com$image
 ||gracefulmilk.com^
 ||grainmass.com^
 ||gramcaptain.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||grandkingdom.com^
 ||granlite.com^
@@ -9612,6 +9619,7 @@ omni.soundestlink.com$image
 ||succeedscene.com^$domain=theguardian.com
 ||surfer.com/.api/admiral
 ||thespun.com/.api/admiral
+||unifybots.com^$domain=tweaktown.com
 ||actirinius.com^$third-party
 ||aimtell.com^$third-party
 ||alertme.news^$third-party
@@ -11037,6 +11045,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||app.octaneai.com/get_analytics_engine/
 ||app.opmnstr.com/v2/geolocate/
 ||app.optibase.io^
+||app.overcentric.com/api/events
 ||app.partnerboost.com/brand/track.2.0.min.js
 ||app.pendo.io/data/$image
 ||app.planhat.com/analytics/plantrack.min.js
@@ -11186,6 +11195,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beacon.sojern.com^
 ||beacon.viafoura.io^
 ||beacon.webpresence.work^
+||beacons-wbd.mediamelon.com^
 ||beacons.mediamelon.com^
 ||beam.mjhlifesciences.com^
 ||beamanalytics.b-cdn.net^
@@ -11303,12 +11313,15 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.dfsdk.com^
 ||cdn.drda.io/scripts/analytics/
 ||cdn.fonts.net/t/1.css?
+||cdn.gff.network/rum.js
 ||cdn.lr-hv-in.com/logger.min.js
 ||cdn.ltba.io^
 ||cdn.one.store/xdomain_cookie.html
 ||cdn.polarbyte.com^
 ||cdn.prod.euid.eu^
 ||cdn.ravm.tv^
+||cdn.rvohealth.com/cohesion/
+||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.seonintelligence.com^
 ||cdn.signalfx.com/o11y-gdi-rum/
 ||cdn.skypack.dev/uuid
@@ -11529,6 +11542,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||convertkit.com^*/visit
 ||cookie-guard-erdee.ey.r.appspot.com^
 ||cookiechimp.com/api/v1/visitors
+||cookies-data.onetrust.io/cfw/cmp/v1/session
 ||cookies.livepartners.com^
 ||cookiex.ngd.yahoo.com^
 ||copyrightcontent.org/e/
@@ -12541,6 +12555,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||native-ads-events-api2.c4s-rd.services^
 ||navattic.com/api/events/
 ||naver.net/wcslog.js
+||navi.rvohealth.com/rum?
 ||navlink.com/__utmala.js
 ||nbcudigitaladops.com/hosted/housepix.gif
 ||nbcudigitaladops.com/hosted/util/geo_data.js
@@ -13113,6 +13128,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sitebooster.com/sb/wix/p?$third-party
 ||sitecorecloud.io/v1/events/
 ||sitefinity.com/collect/
+||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php
 ||sitescdn.net/ytag/ytag.min.js
 ||skeepers.io/data/collect
 ||skypack.dev/@amplitude/
@@ -15697,6 +15713,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assemblymag.com/4f8s/
 ||asset.d5techs.com/script/track.min.js
 ||asset.d5techs.com/script/utm.min.js
+||assets.alicdn.com/g/awsc/fireyejs/$script,domain=chat.qwen.ai
 ||assets.aliexpress-media.com/g/AWSC/*/collina.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/AWSC/*/fireyejs.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/awsc/webumid/
@@ -18220,6 +18237,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 birdsandblooms.com,familyhandyman.com,rd.com,thefashionspot.com,thehealthy.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+tweaktown.com##+js(acis, decodeURI, QS02)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
 247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
 10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,hollywoodreporter.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,nbcsports.com,news.com.au,newscentermaine.com,newswest9.com,nj.com,nydailynews.com,oregonlive.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,weather.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
@@ -55149,6 +55167,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||sat.sanoma.fi^
 ||sliponline.nl/tracker/
 ||sst.babypark.nl^
+||sst.koelewijn.nl^
 ||sst.vrijopnaam.nl^
 ||statistiek.rijksoverheid.nl^
 ||stats.fd.nl^

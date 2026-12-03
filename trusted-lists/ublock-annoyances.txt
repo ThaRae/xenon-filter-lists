@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/annoyances.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-01 23:56 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 3367 of 3421 upstream filters, as 3364 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-03 05:06 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 3370 of 3424 upstream filters, as 3367 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ilovevaldinon.it##+js(acs, document.oncontextmenu)
@@ -3370,3 +3370,6 @@ liddread.com##*:style(-webkit-touch-callout: default !important; -webkit-user-se
 ||cinevid.sbs/protect.js
 way2movies.vip##+js(aeld, /contextmenu|keydown/, preventDefault)
 way2movies.vip##+js(nostif, 'ie,250')
+webtoons.com###_dimForPopup
+webtoons.com##.ly_wrap
+webtoons.com##body:style(overflow:auto !important)
