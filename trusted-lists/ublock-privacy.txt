@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/privacy.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-04 06:00 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 1553 of 1834 upstream filters, as 1702 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-05 14:25 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 1554 of 1835 upstream filters, as 1703 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||google-analytics.com/analytics.js$script,xhr,redirect=google-analytics_analytics.js:5
@@ -1644,6 +1644,9 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
 ||9news.com/*?v=*-*-*-*-$1p,script
 ||kiiitv.com/*?v=*-*-*-*-$1p,script
 ||analytics.aryplus.tv^
+||merkur.de/fdn/bootstrap/$script,1p
+||merkur.de/bi/doop/
+||nuvorel.top/__sr_live/beat
 /edgemesh.*.js$script,domain=~edgemesh.com|~edgeno.de
 ||safelinkconverter.com^$script,3p
 /adsensebase.js$script
@@ -1706,5 +1709,3 @@ xhamster.com##+js(no-fetch-if, /hpyjmp|marzaent/)
 cnn.com,play.discoveryplus.com,play.hbomax.com##+js(no-xhr-if, brightline.tv)
 cnn.com,play.discoveryplus.com,play.hbomax.com##+js(no-fetch-if, litix.io)
 m.economictimes.com##+js(nosiif, _grx)
-||merkur.de/fdn/bootstrap/$script,1p
-||merkur.de/bi/doop/

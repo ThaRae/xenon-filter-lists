@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-04 06:00 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6106 of 6106 upstream filters, as 6105 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-05 14:25 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6114 of 6114 upstream filters, as 6113 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -1525,6 +1525,7 @@ newser.com###divNewserInYourInboxM
 drive.com.au###drive-subscribe-newsletter
 stlpr.org###dynamic-ask
 eco-business.com###eb-bottom-banner
+flaviocopes.com###ebook-cta
 diet.mayoclinic.org###elementForNewsletter
 hiresaudiocentral.com###elementor-popup-modal-40
 pythonguides.com###elementor-popup-modal-60506
@@ -2370,6 +2371,7 @@ ticketnews.com##.categories-widget.sidebar-widget
 neowin.net##.category-bar
 clinicaltrialsarena.com,cranestodaymagazine.com,faithwire.com,hoistmagazine.com,just-food.com,naval-technology.com,railway-technology.com,retail-insight-network.com,ttjonline.com,verdict.co.uk##.catfish
 boxlifemagazine.com,crazyforcrust.com,easypeasyfoodie.com,thetinylife.com##.cb-box__wrapper-center_modal
+cryptobriefing.com##.cb-nl-inline
 mygermanyvacation.com##.cb-ready
 community.firstinspires.org##.cblog-prefooter
 newsline.ccc.govt.nz##.ccc__newsline__models__newslinenewslettersignupcontentblock
@@ -2496,6 +2498,7 @@ redlandsdailyfacts.com##.dfm-sidebar-top-flex-container
 prospectmagazine.co.uk##.dfp-slot-2
 habr.com##.digest-subscription
 deliciousmagazine.co.uk##.digital-download-wrapper
+newser.com##.divNewsletterPromoRightContainer
 floridianpress.com##.diverse-subscribe
 dailykos.com##.dk-action-embed
 sourceforge.net##.dlp_newsletter_subscribe
@@ -2578,7 +2581,7 @@ mirror.co.uk##.email__toaster-component
 stgeorgeutah.com##.email_popup
 staradvertiser.com##.emailbox
 cartercenter.org##.emailrightcol
-hillelwayne.com,mylesmarino.com##.embeddable-buttondown-form
+dbreunig.com,hillelwayne.com,mylesmarino.com##.embeddable-buttondown-form
 lmtribune.com##.emphasis-h2
 butternutbakeryblog.com##.end-wrap
 newmexicomagazine.org##.enews
@@ -3046,6 +3049,7 @@ chaser.com.au,findingtheuniverse.com,levittownnow.com,serenabakessimplyfromscrat
 pymnts.com##.ml-subscribe-form-5774674
 thebestcakerecipes.com##.ml-vertical-align-center
 lizzomusic.com##.mlform
+military.com##.mlt-newsletter-v2
 military.com##.mlt-sidebar-widget--large
 thestreet.com##.mm-navigation--multiple-menus
 autonocion.com##.mn-nl
@@ -3394,6 +3398,7 @@ lemonstripes.com,rairfoundation.com##.popupally-overlay-gfcr-1
 fsf.org##.portlet-static-supporter
 influxdata.com##.pos-signup-bg
 bicycleretailer.com##.post-article-signup
+flaviocopes.com##.post-banner
 themarshallproject.org##.post-footer-subscribe-promo
 thebrokebackpacker.com##.post-form-cta
 tasteofhome.com##.post-nl-promo
@@ -3484,6 +3489,7 @@ pymnts.com##.sailthru-nl-signup
 sallysbakingaddiction.com##.savetherecipe
 ahchealthenews.com##.savicom-subscribe-widget
 thebudgetsavvybride.com##.savvy-target
+supercarblondie.com##.sb-nl
 maginative.com##.sb-subscribe
 idropnews.com##.sb3
 complex.com##.sc-2ff98d60-0
@@ -3901,6 +3907,8 @@ wateronline.com##.vm-hello-bar
 wateronline.com##.vm-newsletter-signup-bait
 wateronline.com##.vm-newsletterbribe
 biblegateway.com##.votd-subscribe-form
+vectorwire.ai##.vw-article-subscribe
+vectorwire.ai##.vw-footer-sub
 elpais.com##.w-cta.w
 inferless.com##.w-form
 railmarket.com##.w-md-100
