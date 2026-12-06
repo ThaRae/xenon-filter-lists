@@ -2,8 +2,8 @@
 ! Source: https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt
 ! Homepage: https://github.com/AdguardTeam/AdguardFilters#adguard-filters
 ! License: GPL-3.0 (https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-05 14:25 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 56293 of 57143 upstream filters, as 56775 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-06 14:28 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 56296 of 57146 upstream filters, as 56778 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||rugosaaidman.click^
@@ -15182,6 +15182,9 @@ hwcooling.net#@#.advertisement-banner
 hwcooling.net##+js(abort-current-script, document.getElementById, adsbygoogle)
 knshow.com##+js(remove-node-text, script, abwall)
 peeplayer.com##+js(abort-current-script, __psAb, __psAb)
+||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,redirect=noop.js,domain=zeta-ai.io
+||tpc.googlesyndication.com/sodar/sodar2.js$xhr,redirect=noop.js,domain=zeta-ai.io,script
+zeta-ai.io##+js(set-constant, googletag._loaded_, true)
 zeta-ai.io##+js(prevent-fetch, tpc.googlesyndication.com/sodar/sodar2.js)
 f4splay.vip##+js(prevent-fetch, pagead2.googlesyndication.com)
 pzonehd.com##+js(prevent-fetch, /poweredby\.jads\.co|cdn\.tsyndicate\.com/)
