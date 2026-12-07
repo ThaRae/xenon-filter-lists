@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-06 14:28 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 56949 of 56953 upstream filters, as 56944 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-07 17:06 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 56955 of 56959 upstream filters, as 56950 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 &&sub19=undefined&sub20=undefined
@@ -6964,6 +6964,7 @@ omni.soundestlink.com$image
 ||beelinecolor.com^
 ||beewhispering.com^
 ||beginnerpancake.com^
+||begoniaflora.com^
 ||beholdthyson.com^
 ||benchlamp.com^
 ||benefitboys.com^
@@ -7495,6 +7496,7 @@ omni.soundestlink.com$image
 ||drydrum.com^
 ||dryerwasher.com^
 ||dualping.com^
+||duckshelf.com^
 ||duetcode.com^
 ||dusthorses.com^
 ||dustydime.com^
@@ -7509,6 +7511,7 @@ omni.soundestlink.com$image
 ||earthyfarm.com^
 ||eastcapelots.com^
 ||eastpalms.com^
+||eaststanders.com^
 ||easysecurity.net^
 ||easysyncnews.com^
 ||eatablesquare.com^
@@ -7526,11 +7529,13 @@ omni.soundestlink.com$image
 ||effulgenttempest.com^
 ||eggexperts.com^
 ||eggrecipe.com^
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||elasticchange.com^
 ||elderlytown.com^
 ||elegantboulevard.com^
+||elitealb.com^
 ||elusivebreeze.com^
 ||elusivecascade.com^
 ||embellishedmeadow.com^
@@ -13476,6 +13481,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||terabox.fun/api/getsyscfg?*web_share_ads_adsterra_config
 ||terrific.live/shopify-analytics-sdk.min.js
 ||test.takedwn.ws^
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||the-group.net/aether/
 ||themesltd.com/online-users-counter/$third-party

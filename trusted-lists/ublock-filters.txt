@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/filters.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-06 14:28 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 22787 of 23389 upstream filters, as 24256 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-07 17:06 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 22708 of 23308 upstream filters, as 24170 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 *_ad_$media,domain=youtube.com,3p
@@ -6280,6 +6280,7 @@ play.xpass.top##+js(acs, document.createElement, document.head||)
 ||maple-grid.quartz-meadow-cdn-*.workers.dev^
 ||ember-relay.quartz-meadow-cdn-79.workers.dev^
 ||tidal-fern.quartz-meadow-cdn-79.workers.dev^
+||tidal-fern.nova-echo-cdn-34.workers.dev^
 /\/t\/[0-9]{3}\/[0-9]{3}\/a[0-9]{4,9}\.js$/$script
 /\.cloudfront\.net\/\?[a-z]{3,5}=\d{6,7}$/$script,xhr,match-case
 /sw.js?puid=$script,1p
@@ -7719,9 +7720,10 @@ divinedaolibrary.com,jaysbrickblog.com,mp1st.com,oricon.co.jp,uranai.nosv.org,ya
 oricon.co.jp##+js(rmnt, script, /\(async\(\)=>\{try\{(const|var)/)
 chloeting.com##+js(prevent-innerHTML, script, html-load.com)
 9gag.com,adrenaline.com.br,and-more.co,animalia.bio,astro-seek.com,augustacrime.com,autofrage.net,automobile-catalog.com,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,businessua.com,calculatorsoup.com,canuckaudiomart.com,chloeting.com,collinsdictionary.com,computerfrage.net,convertcase.net,costcoinsider.com,crosswordsolver.com,culturequizz.com,daily.co.jp,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,dnevnik.hr,doviz.com,egitim.net.tr,elnacional.cat,eponuda.com,euronews.com,exceljet.net,fandom.com,finanzfrage.net,football-ukraine.com,fossbytes.com,freemcserver.net,game8.jp,gamebanana.com,gamewith.jp,gerbeaud.com,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,greenwichmeantime.com,gutefrage.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,higherorlowergame.com,hk01.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,index.hr,infinityfree.com,inverse.com,itavisen.no,km77.com,kreuzwortraetsel.de,kurashiru.com,latlong.net,ldoceonline.com,leckerschmecker.me,lejdd.fr,lettersolver.com,liveandletsfly.com,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,moin.de,motorbikecatalog.com,motorradfrage.net,motscroises.fr,mrexcel.com,myinstants.com,namemc.com,natalie.mu,nemzetisport.hu,neoseeker.com,netflixlife.com,newatlas.com,nextchessmove.com,nikkansports.com,nouvelobs.com,oeffnungszeitenbuch.de,omnicalculator.com,onlineradiobox.com,onemileatatime.com,optionsprofitcalculator.com,oraridiapertura24.it,oricon.co.jp,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,picrew.me,pinterpoin.com,pons.com,popdaily.com.tw,reisefrage.net,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,singjupost.com,skinmc.net,slideshare.net,sms24.me,songfacts.com,sourceforge.net,sportlerfrage.net,the-crossword-solver.com,thefirearmblog.com,thelayoff.com,thetorquereport.com,thetruthaboutcars.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,upgradedhome.com,urbandictionary.com,urldecoder.org,usaudiomart.com,watchdocumentaries.com,weatherzone.com.au,welt.de,willyweather.*,winfuture.de,winteriscoming.net,word-grabber.com,wordfinderx.com,wordshake.com,worldjournal.com,woxikon.de,wykop.pl,zekamashi.net##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
-9gag.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,index.hr,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,reverso.net,satkurier.pl,scribd.com,sms24.me,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
+9gag.com,akinator.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,index.hr,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,reverso.net,satkurier.pl,scribd.com,sms24.me,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
 akinator.com##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, `json:"setTimeout((()=>{if(!location.pathname.startsWith('/game'))return;const t=document.getElementById('question-label');t&&(window.animation=lottie.loadAnimation({container:t,renderer:'svg',loop:!0,autoplay:!1,path:'/assets/animationsLottielab/gameDots.json'}))}),1e3);"`, condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
 akinator.com##+js(set, __cfRLUnblockHandlers, true)
+akinator.com##+js(rpnt, script, let sid;, 'window.animation=window.animation||lottie.loadAnimation({container:document.getElementById("question-label"),renderer:"svg",loop:!0,autoplay:!1,path:"\/assets\/animationsLottielab\/gameDots.json"});let sid;')
 huffpost.com##+js(set, disableAdShield, true)
 bloxd.io,minecraftskins.com,murlok.io,neopets.com##+js(noeval-if, page-kit.io)
 wikily.gg##+js(rmnt, script, nowprocket, excludes, self.__next)
@@ -7750,7 +7752,7 @@ buchstaben.com,nemzetisport.hu##+js(rmnt, script, () => eval)
 9gag.com,adrenaline.com.br,automobile-catalog.com,calculatorsoup.com,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,game8.jp,gerbeaud.com,gutefrage.net,latlong.net,motorbikecatalog.com,myinstants.com,namemc.com,nikkansports.com,onemileatatime.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,satkurier.pl,thetorquereport.com,urbandictionary.com,welt.de,wordshake.com,wykop.pl##+js(rmnt, script, '/:\[?window,/')
 mamastar.jp##+js(rmnt, script, : window\,)
 km77.com##+js(rmnt, script, await new Promise)
-km77.com,onlineradiobox.com,timeful.app,willyweather.*##+js(rmnt, script, &&window\,)
+akinator.com,km77.com,onlineradiobox.com,timeful.app,willyweather.*##+js(rmnt, script, &&window\,)
 automobile-catalog.com,hna.de,index.hr,motorbikecatalog.com,skinmc.net##+js(rmnt, script, \,window])
 9gag.com,1000rr.net,animalia.bio,daveockop.com,doviz.com,looopings.nl,pakkotoisto.com,worldjournal.com##+js(rmnt, script, void 0||window\,)
 greenwichmeantime.com,higherorlowergame.com,mamastar.jp##+js(rmnt, script, void 0 || window\,)
@@ -10831,7 +10833,7 @@ elvocero.com##+js(acs, __tnt, compatibility)
 dirtyfox.net##+js(aopr, decodeURI)
 booru.eu,borwap.xxx,foxtube.com,hd-xxx.me,javembed.*,kissanime.*,longporn.xyz,matureworld.ws,sexy-games.*,xvideos.name,xxx-videos.org,xxxputas.net,youpornfm.com,maxtubeporn.net##+js(nowoif)
 freexxxvideos.pro,nude-teen-18.com##+js(aopr, document.dispatchEvent)
-123strippoker.com,babepedia.com,boobieblog.com,borwap.xxx,gamesofdesire.com,hd-xxx.me,hentaipins.com,longporn.xyz,pornhd720p.com,sikwap.xyz,super-games.cz,xxx-videos.org,xxxputas.net##+js(aopr, loadTool)
+123strippoker.com,babepedia.com,boobieblog.com,borwap.xxx,gamesofdesire.com,hd-xxx.me,hentaipins.com,longporn.xyz,sikwap.xyz,super-games.cz,xxx-videos.org,xxxputas.net##+js(aopr, loadTool)
 blackpornhq.com,xsexpics.com,wannafreeporn.com##+js(aeld, , pop)
 soyoungteens.com##+js(aeld, getexoloader)
 hentaipins.com##+js(acs, pop_init)
@@ -10859,7 +10861,7 @@ dirtyship.com##+js(acs, onload)
 hotscopes.*##+js(aopw, puShown)
 hotscopes.*##+js(nowoif)
 hotscopes.*##.ml-auto.navbar-nav
-afrodity.sk,brato.bg,cotannualconference.org.uk,couponsuniverse.com,cycraracing.com,dahh.net,dlhe-videa.sk,elmalajeno.com,extreme-board.com,free-famous-toons.com,istanbulescortnetworks.com,ok-th.com,payt.com,podkontrola.pl,redtubemov.com,shtab.su,spiritword.net##+js(acs, document.createElement, 'script')
+afrodity.sk,brato.bg,cotannualconference.org.uk,couponsuniverse.com,cycraracing.com,dlhe-videa.sk,extreme-board.com,free-famous-toons.com,ok-th.com,payt.com,podkontrola.pl,redtubemov.com,shtab.su,spiritword.net##+js(acs, document.createElement, 'script')
 @@||onlinefetishporn.cc^$ghide
 @@||streamextreme.cc^$ghide
 shegotass.info##+js(aopr, popunder)
@@ -10887,7 +10889,6 @@ javbest.xyz##.adsvideo
 javrave.club,javraveclub.com##.leader_banner
 kingcomix.com##[href^="//"][rel="nofollow norefferer noopener"]
 longporn.xyz##[href="http://toplivesexcams.net"]
-movies18.net##[href*="/go/"]
 nude-teen-18.com##.cht6
 nude-teen-18.com##.rtrrtrlight-in-2
 pornvideoq.com###playerOverlay
@@ -10921,14 +10922,11 @@ roshy.tv##.shortcode_widget
 @@||jsdelivr.net^$script,3p,domain=xxxfiles.com
 @@||unpkg.com^$script,3p,domain=xxxfiles.com
 @@||zencdn.net^$script,3p,domain=xxxfiles.com
-*$script,domain=hoporno.net,3p
-@@||googleapis.com^$script,domain=hoporno.net,3p
 /istripper*$image,domain=hentaipins.com
 /popup/exo-ads.$frame,1p
 /xxx.js|$script,1p
 ||brazz-girls.com/chaturbate/
 ||brazz-girls.com/scripts/yall.*.js
-||elitepaysites.com/photos/*.gif$image
 ||ezjav.com/p.js
 ||fapfappy.com/*.php$script,1p
 ||freepornxxxhd.com^*/exopop.js
@@ -10942,7 +10940,6 @@ roshy.tv##.shortcode_widget
 ||mixxporn.com/b1.php
 ||pornhex.com/nb/
 ||pornofaps.com/frosty-bread-04ce/
-||seed69.com/wp-content/uploads/*.gif$image
 ||sexyaporno.com/chat_$script
 ||tb.fuckandcdn.com/tbstatic*/tryboobs/compiled/script.
 ||thecartoonporntube.com/*.gif$image
@@ -11111,7 +11108,7 @@ getsexgames.com##.menuPointPic
 hd-pornos.*##.vjs-overlayed
 hd-pornos.*###spezial_column
 hd-pornos.*##div[id="wrapper_content"] > aside
-*$script,1p,domain=~kat.ai|~kat.pink|~kat.computer|~kat.am|~kat.at|~kat.directory|~kat.rip|~kat.software|~kat.studio|~kickass.codes|~kickass.website|kat.ai|kat.am|kat.app|kat.at|kat.biz|kat.br|kat.cc|kat.club|kat.co|kat.co.uk|kat.com|kat.com.br|kat.com.tr|kat.computer|kat.de|kat.directory|kat.es|kat.fr|kat.fun|kat.in|kat.info|kat.io|kat.it|kat.live|kat.me|kat.mn|kat.net|kat.nl|kat.online|kat.org|kat.pink|kat.pl|kat.pro|kat.rip|kat.ru|kat.site|kat.software|kat.studio|kat.to|kat.top|kat.tv|kat.uk|kat.us|kat.ws|kat.xyz|katbay.app|katbay.biz|katbay.br|katbay.cc|katbay.club|katbay.co|katbay.co.uk|katbay.com|katbay.com.br|katbay.com.tr|katbay.de|katbay.es|katbay.fr|katbay.in|katbay.info|katbay.io|katbay.it|katbay.live|katbay.me|katbay.net|katbay.nl|katbay.online|katbay.org|katbay.pl|katbay.pro|katbay.ru|katbay.site|katbay.to|katbay.top|katbay.tv|katbay.uk|katbay.us|katbay.ws|katbay.xyz|kickass.app|kickass.biz|kickass.br|kickass.cc|kickass.cd|kickass.club|kickass.co|kickass.co.uk|kickass.codes|kickass.com|kickass.com.br|kickass.com.tr|kickass.de|kickass.earth|kickass.es|kickass.fr|kickass.id|kickass.in|kickass.info|kickass.io|kickass.it|kickass.kim|kickass.live|kickass.love|kickass.me|kickass.name|kickass.net|kickass.nl|kickass.one|kickass.online|kickass.org|kickass.pl|kickass.pro|kickass.ru|kickass.site|kickass.to|kickass.top|kickass.tv|kickass.uk|kickass.us|kickass.vc|kickass.website|kickass.ws|kickass.xyz|kickasshydra.app|kickasshydra.biz|kickasshydra.br|kickasshydra.cc|kickasshydra.club|kickasshydra.co|kickasshydra.co.uk|kickasshydra.com|kickasshydra.com.br|kickasshydra.com.tr|kickasshydra.de|kickasshydra.dev|kickasshydra.es|kickasshydra.fr|kickasshydra.in|kickasshydra.info|kickasshydra.io|kickasshydra.it|kickasshydra.live|kickasshydra.me|kickasshydra.net|kickasshydra.nl|kickasshydra.online|kickasshydra.org|kickasshydra.pl|kickasshydra.pro|kickasshydra.ru|kickasshydra.site|kickasshydra.to|kickasshydra.top|kickasshydra.tv|kickasshydra.uk|kickasshydra.us|kickasshydra.ws|kickasshydra.xyz|kickasskat.app|kickasskat.biz|kickasskat.br|kickasskat.cc|kickasskat.club|kickasskat.co|kickasskat.co.uk|kickasskat.com|kickasskat.com.br|kickasskat.com.tr|kickasskat.de|kickasskat.es|kickasskat.fr|kickasskat.in|kickasskat.info|kickasskat.io|kickasskat.it|kickasskat.live|kickasskat.me|kickasskat.net|kickasskat.nl|kickasskat.online|kickasskat.org|kickasskat.pl|kickasskat.pro|kickasskat.ru|kickasskat.site|kickasskat.to|kickasskat.top|kickasskat.tv|kickasskat.uk|kickasskat.us|kickasskat.ws|kickasskat.xyz|kickass2.app|kickass2.biz|kickass2.br|kickass2.cc|kickass2.club|kickass2.co|kickass2.co.uk|kickass2.com|kickass2.com.br|kickass2.com.tr|kickass2.de|kickass2.es|kickass2.fr|kickass2.fun|kickass2.in|kickass2.info|kickass2.io|kickass2.it|kickass2.live|kickass2.me|kickass2.mobi|kickass2.net|kickass2.nl|kickass2.online|kickass2.org|kickass2.pl|kickass2.pro|kickass2.ru|kickass2.site|kickass2.space|kickass2.to|kickass2.top|kickass2.tv|kickass2.uk|kickass2.us|kickass2.website|kickass2.ws|kickass2.xyz|kickasstorrents.app|kickasstorrents.biz|kickasstorrents.br|kickasstorrents.cc|kickasstorrents.club|kickasstorrents.co|kickasstorrents.co.uk|kickasstorrents.com|kickasstorrents.com.br|kickasstorrents.com.tr|kickasstorrents.de|kickasstorrents.es|kickasstorrents.fr|kickasstorrents.fun|kickasstorrents.icu|kickasstorrents.in|kickasstorrents.info|kickasstorrents.io|kickasstorrents.it|kickasstorrents.live|kickasstorrents.me|kickasstorrents.mobi|kickasstorrents.net|kickasstorrents.nl|kickasstorrents.online|kickasstorrents.org|kickasstorrents.pl|kickasstorrents.pro|kickasstorrents.ru|kickasstorrents.site|kickasstorrents.to|kickasstorrents.top|kickasstorrents.tv|kickasstorrents.uk|kickasstorrents.us|kickasstorrents.ws|kickasstorrents.xyz|kat2.app|kat2.biz|kat2.br|kat2.cc|kat2.club|kat2.co|kat2.co.uk|kat2.com|kat2.com.br|kat2.com.tr|kat2.de|kat2.es|kat2.fr|kat2.in|kat2.info|kat2.io|kat2.it|kat2.live|kat2.me|kat2.net|kat2.nl|kat2.online|kat2.org|kat2.pl|kat2.pro|kat2.ru|kat2.site|kat2.space|kat2.to|kat2.top|kat2.tv|kat2.uk|kat2.us|kat2.website|kat2.ws|kat2.xyz|kattracker.app|kattracker.biz|kattracker.br|kattracker.cc|kattracker.club|kattracker.co|kattracker.co.uk|kattracker.com|kattracker.com.br|kattracker.com.tr|kattracker.de|kattracker.es|kattracker.fr|kattracker.in|kattracker.info|kattracker.io|kattracker.it|kattracker.live|kattracker.me|kattracker.net|kattracker.nl|kattracker.online|kattracker.org|kattracker.pl|kattracker.pro|kattracker.ru|kattracker.site|kattracker.to|kattracker.top|kattracker.tv|kattracker.uk|kattracker.us|kattracker.ws|kattracker.xyz|thekat.app|thekat.biz|thekat.br|thekat.cc|thekat.club|thekat.co|thekat.co.uk|thekat.com|thekat.com.br|thekat.com.tr|thekat.de|thekat.es|thekat.fr|thekat.in|thekat.info|thekat.io|thekat.it|thekat.live|thekat.me|thekat.net|thekat.nl|thekat.online|thekat.org|thekat.pl|thekat.pro|thekat.ru|thekat.site|thekat.to|thekat.top|thekat.tv|thekat.uk|thekat.us|thekat.ws|thekat.xyz|thekickass.app|thekickass.biz|thekickass.br|thekickass.cc|thekickass.club|thekickass.co|thekickass.co.uk|thekickass.com|thekickass.com.br|thekickass.com.tr|thekickass.de|thekickass.es|thekickass.fr|thekickass.in|thekickass.info|thekickass.io|thekickass.it|thekickass.live|thekickass.me|thekickass.net|thekickass.nl|thekickass.online|thekickass.org|thekickass.pl|thekickass.pro|thekickass.ru|thekickass.site|thekickass.to|thekickass.top|thekickass.tv|thekickass.uk|thekickass.us|thekickass.ws|thekickass.xyz|kickassz.app|kickassz.biz|kickassz.br|kickassz.cc|kickassz.club|kickassz.co|kickassz.co.uk|kickassz.com|kickassz.com.br|kickassz.com.tr|kickassz.de|kickassz.es|kickassz.fr|kickassz.in|kickassz.info|kickassz.io|kickassz.it|kickassz.live|kickassz.me|kickassz.net|kickassz.nl|kickassz.online|kickassz.org|kickassz.pl|kickassz.pro|kickassz.ru|kickassz.site|kickassz.to|kickassz.top|kickassz.tv|kickassz.uk|kickassz.us|kickassz.ws|kickassz.xyz|kickasstorrents2.app|kickasstorrents2.biz|kickasstorrents2.br|kickasstorrents2.cc|kickasstorrents2.club|kickasstorrents2.co|kickasstorrents2.co.uk|kickasstorrents2.com|kickasstorrents2.com.br|kickasstorrents2.com.tr|kickasstorrents2.de|kickasstorrents2.es|kickasstorrents2.fr|kickasstorrents2.in|kickasstorrents2.info|kickasstorrents2.io|kickasstorrents2.it|kickasstorrents2.live|kickasstorrents2.me|kickasstorrents2.net|kickasstorrents2.nl|kickasstorrents2.online|kickasstorrents2.org|kickasstorrents2.pl|kickasstorrents2.pro|kickasstorrents2.ru|kickasstorrents2.site|kickasstorrents2.to|kickasstorrents2.top|kickasstorrents2.tv|kickasstorrents2.uk|kickasstorrents2.us|kickasstorrents2.ws|kickasstorrents2.xyz|topkickass.app|topkickass.biz|topkickass.br|topkickass.cc|topkickass.club|topkickass.co|topkickass.co.uk|topkickass.com|topkickass.com.br|topkickass.com.tr|topkickass.de|topkickass.es|topkickass.fr|topkickass.in|topkickass.info|topkickass.io|topkickass.it|topkickass.live|topkickass.me|topkickass.net|topkickass.nl|topkickass.online|topkickass.org|topkickass.pl|topkickass.pro|topkickass.ru|topkickass.site|topkickass.to|topkickass.top|topkickass.tv|topkickass.uk|topkickass.us|topkickass.ws|topkickass.xyz|kickassgo.app|kickassgo.biz|kickassgo.br|kickassgo.cc|kickassgo.club|kickassgo.co|kickassgo.co.uk|kickassgo.com|kickassgo.com.br|kickassgo.com.tr|kickassgo.de|kickassgo.es|kickassgo.fr|kickassgo.in|kickassgo.info|kickassgo.io|kickassgo.it|kickassgo.live|kickassgo.me|kickassgo.net|kickassgo.nl|kickassgo.online|kickassgo.org|kickassgo.pl|kickassgo.pro|kickassgo.ru|kickassgo.site|kickassgo.to|kickassgo.top|kickassgo.tv|kickassgo.uk|kickassgo.us|kickassgo.ws|kickassgo.xyz|kkickass.app|kkickass.biz|kkickass.br|kkickass.cc|kkickass.club|kkickass.co|kkickass.co.uk|kkickass.com|kkickass.com.br|kkickass.com.tr|kkickass.de|kkickass.es|kkickass.fr|kkickass.in|kkickass.info|kkickass.io|kkickass.it|kkickass.live|kkickass.me|kkickass.net|kkickass.nl|kkickass.online|kkickass.org|kkickass.pl|kkickass.pro|kkickass.ru|kkickass.site|kkickass.to|kkickass.top|kkickass.tv|kkickass.uk|kkickass.us|kkickass.ws|kkickass.xyz|kkat.app|kkat.biz|kkat.br|kkat.cc|kkat.club|kkat.co|kkat.co.uk|kkat.com|kkat.com.br|kkat.com.tr|kkat.de|kkat.es|kkat.fr|kkat.in|kkat.info|kkat.io|kkat.it|kkat.live|kkat.me|kkat.net|kkat.nl|kkat.online|kkat.org|kkat.pl|kkat.pro|kkat.ru|kkat.site|kkat.to|kkat.top|kkat.tv|kkat.uk|kkat.us|kkat.ws|kkat.xyz|kickasst.app|kickasst.biz|kickasst.br|kickasst.cc|kickasst.club|kickasst.co|kickasst.co.uk|kickasst.com|kickasst.com.br|kickasst.com.tr|kickasst.de|kickasst.es|kickasst.fr|kickasst.in|kickasst.info|kickasst.io|kickasst.it|kickasst.live|kickasst.me|kickasst.net|kickasst.nl|kickasst.online|kickasst.org|kickasst.pl|kickasst.pro|kickasst.ru|kickasst.site|kickasst.to|kickasst.top|kickasst.tv|kickasst.uk|kickasst.us|kickasst.ws|kickasst.xyz|kick4ss.app|kick4ss.biz|kick4ss.br|kick4ss.cc|kick4ss.club|kick4ss.co|kick4ss.co.uk|kick4ss.com|kick4ss.com.br|kick4ss.com.tr|kick4ss.de|kick4ss.es|kick4ss.fr|kick4ss.in|kick4ss.info|kick4ss.io|kick4ss.it|kick4ss.live|kick4ss.me|kick4ss.net|kick4ss.nl|kick4ss.online|kick4ss.org|kick4ss.pl|kick4ss.pro|kick4ss.ru|kick4ss.site|kick4ss.to|kick4ss.top|kick4ss.tv|kick4ss.uk|kick4ss.us|kick4ss.ws|kick4ss.xyz|kickassbay.app|kickassbay.biz|kickassbay.br|kickassbay.cc|kickassbay.club|kickassbay.co|kickassbay.co.uk|kickassbay.com|kickassbay.com.br|kickassbay.com.tr|kickassbay.de|kickassbay.es|kickassbay.fr|kickassbay.in|kickassbay.info|kickassbay.io|kickassbay.it|kickassbay.live|kickassbay.me|kickassbay.net|kickassbay.nl|kickassbay.online|kickassbay.org|kickassbay.pl|kickassbay.pro|kickassbay.ru|kickassbay.site|kickassbay.to|kickassbay.top|kickassbay.tv|kickassbay.uk|kickassbay.us|kickassbay.ws|kickassbay.xyz|torrentkat.app|torrentkat.biz|torrentkat.br|torrentkat.cc|torrentkat.club|torrentkat.co|torrentkat.co.uk|torrentkat.com|torrentkat.com.br|torrentkat.com.tr|torrentkat.de|torrentkat.es|torrentkat.fr|torrentkat.in|torrentkat.info|torrentkat.io|torrentkat.it|torrentkat.live|torrentkat.me|torrentkat.net|torrentkat.nl|torrentkat.online|torrentkat.org|torrentkat.pl|torrentkat.pro|torrentkat.ru|torrentkat.site|torrentkat.to|torrentkat.top|torrentkat.tv|torrentkat.uk|torrentkat.us|torrentkat.ws|torrentkat.xyz|kickassuk.app|kickassuk.biz|kickassuk.br|kickassuk.cc|kickassuk.club|kickassuk.co|kickassuk.co.uk|kickassuk.com|kickassuk.com.br|kickassuk.com.tr|kickassuk.de|kickassuk.es|kickassuk.fr|kickassuk.in|kickassuk.info|kickassuk.io|kickassuk.it|kickassuk.live|kickassuk.me|kickassuk.net|kickassuk.nl|kickassuk.online|kickassuk.org|kickassuk.pl|kickassuk.pro|kickassuk.ru|kickassuk.site|kickassuk.to|kickassuk.top|kickassuk.tv|kickassuk.uk|kickassuk.us|kickassuk.ws|kickassuk.xyz|torrentskickass.app|torrentskickass.biz|torrentskickass.br|torrentskickass.cc|torrentskickass.club|torrentskickass.co|torrentskickass.co.uk|torrentskickass.com|torrentskickass.com.br|torrentskickass.com.tr|torrentskickass.de|torrentskickass.es|torrentskickass.fr|torrentskickass.in|torrentskickass.info|torrentskickass.io|torrentskickass.it|torrentskickass.live|torrentskickass.me|torrentskickass.net|torrentskickass.nl|torrentskickass.online|torrentskickass.org|torrentskickass.pl|torrentskickass.pro|torrentskickass.ru|torrentskickass.site|torrentskickass.to|torrentskickass.top|torrentskickass.tv|torrentskickass.uk|torrentskickass.us|torrentskickass.ws|torrentskickass.xyz|kickasspk.app|kickasspk.biz|kickasspk.br|kickasspk.cc|kickasspk.club|kickasspk.co|kickasspk.co.uk|kickasspk.com|kickasspk.com.br|kickasspk.com.tr|kickasspk.de|kickasspk.es|kickasspk.fr|kickasspk.in|kickasspk.info|kickasspk.io|kickasspk.it|kickasspk.live|kickasspk.me|kickasspk.net|kickasspk.nl|kickasspk.online|kickasspk.org|kickasspk.pl|kickasspk.pro|kickasspk.ru|kickasspk.site|kickasspk.to|kickasspk.top|kickasspk.tv|kickasspk.uk|kickasspk.us|kickasspk.ws|kickasspk.xyz|kickasstrusty.app|kickasstrusty.biz|kickasstrusty.br|kickasstrusty.cc|kickasstrusty.club|kickasstrusty.co|kickasstrusty.co.uk|kickasstrusty.com|kickasstrusty.com.br|kickasstrusty.com.tr|kickasstrusty.de|kickasstrusty.es|kickasstrusty.fr|kickasstrusty.in|kickasstrusty.info|kickasstrusty.io|kickasstrusty.it|kickasstrusty.live|kickasstrusty.me|kickasstrusty.net|kickasstrusty.nl|kickasstrusty.online|kickasstrusty.org|kickasstrusty.pl|kickasstrusty.pro|kickasstrusty.ru|kickasstrusty.site|kickasstrusty.to|kickasstrusty.top|kickasstrusty.tv|kickasstrusty.uk|kickasstrusty.us|kickasstrusty.ws|kickasstrusty.xyz|katkickass.app|katkickass.biz|katkickass.br|katkickass.cc|katkickass.club|katkickass.co|katkickass.co.uk|katkickass.com|katkickass.com.br|katkickass.com.tr|katkickass.de|katkickass.es|katkickass.fr|katkickass.in|katkickass.info|katkickass.io|katkickass.it|katkickass.live|katkickass.me|katkickass.net|katkickass.nl|katkickass.online|katkickass.org|katkickass.pl|katkickass.pro|katkickass.ru|katkickass.site|katkickass.to|katkickass.top|katkickass.tv|katkickass.uk|katkickass.us|katkickass.ws|katkickass.xyz|kickassindia.app|kickassindia.biz|kickassindia.br|kickassindia.cc|kickassindia.club|kickassindia.co|kickassindia.co.uk|kickassindia.com|kickassindia.com.br|kickassindia.com.tr|kickassindia.de|kickassindia.es|kickassindia.fr|kickassindia.in|kickassindia.info|kickassindia.io|kickassindia.it|kickassindia.live|kickassindia.me|kickassindia.net|kickassindia.nl|kickassindia.online|kickassindia.org|kickassindia.pl|kickassindia.pro|kickassindia.ru|kickassindia.site|kickassindia.to|kickassindia.top|kickassindia.tv|kickassindia.uk|kickassindia.us|kickassindia.ws|kickassindia.xyz|kickass-usa.app|kickass-usa.biz|kickass-usa.br|kickass-usa.cc|kickass-usa.club|kickass-usa.co|kickass-usa.co.uk|kickass-usa.com|kickass-usa.com.br|kickass-usa.com.tr|kickass-usa.de|kickass-usa.es|kickass-usa.fr|kickass-usa.in|kickass-usa.info|kickass-usa.io|kickass-usa.it|kickass-usa.live|kickass-usa.me|kickass-usa.net|kickass-usa.nl|kickass-usa.online|kickass-usa.org|kickass-usa.pl|kickass-usa.pro|kickass-usa.ru|kickass-usa.site|kickass-usa.to|kickass-usa.top|kickass-usa.tv|kickass-usa.uk|kickass-usa.us|kickass-usa.ws|kickass-usa.xyz|kickassaustralia.app|kickassaustralia.biz|kickassaustralia.br|kickassaustralia.cc|kickassaustralia.club|kickassaustralia.co|kickassaustralia.co.uk|kickassaustralia.com|kickassaustralia.com.br|kickassaustralia.com.tr|kickassaustralia.de|kickassaustralia.es|kickassaustralia.fr|kickassaustralia.in|kickassaustralia.info|kickassaustralia.io|kickassaustralia.it|kickassaustralia.live|kickassaustralia.me|kickassaustralia.net|kickassaustralia.nl|kickassaustralia.online|kickassaustralia.org|kickassaustralia.pl|kickassaustralia.pro|kickassaustralia.ru|kickassaustralia.site|kickassaustralia.to|kickassaustralia.top|kickassaustralia.tv|kickassaustralia.uk|kickassaustralia.us|kickassaustralia.ws|kickassaustralia.xyz|kickassdb.app|kickassdb.biz|kickassdb.br|kickassdb.cc|kickassdb.club|kickassdb.co|kickassdb.co.uk|kickassdb.com|kickassdb.com.br|kickassdb.com.tr|kickassdb.de|kickassdb.es|kickassdb.fr|kickassdb.in|kickassdb.info|kickassdb.io|kickassdb.it|kickassdb.live|kickassdb.me|kickassdb.net|kickassdb.nl|kickassdb.online|kickassdb.org|kickassdb.pl|kickassdb.pro|kickassdb.ru|kickassdb.site|kickassdb.to|kickassdb.top|kickassdb.tv|kickassdb.uk|kickassdb.us|kickassdb.ws|kickassdb.xyz|kathydra.app|kathydra.biz|kathydra.br|kathydra.cc|kathydra.club|kathydra.co|kathydra.co.uk|kathydra.com|kathydra.com.br|kathydra.com.tr|kathydra.de|kathydra.es|kathydra.fr|kathydra.in|kathydra.info|kathydra.io|kathydra.it|kathydra.live|kathydra.me|kathydra.net|kathydra.nl|kathydra.online|kathydra.org|kathydra.pl|kathydra.pro|kathydra.ru|kathydra.site|kathydra.to|kathydra.top|kathydra.tv|kathydra.uk|kathydra.us|kathydra.ws|kathydra.xyz|kickassminds.app|kickassminds.biz|kickassminds.br|kickassminds.cc|kickassminds.club|kickassminds.co|kickassminds.co.uk|kickassminds.com|kickassminds.com.br|kickassminds.com.tr|kickassminds.de|kickassminds.es|kickassminds.fr|kickassminds.in|kickassminds.info|kickassminds.io|kickassminds.it|kickassminds.live|kickassminds.me|kickassminds.net|kickassminds.nl|kickassminds.online|kickassminds.org|kickassminds.pl|kickassminds.pro|kickassminds.ru|kickassminds.site|kickassminds.to|kickassminds.top|kickassminds.tv|kickassminds.uk|kickassminds.us|kickassminds.ws|kickassminds.xyz|kickassunlocked.app|kickassunlocked.biz|kickassunlocked.br|kickassunlocked.cc|kickassunlocked.club|kickassunlocked.co|kickassunlocked.co.uk|kickassunlocked.com|kickassunlocked.com.br|kickassunlocked.com.tr|kickassunlocked.de|kickassunlocked.es|kickassunlocked.fr|kickassunlocked.in|kickassunlocked.info|kickassunlocked.io|kickassunlocked.it|kickassunlocked.live|kickassunlocked.me|kickassunlocked.net|kickassunlocked.nl|kickassunlocked.online|kickassunlocked.org|kickassunlocked.pl|kickassunlocked.pro|kickassunlocked.ru|kickassunlocked.site|kickassunlocked.to|kickassunlocked.top|kickassunlocked.tv|kickassunlocked.uk|kickassunlocked.us|kickassunlocked.ws|kickassunlocked.xyz|kickassmovies.app|kickassmovies.biz|kickassmovies.br|kickassmovies.cc|kickassmovies.club|kickassmovies.co|kickassmovies.co.uk|kickassmovies.com|kickassmovies.com.br|kickassmovies.com.tr|kickassmovies.de|kickassmovies.es|kickassmovies.fr|kickassmovies.in|kickassmovies.info|kickassmovies.io|kickassmovies.it|kickassmovies.live|kickassmovies.me|kickassmovies.net|kickassmovies.nl|kickassmovies.online|kickassmovies.org|kickassmovies.pl|kickassmovies.pro|kickassmovies.ru|kickassmovies.site|kickassmovies.to|kickassmovies.top|kickassmovies.tv|kickassmovies.uk|kickassmovies.us|kickassmovies.ws|kickassmovies.xyz|kickassfull.app|kickassfull.biz|kickassfull.br|kickassfull.cc|kickassfull.club|kickassfull.co|kickassfull.co.uk|kickassfull.com|kickassfull.com.br|kickassfull.com.tr|kickassfull.de|kickassfull.es|kickassfull.fr|kickassfull.in|kickassfull.info|kickassfull.io|kickassfull.it|kickassfull.live|kickassfull.me|kickassfull.net|kickassfull.nl|kickassfull.online|kickassfull.org|kickassfull.pl|kickassfull.pro|kickassfull.ru|kickassfull.site|kickassfull.to|kickassfull.top|kickassfull.tv|kickassfull.uk|kickassfull.us|kickassfull.ws|kickassfull.xyz|bigkickass.app|bigkickass.biz|bigkickass.br|bigkickass.cc|bigkickass.club|bigkickass.co|bigkickass.co.uk|bigkickass.com|bigkickass.com.br|bigkickass.com.tr|bigkickass.de|bigkickass.es|bigkickass.fr|bigkickass.in|bigkickass.info|bigkickass.io|bigkickass.it|bigkickass.live|bigkickass.me|bigkickass.net|bigkickass.nl|bigkickass.online|bigkickass.org|bigkickass.pl|bigkickass.pro|bigkickass.ru|bigkickass.site|bigkickass.to|bigkickass.top|bigkickass.tv|bigkickass.uk|bigkickass.us|bigkickass.ws|bigkickass.xyz|kickasstracker.app|kickasstracker.biz|kickasstracker.br|kickasstracker.cc|kickasstracker.club|kickasstracker.co|kickasstracker.co.uk|kickasstracker.com|kickasstracker.com.br|kickasstracker.com.tr|kickasstracker.de|kickasstracker.es|kickasstracker.fr|kickasstracker.in|kickasstracker.info|kickasstracker.io|kickasstracker.it|kickasstracker.live|kickasstracker.me|kickasstracker.net|kickasstracker.nl|kickasstracker.online|kickasstracker.org|kickasstracker.pl|kickasstracker.pro|kickasstracker.ru|kickasstracker.site|kickasstracker.to|kickasstracker.top|kickasstracker.tv|kickasstracker.uk|kickasstracker.us|kickasstracker.ws|kickasstracker.xyz|katfreak.app|katfreak.biz|katfreak.br|katfreak.cc|katfreak.club|katfreak.co|katfreak.co.uk|katfreak.com|katfreak.com.br|katfreak.com.tr|katfreak.de|katfreak.es|katfreak.fr|katfreak.in|katfreak.info|katfreak.io|katfreak.it|katfreak.live|katfreak.me|katfreak.net|katfreak.nl|katfreak.online|katfreak.org|katfreak.pl|katfreak.pro|katfreak.ru|katfreak.site|katfreak.to|katfreak.top|katfreak.tv|katfreak.uk|katfreak.us|katfreak.ws|katfreak.xyz
+*$script,1p,domain=~kat.ai|~kat.am|~kat.at|~kat.ax|~kat.computer|~kat.directory|~kat.pink|~kat.rip|~kat.software|~kat.studio|~kickass.codes|~kickass.website|kat.ai|kat.am|kat.app|kat.at|kat.ax|kat.biz|kat.br|kat.cc|kat.club|kat.co|kat.co.uk|kat.com|kat.com.br|kat.com.tr|kat.computer|kat.de|kat.directory|kat.es|kat.fr|kat.fun|kat.in|kat.info|kat.io|kat.it|kat.live|kat.me|kat.mn|kat.net|kat.nl|kat.online|kat.org|kat.pink|kat.pl|kat.pro|kat.rip|kat.ru|kat.site|kat.software|kat.studio|kat.to|kat.top|kat.tv|kat.uk|kat.us|kat.ws|kat.xyz|katbay.app|katbay.biz|katbay.br|katbay.cc|katbay.club|katbay.co|katbay.co.uk|katbay.com|katbay.com.br|katbay.com.tr|katbay.de|katbay.es|katbay.fr|katbay.in|katbay.info|katbay.io|katbay.it|katbay.live|katbay.me|katbay.net|katbay.nl|katbay.online|katbay.org|katbay.pl|katbay.pro|katbay.ru|katbay.site|katbay.to|katbay.top|katbay.tv|katbay.uk|katbay.us|katbay.ws|katbay.xyz|kickass.app|kickass.biz|kickass.br|kickass.cc|kickass.cd|kickass.club|kickass.co|kickass.co.uk|kickass.codes|kickass.com|kickass.com.br|kickass.com.tr|kickass.de|kickass.earth|kickass.es|kickass.fr|kickass.id|kickass.in|kickass.info|kickass.io|kickass.it|kickass.kim|kickass.live|kickass.love|kickass.me|kickass.name|kickass.net|kickass.nl|kickass.one|kickass.online|kickass.org|kickass.pl|kickass.pro|kickass.ru|kickass.site|kickass.to|kickass.top|kickass.tv|kickass.uk|kickass.us|kickass.vc|kickass.website|kickass.ws|kickass.xyz|kickasshydra.app|kickasshydra.biz|kickasshydra.br|kickasshydra.cc|kickasshydra.club|kickasshydra.co|kickasshydra.co.uk|kickasshydra.com|kickasshydra.com.br|kickasshydra.com.tr|kickasshydra.de|kickasshydra.dev|kickasshydra.es|kickasshydra.fr|kickasshydra.in|kickasshydra.info|kickasshydra.io|kickasshydra.it|kickasshydra.live|kickasshydra.me|kickasshydra.net|kickasshydra.nl|kickasshydra.online|kickasshydra.org|kickasshydra.pl|kickasshydra.pro|kickasshydra.ru|kickasshydra.site|kickasshydra.to|kickasshydra.top|kickasshydra.tv|kickasshydra.uk|kickasshydra.us|kickasshydra.ws|kickasshydra.xyz|kickasskat.app|kickasskat.biz|kickasskat.br|kickasskat.cc|kickasskat.club|kickasskat.co|kickasskat.co.uk|kickasskat.com|kickasskat.com.br|kickasskat.com.tr|kickasskat.de|kickasskat.es|kickasskat.fr|kickasskat.in|kickasskat.info|kickasskat.io|kickasskat.it|kickasskat.live|kickasskat.me|kickasskat.net|kickasskat.nl|kickasskat.online|kickasskat.org|kickasskat.pl|kickasskat.pro|kickasskat.ru|kickasskat.site|kickasskat.to|kickasskat.top|kickasskat.tv|kickasskat.uk|kickasskat.us|kickasskat.ws|kickasskat.xyz|kickass2.app|kickass2.biz|kickass2.br|kickass2.cc|kickass2.club|kickass2.co|kickass2.co.uk|kickass2.com|kickass2.com.br|kickass2.com.tr|kickass2.de|kickass2.es|kickass2.fr|kickass2.fun|kickass2.in|kickass2.info|kickass2.io|kickass2.it|kickass2.live|kickass2.me|kickass2.mobi|kickass2.net|kickass2.nl|kickass2.online|kickass2.org|kickass2.pl|kickass2.pro|kickass2.ru|kickass2.site|kickass2.space|kickass2.to|kickass2.top|kickass2.tv|kickass2.uk|kickass2.us|kickass2.website|kickass2.ws|kickass2.xyz|kickasstorrents.app|kickasstorrents.biz|kickasstorrents.br|kickasstorrents.cc|kickasstorrents.club|kickasstorrents.co|kickasstorrents.co.uk|kickasstorrents.com|kickasstorrents.com.br|kickasstorrents.com.tr|kickasstorrents.de|kickasstorrents.es|kickasstorrents.fr|kickasstorrents.fun|kickasstorrents.icu|kickasstorrents.in|kickasstorrents.info|kickasstorrents.io|kickasstorrents.it|kickasstorrents.live|kickasstorrents.me|kickasstorrents.mobi|kickasstorrents.net|kickasstorrents.nl|kickasstorrents.online|kickasstorrents.org|kickasstorrents.pl|kickasstorrents.pro|kickasstorrents.ru|kickasstorrents.site|kickasstorrents.to|kickasstorrents.top|kickasstorrents.tv|kickasstorrents.uk|kickasstorrents.us|kickasstorrents.ws|kickasstorrents.xyz|kat2.app|kat2.biz|kat2.br|kat2.cc|kat2.club|kat2.co|kat2.co.uk|kat2.com|kat2.com.br|kat2.com.tr|kat2.de|kat2.es|kat2.fr|kat2.in|kat2.info|kat2.io|kat2.it|kat2.live|kat2.me|kat2.net|kat2.nl|kat2.online|kat2.org|kat2.pl|kat2.pro|kat2.ru|kat2.site|kat2.space|kat2.to|kat2.top|kat2.tv|kat2.uk|kat2.us|kat2.website|kat2.ws|kat2.xyz|kattracker.app|kattracker.biz|kattracker.br|kattracker.cc|kattracker.club|kattracker.co|kattracker.co.uk|kattracker.com|kattracker.com.br|kattracker.com.tr|kattracker.de|kattracker.es|kattracker.fr|kattracker.in|kattracker.info|kattracker.io|kattracker.it|kattracker.live|kattracker.me|kattracker.net|kattracker.nl|kattracker.online|kattracker.org|kattracker.pl|kattracker.pro|kattracker.ru|kattracker.site|kattracker.to|kattracker.top|kattracker.tv|kattracker.uk|kattracker.us|kattracker.ws|kattracker.xyz|thekat.app|thekat.biz|thekat.br|thekat.cc|thekat.club|thekat.co|thekat.co.uk|thekat.com|thekat.com.br|thekat.com.tr|thekat.de|thekat.es|thekat.fr|thekat.in|thekat.info|thekat.io|thekat.it|thekat.live|thekat.me|thekat.net|thekat.nl|thekat.online|thekat.org|thekat.pl|thekat.pro|thekat.ru|thekat.site|thekat.to|thekat.top|thekat.tv|thekat.uk|thekat.us|thekat.ws|thekat.xyz|thekickass.app|thekickass.biz|thekickass.br|thekickass.cc|thekickass.club|thekickass.co|thekickass.co.uk|thekickass.com|thekickass.com.br|thekickass.com.tr|thekickass.de|thekickass.es|thekickass.fr|thekickass.in|thekickass.info|thekickass.io|thekickass.it|thekickass.live|thekickass.me|thekickass.net|thekickass.nl|thekickass.online|thekickass.org|thekickass.pl|thekickass.pro|thekickass.ru|thekickass.site|thekickass.to|thekickass.top|thekickass.tv|thekickass.uk|thekickass.us|thekickass.ws|thekickass.xyz|kickassz.app|kickassz.biz|kickassz.br|kickassz.cc|kickassz.club|kickassz.co|kickassz.co.uk|kickassz.com|kickassz.com.br|kickassz.com.tr|kickassz.de|kickassz.es|kickassz.fr|kickassz.in|kickassz.info|kickassz.io|kickassz.it|kickassz.live|kickassz.me|kickassz.net|kickassz.nl|kickassz.online|kickassz.org|kickassz.pl|kickassz.pro|kickassz.ru|kickassz.site|kickassz.to|kickassz.top|kickassz.tv|kickassz.uk|kickassz.us|kickassz.ws|kickassz.xyz|kickasstorrents2.app|kickasstorrents2.biz|kickasstorrents2.br|kickasstorrents2.cc|kickasstorrents2.club|kickasstorrents2.co|kickasstorrents2.co.uk|kickasstorrents2.com|kickasstorrents2.com.br|kickasstorrents2.com.tr|kickasstorrents2.de|kickasstorrents2.es|kickasstorrents2.fr|kickasstorrents2.in|kickasstorrents2.info|kickasstorrents2.io|kickasstorrents2.it|kickasstorrents2.live|kickasstorrents2.me|kickasstorrents2.net|kickasstorrents2.nl|kickasstorrents2.online|kickasstorrents2.org|kickasstorrents2.pl|kickasstorrents2.pro|kickasstorrents2.ru|kickasstorrents2.site|kickasstorrents2.to|kickasstorrents2.top|kickasstorrents2.tv|kickasstorrents2.uk|kickasstorrents2.us|kickasstorrents2.ws|kickasstorrents2.xyz|topkickass.app|topkickass.biz|topkickass.br|topkickass.cc|topkickass.club|topkickass.co|topkickass.co.uk|topkickass.com|topkickass.com.br|topkickass.com.tr|topkickass.de|topkickass.es|topkickass.fr|topkickass.in|topkickass.info|topkickass.io|topkickass.it|topkickass.live|topkickass.me|topkickass.net|topkickass.nl|topkickass.online|topkickass.org|topkickass.pl|topkickass.pro|topkickass.ru|topkickass.site|topkickass.to|topkickass.top|topkickass.tv|topkickass.uk|topkickass.us|topkickass.ws|topkickass.xyz|kickassgo.app|kickassgo.biz|kickassgo.br|kickassgo.cc|kickassgo.club|kickassgo.co|kickassgo.co.uk|kickassgo.com|kickassgo.com.br|kickassgo.com.tr|kickassgo.de|kickassgo.es|kickassgo.fr|kickassgo.in|kickassgo.info|kickassgo.io|kickassgo.it|kickassgo.live|kickassgo.me|kickassgo.net|kickassgo.nl|kickassgo.online|kickassgo.org|kickassgo.pl|kickassgo.pro|kickassgo.ru|kickassgo.site|kickassgo.to|kickassgo.top|kickassgo.tv|kickassgo.uk|kickassgo.us|kickassgo.ws|kickassgo.xyz|kkickass.app|kkickass.biz|kkickass.br|kkickass.cc|kkickass.club|kkickass.co|kkickass.co.uk|kkickass.com|kkickass.com.br|kkickass.com.tr|kkickass.de|kkickass.es|kkickass.fr|kkickass.in|kkickass.info|kkickass.io|kkickass.it|kkickass.live|kkickass.me|kkickass.net|kkickass.nl|kkickass.online|kkickass.org|kkickass.pl|kkickass.pro|kkickass.ru|kkickass.site|kkickass.to|kkickass.top|kkickass.tv|kkickass.uk|kkickass.us|kkickass.ws|kkickass.xyz|kkat.app|kkat.biz|kkat.br|kkat.cc|kkat.club|kkat.co|kkat.co.uk|kkat.com|kkat.com.br|kkat.com.tr|kkat.de|kkat.es|kkat.fr|kkat.in|kkat.info|kkat.io|kkat.it|kkat.live|kkat.me|kkat.net|kkat.nl|kkat.online|kkat.org|kkat.pl|kkat.pro|kkat.ru|kkat.site|kkat.to|kkat.top|kkat.tv|kkat.uk|kkat.us|kkat.ws|kkat.xyz|kickasst.app|kickasst.biz|kickasst.br|kickasst.cc|kickasst.club|kickasst.co|kickasst.co.uk|kickasst.com|kickasst.com.br|kickasst.com.tr|kickasst.de|kickasst.es|kickasst.fr|kickasst.in|kickasst.info|kickasst.io|kickasst.it|kickasst.live|kickasst.me|kickasst.net|kickasst.nl|kickasst.online|kickasst.org|kickasst.pl|kickasst.pro|kickasst.ru|kickasst.site|kickasst.to|kickasst.top|kickasst.tv|kickasst.uk|kickasst.us|kickasst.ws|kickasst.xyz|kick4ss.app|kick4ss.biz|kick4ss.br|kick4ss.cc|kick4ss.club|kick4ss.co|kick4ss.co.uk|kick4ss.com|kick4ss.com.br|kick4ss.com.tr|kick4ss.de|kick4ss.es|kick4ss.fr|kick4ss.in|kick4ss.info|kick4ss.io|kick4ss.it|kick4ss.live|kick4ss.me|kick4ss.net|kick4ss.nl|kick4ss.online|kick4ss.org|kick4ss.pl|kick4ss.pro|kick4ss.ru|kick4ss.site|kick4ss.to|kick4ss.top|kick4ss.tv|kick4ss.uk|kick4ss.us|kick4ss.ws|kick4ss.xyz|kickassbay.app|kickassbay.biz|kickassbay.br|kickassbay.cc|kickassbay.club|kickassbay.co|kickassbay.co.uk|kickassbay.com|kickassbay.com.br|kickassbay.com.tr|kickassbay.de|kickassbay.es|kickassbay.fr|kickassbay.in|kickassbay.info|kickassbay.io|kickassbay.it|kickassbay.live|kickassbay.me|kickassbay.net|kickassbay.nl|kickassbay.online|kickassbay.org|kickassbay.pl|kickassbay.pro|kickassbay.ru|kickassbay.site|kickassbay.to|kickassbay.top|kickassbay.tv|kickassbay.uk|kickassbay.us|kickassbay.ws|kickassbay.xyz|torrentkat.app|torrentkat.biz|torrentkat.br|torrentkat.cc|torrentkat.club|torrentkat.co|torrentkat.co.uk|torrentkat.com|torrentkat.com.br|torrentkat.com.tr|torrentkat.de|torrentkat.es|torrentkat.fr|torrentkat.in|torrentkat.info|torrentkat.io|torrentkat.it|torrentkat.live|torrentkat.me|torrentkat.net|torrentkat.nl|torrentkat.online|torrentkat.org|torrentkat.pl|torrentkat.pro|torrentkat.ru|torrentkat.site|torrentkat.to|torrentkat.top|torrentkat.tv|torrentkat.uk|torrentkat.us|torrentkat.ws|torrentkat.xyz|kickassuk.app|kickassuk.biz|kickassuk.br|kickassuk.cc|kickassuk.club|kickassuk.co|kickassuk.co.uk|kickassuk.com|kickassuk.com.br|kickassuk.com.tr|kickassuk.de|kickassuk.es|kickassuk.fr|kickassuk.in|kickassuk.info|kickassuk.io|kickassuk.it|kickassuk.live|kickassuk.me|kickassuk.net|kickassuk.nl|kickassuk.online|kickassuk.org|kickassuk.pl|kickassuk.pro|kickassuk.ru|kickassuk.site|kickassuk.to|kickassuk.top|kickassuk.tv|kickassuk.uk|kickassuk.us|kickassuk.ws|kickassuk.xyz|torrentskickass.app|torrentskickass.biz|torrentskickass.br|torrentskickass.cc|torrentskickass.club|torrentskickass.co|torrentskickass.co.uk|torrentskickass.com|torrentskickass.com.br|torrentskickass.com.tr|torrentskickass.de|torrentskickass.es|torrentskickass.fr|torrentskickass.in|torrentskickass.info|torrentskickass.io|torrentskickass.it|torrentskickass.live|torrentskickass.me|torrentskickass.net|torrentskickass.nl|torrentskickass.online|torrentskickass.org|torrentskickass.pl|torrentskickass.pro|torrentskickass.ru|torrentskickass.site|torrentskickass.to|torrentskickass.top|torrentskickass.tv|torrentskickass.uk|torrentskickass.us|torrentskickass.ws|torrentskickass.xyz|kickasspk.app|kickasspk.biz|kickasspk.br|kickasspk.cc|kickasspk.club|kickasspk.co|kickasspk.co.uk|kickasspk.com|kickasspk.com.br|kickasspk.com.tr|kickasspk.de|kickasspk.es|kickasspk.fr|kickasspk.in|kickasspk.info|kickasspk.io|kickasspk.it|kickasspk.live|kickasspk.me|kickasspk.net|kickasspk.nl|kickasspk.online|kickasspk.org|kickasspk.pl|kickasspk.pro|kickasspk.ru|kickasspk.site|kickasspk.to|kickasspk.top|kickasspk.tv|kickasspk.uk|kickasspk.us|kickasspk.ws|kickasspk.xyz|kickasstrusty.app|kickasstrusty.biz|kickasstrusty.br|kickasstrusty.cc|kickasstrusty.club|kickasstrusty.co|kickasstrusty.co.uk|kickasstrusty.com|kickasstrusty.com.br|kickasstrusty.com.tr|kickasstrusty.de|kickasstrusty.es|kickasstrusty.fr|kickasstrusty.in|kickasstrusty.info|kickasstrusty.io|kickasstrusty.it|kickasstrusty.live|kickasstrusty.me|kickasstrusty.net|kickasstrusty.nl|kickasstrusty.online|kickasstrusty.org|kickasstrusty.pl|kickasstrusty.pro|kickasstrusty.ru|kickasstrusty.site|kickasstrusty.to|kickasstrusty.top|kickasstrusty.tv|kickasstrusty.uk|kickasstrusty.us|kickasstrusty.ws|kickasstrusty.xyz|katkickass.app|katkickass.biz|katkickass.br|katkickass.cc|katkickass.club|katkickass.co|katkickass.co.uk|katkickass.com|katkickass.com.br|katkickass.com.tr|katkickass.de|katkickass.es|katkickass.fr|katkickass.in|katkickass.info|katkickass.io|katkickass.it|katkickass.live|katkickass.me|katkickass.net|katkickass.nl|katkickass.online|katkickass.org|katkickass.pl|katkickass.pro|katkickass.ru|katkickass.site|katkickass.to|katkickass.top|katkickass.tv|katkickass.uk|katkickass.us|katkickass.ws|katkickass.xyz|kickassindia.app|kickassindia.biz|kickassindia.br|kickassindia.cc|kickassindia.club|kickassindia.co|kickassindia.co.uk|kickassindia.com|kickassindia.com.br|kickassindia.com.tr|kickassindia.de|kickassindia.es|kickassindia.fr|kickassindia.in|kickassindia.info|kickassindia.io|kickassindia.it|kickassindia.live|kickassindia.me|kickassindia.net|kickassindia.nl|kickassindia.online|kickassindia.org|kickassindia.pl|kickassindia.pro|kickassindia.ru|kickassindia.site|kickassindia.to|kickassindia.top|kickassindia.tv|kickassindia.uk|kickassindia.us|kickassindia.ws|kickassindia.xyz|kickass-usa.app|kickass-usa.biz|kickass-usa.br|kickass-usa.cc|kickass-usa.club|kickass-usa.co|kickass-usa.co.uk|kickass-usa.com|kickass-usa.com.br|kickass-usa.com.tr|kickass-usa.de|kickass-usa.es|kickass-usa.fr|kickass-usa.in|kickass-usa.info|kickass-usa.io|kickass-usa.it|kickass-usa.live|kickass-usa.me|kickass-usa.net|kickass-usa.nl|kickass-usa.online|kickass-usa.org|kickass-usa.pl|kickass-usa.pro|kickass-usa.ru|kickass-usa.site|kickass-usa.to|kickass-usa.top|kickass-usa.tv|kickass-usa.uk|kickass-usa.us|kickass-usa.ws|kickass-usa.xyz|kickassaustralia.app|kickassaustralia.biz|kickassaustralia.br|kickassaustralia.cc|kickassaustralia.club|kickassaustralia.co|kickassaustralia.co.uk|kickassaustralia.com|kickassaustralia.com.br|kickassaustralia.com.tr|kickassaustralia.de|kickassaustralia.es|kickassaustralia.fr|kickassaustralia.in|kickassaustralia.info|kickassaustralia.io|kickassaustralia.it|kickassaustralia.live|kickassaustralia.me|kickassaustralia.net|kickassaustralia.nl|kickassaustralia.online|kickassaustralia.org|kickassaustralia.pl|kickassaustralia.pro|kickassaustralia.ru|kickassaustralia.site|kickassaustralia.to|kickassaustralia.top|kickassaustralia.tv|kickassaustralia.uk|kickassaustralia.us|kickassaustralia.ws|kickassaustralia.xyz|kickassdb.app|kickassdb.biz|kickassdb.br|kickassdb.cc|kickassdb.club|kickassdb.co|kickassdb.co.uk|kickassdb.com|kickassdb.com.br|kickassdb.com.tr|kickassdb.de|kickassdb.es|kickassdb.fr|kickassdb.in|kickassdb.info|kickassdb.io|kickassdb.it|kickassdb.live|kickassdb.me|kickassdb.net|kickassdb.nl|kickassdb.online|kickassdb.org|kickassdb.pl|kickassdb.pro|kickassdb.ru|kickassdb.site|kickassdb.to|kickassdb.top|kickassdb.tv|kickassdb.uk|kickassdb.us|kickassdb.ws|kickassdb.xyz|kathydra.app|kathydra.biz|kathydra.br|kathydra.cc|kathydra.club|kathydra.co|kathydra.co.uk|kathydra.com|kathydra.com.br|kathydra.com.tr|kathydra.de|kathydra.es|kathydra.fr|kathydra.in|kathydra.info|kathydra.io|kathydra.it|kathydra.live|kathydra.me|kathydra.net|kathydra.nl|kathydra.online|kathydra.org|kathydra.pl|kathydra.pro|kathydra.ru|kathydra.site|kathydra.to|kathydra.top|kathydra.tv|kathydra.uk|kathydra.us|kathydra.ws|kathydra.xyz|kickassminds.app|kickassminds.biz|kickassminds.br|kickassminds.cc|kickassminds.club|kickassminds.co|kickassminds.co.uk|kickassminds.com|kickassminds.com.br|kickassminds.com.tr|kickassminds.de|kickassminds.es|kickassminds.fr|kickassminds.in|kickassminds.info|kickassminds.io|kickassminds.it|kickassminds.live|kickassminds.me|kickassminds.net|kickassminds.nl|kickassminds.online|kickassminds.org|kickassminds.pl|kickassminds.pro|kickassminds.ru|kickassminds.site|kickassminds.to|kickassminds.top|kickassminds.tv|kickassminds.uk|kickassminds.us|kickassminds.ws|kickassminds.xyz|kickassunlocked.app|kickassunlocked.biz|kickassunlocked.br|kickassunlocked.cc|kickassunlocked.club|kickassunlocked.co|kickassunlocked.co.uk|kickassunlocked.com|kickassunlocked.com.br|kickassunlocked.com.tr|kickassunlocked.de|kickassunlocked.es|kickassunlocked.fr|kickassunlocked.in|kickassunlocked.info|kickassunlocked.io|kickassunlocked.it|kickassunlocked.live|kickassunlocked.me|kickassunlocked.net|kickassunlocked.nl|kickassunlocked.online|kickassunlocked.org|kickassunlocked.pl|kickassunlocked.pro|kickassunlocked.ru|kickassunlocked.site|kickassunlocked.to|kickassunlocked.top|kickassunlocked.tv|kickassunlocked.uk|kickassunlocked.us|kickassunlocked.ws|kickassunlocked.xyz|kickassmovies.app|kickassmovies.biz|kickassmovies.br|kickassmovies.cc|kickassmovies.club|kickassmovies.co|kickassmovies.co.uk|kickassmovies.com|kickassmovies.com.br|kickassmovies.com.tr|kickassmovies.de|kickassmovies.es|kickassmovies.fr|kickassmovies.in|kickassmovies.info|kickassmovies.io|kickassmovies.it|kickassmovies.live|kickassmovies.me|kickassmovies.net|kickassmovies.nl|kickassmovies.online|kickassmovies.org|kickassmovies.pl|kickassmovies.pro|kickassmovies.ru|kickassmovies.site|kickassmovies.to|kickassmovies.top|kickassmovies.tv|kickassmovies.uk|kickassmovies.us|kickassmovies.ws|kickassmovies.xyz|kickassfull.app|kickassfull.biz|kickassfull.br|kickassfull.cc|kickassfull.club|kickassfull.co|kickassfull.co.uk|kickassfull.com|kickassfull.com.br|kickassfull.com.tr|kickassfull.de|kickassfull.es|kickassfull.fr|kickassfull.in|kickassfull.info|kickassfull.io|kickassfull.it|kickassfull.live|kickassfull.me|kickassfull.net|kickassfull.nl|kickassfull.online|kickassfull.org|kickassfull.pl|kickassfull.pro|kickassfull.ru|kickassfull.site|kickassfull.to|kickassfull.top|kickassfull.tv|kickassfull.uk|kickassfull.us|kickassfull.ws|kickassfull.xyz|bigkickass.app|bigkickass.biz|bigkickass.br|bigkickass.cc|bigkickass.club|bigkickass.co|bigkickass.co.uk|bigkickass.com|bigkickass.com.br|bigkickass.com.tr|bigkickass.de|bigkickass.es|bigkickass.fr|bigkickass.in|bigkickass.info|bigkickass.io|bigkickass.it|bigkickass.live|bigkickass.me|bigkickass.net|bigkickass.nl|bigkickass.online|bigkickass.org|bigkickass.pl|bigkickass.pro|bigkickass.ru|bigkickass.site|bigkickass.to|bigkickass.top|bigkickass.tv|bigkickass.uk|bigkickass.us|bigkickass.ws|bigkickass.xyz|kickasstracker.app|kickasstracker.biz|kickasstracker.br|kickasstracker.cc|kickasstracker.club|kickasstracker.co|kickasstracker.co.uk|kickasstracker.com|kickasstracker.com.br|kickasstracker.com.tr|kickasstracker.de|kickasstracker.es|kickasstracker.fr|kickasstracker.in|kickasstracker.info|kickasstracker.io|kickasstracker.it|kickasstracker.live|kickasstracker.me|kickasstracker.net|kickasstracker.nl|kickasstracker.online|kickasstracker.org|kickasstracker.pl|kickasstracker.pro|kickasstracker.ru|kickasstracker.site|kickasstracker.to|kickasstracker.top|kickasstracker.tv|kickasstracker.uk|kickasstracker.us|kickasstracker.ws|kickasstracker.xyz|katfreak.app|katfreak.biz|katfreak.br|katfreak.cc|katfreak.club|katfreak.co|katfreak.co.uk|katfreak.com|katfreak.com.br|katfreak.com.tr|katfreak.de|katfreak.es|katfreak.fr|katfreak.in|katfreak.info|katfreak.io|katfreak.it|katfreak.live|katfreak.me|katfreak.net|katfreak.nl|katfreak.online|katfreak.org|katfreak.pl|katfreak.pro|katfreak.ru|katfreak.site|katfreak.to|katfreak.top|katfreak.tv|katfreak.uk|katfreak.us|katfreak.ws|katfreak.xyz
 kat.*,kickass.*,kickass2.*,kickasstorrents.*,kat2.*,kattracker.*,thekat.*,thekickass.*,kickassz.*,kickasstorrents2.*,topkickass.*,kickassgo.*,kkickass.*,kkat.*,kickasst.*,kick4ss.*,katbay.*,kickasshydra.*,kickasskat.*,kickassbay.*,torrentkat.*,kickassuk.*,torrentskickass.*,kickasspk.*,kickasstrusty.*,katkickass.*,kickassindia.*,kickass-usa.*,kickassaustralia.*,kickassdb.*,kathydra.*,kickassminds.*,katkickass.*,kickassunlocked.*,kickassmovies.*,kickassfull.*,bigkickass.*,kickasstracker.*,katfreak.*##[style*="decoration"]:not([style^="width"])
 kat.*,katbay.*,kickass.*,kickasshydra.*,kickasskat.*,kickass2.*,kickasstorrents.*,kat2.*,kattracker.*,thekat.*,thekickass.*,kickassz.*,kickasstorrents2.*,topkickass.*,kickassgo.*,kkickass.*,kkat.*,kickasst.*,kick4ss.*##[href="/k.php?q=q"]
 @@||kickasstorrents.*/static/js/all.js$script,1p
@@ -11128,10 +11125,6 @@ kat.*,katbay.*,kickass.*,kickasshydra.*,kickasskat.*,kickass2.*,kickasstorrents.
 /istripper.js
 convert2mp3.club##+js(nowoif)
 convert2mp3.club###idIframe
-mylegalporno.com##+js(aeld, click, pu_count)
-mylegalporno.com##.rmedia
-mylegalporno.com##.zone
-||mylegalporno.com^$frame,1p
 winaero.com#@#.entry-content > div > div
 winaero.com##[href^="/idx.php"]
 javporn18.com##+js(acs, mypop)
@@ -11168,7 +11161,6 @@ best18porn.com##.banner
 best18porn.com##.in-player-spot
 ||best18porn.com/best18.js
 shooshtime.com##+js(acs, document.getElementsByTagName, adn)
-th-world.com##+js(nostif, nextFunction, 250)
 actionviewphotography.com,exporntoons.net,mat6tube.*,noodlemagazine.com,exporntoons.net,whatisareverseauction.com,sibtok.com,ukdevilz.com,tyler-brown.com##div[style]:has(> ins)
 actionviewphotography.com,exporntoons.net,mat6tube.*,noodlemagazine.com,exporntoons.net,whatisareverseauction.com,sibtok.com,ukdevilz.com,tyler-brown.com##div[style]:has(> [id*="_ad_native_"])
 actionviewphotography.com,exporntoons.net,mat6tube.*,noodlemagazine.com,exporntoons.net,whatisareverseauction.com,sibtok.com,ukdevilz.com,tyler-brown.com##noindex
@@ -11183,10 +11175,6 @@ mysexgames.com##+js(set, createCanvas, noopFunc)
 @@||gstatic.com^$3p,script,domain=ebookbb.com
 @@||recaptcha.net^$3p,script,domain=ebookbb.com
 @@||hcaptcha.com^$3p,script,domain=ebookbb.com
-romaniataramea.com##.sgpb-popup-dialog-main-div-wrapper
-romaniataramea.com##.sgpb-popup-overlay
-romaniataramea.com##html:style(overflow: auto !important;)
-romaniataramea.com##+js(aopr, bizpanda)
 */wp-content/plugins/sociallocker-next-premium/$script,css
 techjunkie.com##.home-page.main-section, html > body:style(margin-top: 0px !important;)
 techjunkie.com##.slideMenu:style(top: -7px !important;)
@@ -11194,7 +11182,6 @@ techjunkie.com##body:style(padding-top: 0px !important;)
 techjunkie.com##header:style(top: 0px !important;)
 celebritynakeds.com##.show-over-1000.async-reklam-placeholder
 oyohd.*##+js(nowoif)
-vidohd.com##+js(aopr, __Y)
 ||oyohd.*/cdn-cgi/trace$xhr,1p
 lesbian8.com##+js(aopr, decodeURI)
 amateur8.com,bigtitslust.com,ebony8.com,freeporn8.com,lesbian8.com,maturetubehere.com,sortporn.com##+js(set, flashvars.adv_pre_vast, '')
@@ -11220,12 +11207,10 @@ boobsrealm.com##iframe[style$="height: 250px;"]
 @@||chatango.com^$script,3p,domain=720pstream.app|720pstream.biz|720pstream.br|720pstream.cc|720pstream.club|720pstream.co|720pstream.co.uk|720pstream.com|720pstream.com.br|720pstream.com.tr|720pstream.de|720pstream.es|720pstream.fr|720pstream.in|720pstream.info|720pstream.io|720pstream.it|720pstream.live|720pstream.me|720pstream.net|720pstream.nl|720pstream.nu|720pstream.online|720pstream.org|720pstream.pl|720pstream.pro|720pstream.ru|720pstream.site|720pstream.to|720pstream.top|720pstream.tv|720pstream.uk|720pstream.us|720pstream.ws|720pstream.xyz
 @@||cloudfront.net^$script,3p,domain=720pstream.app|720pstream.biz|720pstream.br|720pstream.cc|720pstream.club|720pstream.co|720pstream.co.uk|720pstream.com|720pstream.com.br|720pstream.com.tr|720pstream.de|720pstream.es|720pstream.fr|720pstream.in|720pstream.info|720pstream.io|720pstream.it|720pstream.live|720pstream.me|720pstream.net|720pstream.nl|720pstream.nu|720pstream.online|720pstream.org|720pstream.pl|720pstream.pro|720pstream.ru|720pstream.site|720pstream.to|720pstream.top|720pstream.tv|720pstream.uk|720pstream.us|720pstream.ws|720pstream.xyz
 @@||sharethis.com^$script,3p,domain=720pstream.app|720pstream.biz|720pstream.br|720pstream.cc|720pstream.club|720pstream.co|720pstream.co.uk|720pstream.com|720pstream.com.br|720pstream.com.tr|720pstream.de|720pstream.es|720pstream.fr|720pstream.in|720pstream.info|720pstream.io|720pstream.it|720pstream.live|720pstream.me|720pstream.net|720pstream.nl|720pstream.nu|720pstream.online|720pstream.org|720pstream.pl|720pstream.pro|720pstream.ru|720pstream.site|720pstream.to|720pstream.top|720pstream.tv|720pstream.uk|720pstream.us|720pstream.ws|720pstream.xyz
-720pstream.*,embedsports.me,embedstream.me,reliabletv.me##.bg-dark.position-absolute
-720pstream.*,embedsports.me,embedstream.me,reliabletv.me##+js(rmnt, script, adserverDomain)
-embedsports.me,embedstream.me,reliabletv.me##+js(rmnt, script, /break;case|FingerprintJS/)
-embedsports.me,embedstream.me,reliabletv.me##+js(aeld, message)
-reliabletv.me##html > iframe[style="display: none;"]:remove()
-@@/?scode=*&stream=$xhr,domain=reliabletv.me
+720pstream.*,embedsports.me,embedstream.me##.bg-dark.position-absolute
+720pstream.*,embedsports.me,embedstream.me##+js(rmnt, script, adserverDomain)
+embedsports.me,embedstream.me##+js(rmnt, script, /break;case|FingerprintJS/)
+embedsports.me,embedstream.me##+js(aeld, message)
 ytanime.tv##+js(aopr, u_cfg)
 ytanime.tv##+js(aopw, adcashMacros)
 *$script,3p,domain=ytanime.tv
@@ -11251,16 +11236,6 @@ ytanime.tv##+js(aopw, adcashMacros)
 @@||recaptcha.net^$script,3p,domain=ytanime.tv
 ||googletagmanager.com/gtag/js^$redirect=google-analytics_analytics.js,domain=guardaserie.app|guardaserie.biz|guardaserie.br|guardaserie.cc|guardaserie.club|guardaserie.co|guardaserie.co.uk|guardaserie.com|guardaserie.com.br|guardaserie.com.tr|guardaserie.de|guardaserie.es|guardaserie.fr|guardaserie.in|guardaserie.info|guardaserie.io|guardaserie.it|guardaserie.live|guardaserie.me|guardaserie.net|guardaserie.nl|guardaserie.online|guardaserie.org|guardaserie.pl|guardaserie.pro|guardaserie.ru|guardaserie.site|guardaserie.to|guardaserie.top|guardaserie.tv|guardaserie.uk|guardaserie.us|guardaserie.ws|guardaserie.xyz
 guardaserie.*##+js(aeld, , /pop|_blank/)
-unblocked.name##+js(aopr, GetWindowHeight)
-unblocked.name##+js(aopr, decodeURIComponent)
-unblocked.name##+js(acs, adcashMacros)
-unblocked.name##[style*="decoration"]:not([style^="width"])
-unblocked.name##.cborz-bordered
-unblocked.name##.durs-bordered
-unblocked.name##+js(aost, Math.random, )
-unblocked.name##[id^="cookie"]
-||unblocked.name/zpp/*$script,domain=unblocked.name
-/hy.js$script,domain=unblocked.name
 ||icyporno.com/jss/external_pop.js
 ||icyporno.com/_ad
 icyporno.com###parrot
@@ -11453,7 +11428,7 @@ divyabhaskar.co.in##[id^="Ad"]:upward([style])
 livesport24.net##+js(acs, setTimeout, admc)
 livesport24.net##+js(aopr, Adcash)
 123moviesme.*##+js(aopr, decodeURI)
-saveshared.com,simpledownload.net##+js(aopr, String.fromCharCode)
+simpledownload.net##+js(aopr, String.fromCharCode)
 inextmovies.*##+js(nowoif)
 ||livesport24.net/*.gif$image
 hd44.com##+js(nowoif)
@@ -11506,7 +11481,6 @@ xvideos.*##ul.head__menu-line__main-menu > li:not([class]):has(> a:is(.live-cams
 ##.home a[href^="https://s.zline0.com/"]
 @@||cache.marieclaire.fr/media/videojs/videojs.ads.min.js$script,domain=marieclaire.fr
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=marieclaire.fr
-forobasketcatala.com##+js(acs, XMLHttpRequest, onreadystatechange)
 itsecuritynews.info##+js(aopr, b2a)
 itsecuritynews.info###secondary > .widget_custom_html.widget.widget_text
 ||pagead2.googlesyndication.com/pagead/$redirect=noopjs,script,domain=overbits.herokuapp.com
@@ -11589,7 +11563,6 @@ chapteria.com##+js(acs, document.createElement, ignielAdBlock)
 @@||jsdelivr.net^$script,3p,domain=wolfstream.tv
 wolfstream.*##+js(nowoif)
 eschenker.dbschenker.com##[style*="pointer-events"]:style(pointer-events:auto !important)
-||chandrabindu.net^$3p
 cekip.site##+js(no-xhr-if, ads)
 blog.receivefreesms.co.uk##+js(nostif, show)
 ||receivefreesms.co.uk^$3p
@@ -11612,8 +11585,8 @@ crazyblog.in##+js(set, blurred, false)
 cblink.crazyblog.in##.banner
 crazyblog.in##.floating-banner
 crazyblog.in##.box-main > div > p
-crazyblog.in,studyuo.com##iframe[width="300"]
-crazyblog.in,studyuo.com##div[id*="_"][style^="min-width"]
+crazyblog.in##iframe[width="300"]
+crazyblog.in##div[id*="_"][style^="min-width"]
 *$script,3p,domain=crazyblog.in
 @@||ampproject.org^$script,3p,domain=crazyblog.in
 @@||google.com^$script,3p,domain=crazyblog.in
@@ -11665,7 +11638,7 @@ pythonmatplotlibtips.blogspot.com##+js(acs, addEventListener, nextFunction)
 ||ad-doge.com^$3p
 ||webmonetiser.com^$3p
 sabishare.com##.cmp-roll
-freeiphone.fr,safemodapk.com,threezly.com,truyenbanquyen.com,veganinja.hu##+js(acs, decodeURIComponent, ai_)
+freeiphone.fr,threezly.com,truyenbanquyen.com,veganinja.hu##+js(acs, decodeURIComponent, ai_)
 ibooks.to##+js(acs, String.fromCharCode, ai_)
 muztext.com##+js(nostif, reachGoal)
 naijaray.com.ng##+js(aost, Math.floor, )
@@ -11681,8 +11654,6 @@ pornohans.com,pornoente.tv,nursexfilme.com,milffabrik.com,pornohirsch.net,pornoz
 ||xhamsterdeutsch.*^*.mp4|$media,1p
 xhamster-sexvideos.com##.vjs-overlay
 reifporn.de##+js(aeld, getexoloader)
-||german-porno-deutsch.info/*.gif$image
-german-porno-deutsch.info##[href="/acamateure.html"]
 @@||trafficfabrik.com/mine.js$script,domain=movie.momo-net.com
 momo-net.com##+js(aeld, contextmenu)
 momo-net.com##+js(aopr, document.body.appendChild)
@@ -11722,7 +11693,6 @@ game3rb.com##+js(no-fetch-if, method:HEAD)
 ||game3rb.com/sw.js^$script,1p
 game3rb.com###post-footer:has([href*="vpnatlas.com"])
 ##a[href*=".click/?z="][href*="&n"]
-*$all,domain=ytrqcxat.click
 *$script,3p,domain=game3rb.com
 @@||bootstrapcdn.com^$script,3p,domain=game3rb.com
 @@||cloudflare.com^$script,3p,domain=game3rb.com
@@ -11755,7 +11725,6 @@ charbelnemnom.com##.ezoic-ad
 charbelnemnom.com###custom_html-16
 mizugigurabia.com##+js(acs, document.addEventListener, google_ad_client)
 ||joinads.me^$3p
-||affilixxl.de^$3p
 lcpdfr.com##div.ipsMargin_bottom.ipsAreaBackground.ipsPadding\:half
 lcpdfr.com##.adSpacing
 rodude.com##+js(acs, onload)
@@ -11842,7 +11811,6 @@ hitproversion.com##.onp-sl-content:style(display:block !important)
 hitproversion.com##.onp-sl-social-locker
 @@||allsmo.com^$ghide
 allsmo.com##[id^="ezoic-pub-ad-placeholder"]
-*$xhr,redirect-rule=nooptext,domain=costumbresmexico.com
 shemalestube.com##+js(nowoif)
 shemalestube.com##.cover:style(background-image: none!important;)
 ||shemalestube.com/templates/dark/ads/
@@ -11871,8 +11839,8 @@ baikin.net##+js(aopr, google_jobrunner)
 comixzilla.com##+js(acs, document.createElement, 'script')
 unsurcoenlasombra.com##+js(aopr, google_jobrunner)
 watchmovierulz.*##+js(nowoif)
-anigogo.net,fbgo.*,javplaya.com,sbbrisk.com,sbchill.com,sbchip.*,sbflix.*,sbplay.*,sbplay2.*,sbplay3.*,sbrity.com,sbrulz.*,streamsb.*##+js(aopr, __Y)
-anigogo.net,fbgo.*,kinoking.cc,sbbrisk.com,sbchill.com,sbchip.*,sbflix.*,sbplay.*,sbplay2.*,sbplay3.*,sbrity.com,sbrulz.*,streamsb.*##+js(aopr, mm)
+fbgo.*,javplaya.com,sbbrisk.com,sbchill.com,sbchip.*,sbflix.*,sbplay.*,sbplay2.*,sbplay3.*,sbrity.com,sbrulz.*,streamsb.*##+js(aopr, __Y)
+fbgo.*,kinoking.cc,sbbrisk.com,sbchill.com,sbchip.*,sbflix.*,sbplay.*,sbplay2.*,sbplay3.*,sbrity.com,sbrulz.*,streamsb.*##+js(aopr, mm)
 streamsb.*##+js(nowoif)
 streamsb.*##+js(aopr, DoodPop)
 streamsb.*##body > div[style*="z-index:"]
@@ -11888,12 +11856,7 @@ theblissempire.com##+js(aopr, open)
 newsinlevels.com,videosinlevels.com##+js(set, sgpbCanRunAds, true)
 m2list.com##+js(nostif, debugger)
 m2list.com##+js(aopr, Adcash)
-*$script,3p,domain=m2list.com
-@@||ajax.googleapis.com^$script,3p,domain=m2list.com
-@@||cdnjs.cloudflare.com^$script,3p,domain=m2list.com
 @@||posttrack.com/$xhr,1p
-freejav.guru##+js(nostif, disableDeveloperTools)
-freejav.guru##+js(acs, eval, replace)
 sexuhot.com##+js(aopw, atOptions)
 sexuhot.com##+js(aopr, history.replaceState)
 sexuhot.com###overlay > a
@@ -11940,7 +11903,6 @@ mettablog.com##+js(aost, String.prototype.charCodeAt, ai_)
 adurly.cc##+js(aopr, app_vars.force_disable_adblock)
 adurly.cc##+js(set, blurred, false)
 filmywap.*,ofilmywap.*,kannadamasti.*,buyjiocoin.*,filmygod13.*##+js(nowoif)
-veryfastdownload.pw##+js(aopr, SmartPopunder.make)
 ucanwatch.*##+js(nowoif)
 sharegdrive.com##+js(acs, adcashMacros)
 uproxy2.biz##+js(aopr, GetWindowHeight)
@@ -11990,7 +11952,6 @@ meetdownload.com#@#.ad-slot:not(.adsbox):not(.adsbygoogle)
 @@||motoroids.com^$ghide
 motoroids.com##ins.adsbygoogle
 motoroids.com##div.AM_SINGLE_STORY_BETWEEN_CONTENT_SECOND_PARAGRAPH_RESPONSIVE
-nudeselfiespics.com##+js(noeval-if, popUnderStage)
 ||zlut.com/_ad$frame
 ||zlut.com/jss/external_pop.js
 zlut.com##.add-bottom
@@ -12136,13 +12097,6 @@ sexcams-24.com##+js(set, flashvars.protect_block, '')
 celebwhore.com,sexcams-24.com##.table
 ||wmpics.pics^$domain=sexcams-24.com
 zedge.net##+js(nano-sib, l-1)
-zetporn.com##+js(aopr, ExoLoader.serve)
-zetporn.com##+js(acs, addEventListener, -0x)
-zetporn.com##.aside-itempage-col
-/\.com\/[A-Za-z]{9,}\/[A-Za-z]{9,}\.js$/$script,1p,domain=zetporn.com
-||zetporn.com/*/custom_vast/$xhr
-*$script,3p,domain=zetporn.com
-@@||googleapis.com^$script,3p,domain=zetporn.com
 blackenterprise.com##.penci-sidebar-widgets.penci-sticky-sidebar.widget-area-1.widget-area > .theiaStickySidebar
 blackenterprise.com##.hdrbanart
 hog.*##.content__info--vis
@@ -12158,7 +12112,6 @@ hog.*##.related-view > div.title--sm
 @@||google.com^$script,3p,domain=hog.app|hog.biz|hog.br|hog.cc|hog.club|hog.co|hog.co.uk|hog.com|hog.com.br|hog.com.tr|hog.de|hog.es|hog.fr|hog.in|hog.info|hog.io|hog.it|hog.live|hog.me|hog.mobi|hog.net|hog.nl|hog.online|hog.org|hog.pl|hog.pro|hog.ru|hog.site|hog.to|hog.top|hog.tv|hog.uk|hog.us|hog.ws|hog.xyz
 @@||gstatic.com^$script,3p,domain=hog.app|hog.biz|hog.br|hog.cc|hog.club|hog.co|hog.co.uk|hog.com|hog.com.br|hog.com.tr|hog.de|hog.es|hog.fr|hog.in|hog.info|hog.io|hog.it|hog.live|hog.me|hog.mobi|hog.net|hog.nl|hog.online|hog.org|hog.pl|hog.pro|hog.ru|hog.site|hog.to|hog.top|hog.tv|hog.uk|hog.us|hog.ws|hog.xyz
 @@||videocdn.name^$script,3p,domain=hog.app|hog.biz|hog.br|hog.cc|hog.club|hog.co|hog.co.uk|hog.com|hog.com.br|hog.com.tr|hog.de|hog.es|hog.fr|hog.in|hog.info|hog.io|hog.it|hog.live|hog.me|hog.mobi|hog.net|hog.nl|hog.online|hog.org|hog.pl|hog.pro|hog.ru|hog.site|hog.to|hog.top|hog.tv|hog.uk|hog.us|hog.ws|hog.xyz
-keepvid.pw##+js(nowoif)
 justcastingporn.com,justfamilyporn.com##+js(acs, document.createElement, _htas)
 @@||smallseo.tools^$ghide
 smallseo.tools##.category_box > .col-md-6 > p
@@ -12168,12 +12121,6 @@ smallseo.tools##ins.adsbygoogle
 smallseo.tools##.text-center.col-md-8 > p
 smallseo.tools##[href^="https://grammarchecker.io/grammarly"]
 smallseo.tools##.border.p25.tracktool_banner .text-center > p
-itsguider.com##+js(aeld, load, nextFunction)
-@@||itsguider.com^$ghide
-*$script,3p,domain=itsguider.com
-@@||cloudflare.com^$script,3p,domain=itsguider.com
-@@||google.com^$script,3p,domain=itsguider.com
-@@||gstatic.com^$script,3p,domain=itsguider.com
 @@||leaklinks.com^$script,1p
 *.gif$domain=leaklinks.com,image
 ||lowendbox.com/media/banner/$frame
@@ -12334,7 +12281,6 @@ shaalaa.com##div.zxc_wrap
 @@||cyberbunkers.com^$ghide
 cyberbunkers.com##ins.adsbygoogle
 freeiphone.fr##+js(aost, Math, ai_)
-eductin.com##+js(nostif, show)
 *$xhr,removeparam=ad_config_id,domain=telequebec.tv
 ear-phone-review.com##+js(nostif, nextFunction)
 @@||ear-phone-review.com^$ghide
@@ -12344,15 +12290,6 @@ ask4movie.*##+js(nowoif)
 riotbits.com##+js(aost, String.prototype.charCodeAt, ai_)
 semprot.com##.semprotnenenmontok_adalah_pujaan_hatiku
 semprot.com##a[href^="/yum.php"]
-elahmad.com##+js(nostif, /debugger|offsetParent/)
-*$image,redirect-rule=1x1.gif,domain=elahmad.com
-*$redirect-rule=noopjs,script,domain=elahmad.com
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=elahmad.com
-elahmad.com###ad_asd
-@@||elahmad.com/tv/videojs/packages/blockadblock.min.js$script,1p
-@@||elahmad.com/tv/videojs/packages/videojs-analytics/videojs-analytics.min.js$script,1p
-elahmad.com##+js(no-fetch-if, /ads|imasdk/)
-elahmad.com##div[id^="ads"]
 kendam.com##+js(set, canRunAds, true)
 1340kbbr.com,gorgeradio.com,kduk.com,kedoam.com,kejoam.com,kelaam.com,khsn1230.com,kjmx.rocks,kloo.com,klooam.com,klykradio.com,kmed.com,kmnt.com,kpnw.com,kppk983.com,krktcountry.com,ktee.com,kwro.com,kxbxfm.com,thevalley.fm##+js(set, google_unique_id, 6)
 convert2mp3.cx##+js(nowoif)
@@ -12362,7 +12299,6 @@ tryvaga.com##+js(acs, document.addEventListener, adsBlocked)
 /images/ads.$image,redirect-rule=1x1.gif
 wttw.com##+js(set, canRunAds, true)
 @@||adsuite.io^$ghide
-worldofbin.com##+js(aopr, adBlockDetected)
 tamilbrahmins.com##+js(acs, $, test)
 @@||panelist.cint.com/assets/embed.min.js^$script,domain=surveyrewardz.com
 @@||panelist.cint.com/$frame,domain=surveyrewardz.com
@@ -12394,8 +12330,6 @@ beingtek.com##+js(set, blurred, false)
 @@||gstatic.com^$script,3p,domain=beingtek.com
 @@||recaptcha.net^$script,3p,domain=beingtek.com
 pcbeta.com##+js(aost, document.createElement, make_rand_div)
-sqlserveregitimleri.com##+js(aeld, DOMContentLoaded, adsBlocked)
-sqlserveregitimleri.com##.ai_widget
 *$3p,script,domain=dekhobd.com
 @@||cloudflare.com^$3p,script,domain=dekhobd.com
 @@||cloudflare.net^$3p,script,domain=dekhobd.com
@@ -12590,15 +12524,6 @@ straatosphere.com##html:style(overflow: auto !important;)
 liveonsat.com##+js(acs, document.getElementById, 'No')
 liveonsat.com##td[width="100%"][height="50"]
 4everproxy.com##+js(aost, foreverJQ, /document.createElement|stackDepth:2/)
-1bitspace.com,mgnet.xyz##+js(acs, addEventListener, -0x)
-mgnet.xyz##+js(acs, document.addEventListener, container.innerHTML)
-mgnet.xyz##+js(nostif, top-right, 2000)
-mgnet.xyz##+js(set, hiddenProxyDetected, false)
-mgnet.xyz##+js(nano-stb, _0x, 15000)
-1bitspace.com##+js(nano-stb, location.href, 8000)
-1bitspace.com,mgnet.xyz##.modal__overlay
-mgnet.xyz##.active.bnsLayers.is-block-touch.is-grid > .col_12.article-center
-mgnet.xyz##.bounceIn.animated.bnsLayers.is-block-touch.is-grid
 dealsfinders.blog##+js(no-fetch-if, method:HEAD)
 dealsfinders.blog##+js(nostif, show)
 dirproxy.com##+js(aost, Math, )
@@ -12709,15 +12634,11 @@ uploady.io##+js(noeval-if, replace)
 uploady.io###downloadbtn[style$="z-index: 99999;"]
 uploady.io###dlnk
 uploady.io###iframe_id
-toxicwap.us##+js(aost, Math, https)
-toxicwap.us##+js(aopr, mm)
 ||babup.com^$3p
-||toxicwap.us/sw.js$script,1p
 dvdgayonline.com##+js(aost, setTimeout, ads)
-dotadostube.com,taradinhos.com##+js(noeval-if, ads)
+taradinhos.com##+js(noeval-if, ads)
 dvdgayporn.com###clickfakeplayer[href]:remove-attr(href)
-dotadostube.com,taradinhos.com##div:has(> .video-block-happy)
-dotadostube.com##.happy-player-beside
+taradinhos.com##div:has(> .video-block-happy)
 dvdgayporn.com,taradinhos.com##.widget_custom_html
 taradinhos.com##.under-player-ad
 ||dvdgayonline.com^$3p
@@ -12748,16 +12669,11 @@ thetruedefender.com##.adsbyvli
 thetruedefender.com###text-4
 m4news.com##.demand-supply
 m4news.com###id-custom_banner
-@@||tv247.us^$ghide
-tv247.us##.afc_popup
 calculator-online.net##+js(no-fetch-if, ads)
 calculator-online.net##+js(set, load_ads, trueFunc)
 calculator-online.net##.sticky_ad
 calculator-online.net##.related_box:has(.adds):style(height: 1px !important;)
 onionplay.*###clickfkplayer[href]:remove-attr(href)
-onionplay.io###fakeplayer
-onionplay.io###dooplay_player_content .source-box:style(display: block !important;)
-onionplay.io##+js(set-attr, #dooplay_player_content .source-box iframe.metaframe[data-src]:not([src]), src, [data-src])
 iguarras.com,iputitas.net##+js(aopr, afScript)
 messitv.net##+js(aopw, atOptions)
 ||clk.asia/sw.js$script,1p
@@ -12826,7 +12742,6 @@ washingtoninformer.com##.a-772
 xozilla.xxx##+js(aost, HTMLSelectElement, Object)
 ||xozilla.xxx/player/html.php$frame,1p
 mobitool.net##+js(acs, decodeURIComponent, ai_)
-letsmakeiteasy.tech###quads-myModal
 ||ytsubme.com/assets/adblock/
 ytsubme.com##+js(nowoif, youtube)
 ytsubme.com##+js(nano-stb, aTagChange, 12000)
@@ -12843,8 +12758,8 @@ thecustomrom.com##+js(nano-stb, window.location.href, *)
 111.90.159.132##.lna-livescore-home-tabs-widget
 111.90.159.132##.slot-machine-wrapper
 111.90.159.132##.idmuvi-rp-widget.widget
-homeairquality.org,techtrim.tech##+js(no-fetch-if, googlesyndication)
-homeairquality.org,techtrim.tech##+js(no-xhr-if, googlesyndication)
+homeairquality.org##+js(no-fetch-if, googlesyndication)
+homeairquality.org##+js(no-xhr-if, googlesyndication)
 techsolveprac.com##+js(nostif, display, 5000)
 insider.com##.in-post-sticky:has(> .ad-wrapper)
 myshrinker.com##+js(set, blurred, false)
@@ -12866,7 +12781,6 @@ studybullet.com##+js(acs, b2a)
 @@||driveup.in^$ghide
 driveup.in##+js(nowoif, /^/, 0)
 @@||scatfap.com/scat-porn/modules/vids/misc_static/adverts.js
-freecourse.tech##+js(nostif, ai_)
 weszlo.com##+js(no-fetch-if, ad)
 @@||weszlo.com^$ghide
 weszlo.com##.ad-placeholder-bg
@@ -12953,16 +12867,14 @@ ubuntudde.com##+js(aopw, b2a)
 pigeonburger.xyz##+js(no-xhr-if, googlesyndication)
 autofaucet.dutchycorp.space##[href*="banner"]
 autofaucet.dutchycorp.space##[src^="blob:https://autofaucet.dutchycorp.space/"]:remove()
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,domain=coin-free.com|chinhnhacoban.com|tremamnon.com|95news.com
-*$script,3p,domain=coin-free.com|chinhnhacoban.com|95news.com
-@@||iconify.design^$script,3p,domain=coin-free.com|chinhnhacoban.com|95news.com
-@@||cloudflare.com^$script,3p,domain=coin-free.com|chinhnhacoban.com|95news.com
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,domain=coin-free.com|95news.com
+*$script,3p,domain=coin-free.com|95news.com
+@@||iconify.design^$script,3p,domain=coin-free.com|95news.com
+@@||cloudflare.com^$script,3p,domain=coin-free.com|95news.com
 coin-free.com##[id^="wpsafe-wait"]
 coin-free.com###wpsafe-generate, #wpsafe-link:style(display: block !important)
-*$script,redirect-rule=noopjs,domain=coin-free.com|chinhnhacoban.com|95news.com
-tremamnon.com##+js(aeld, DOMContentLoaded, adsBlocked)
-chinhnhacoban.com,tremamnon.com##[id^="wpsafe-generate"], #continue:style(display: block !important;)
-coin-free.com,tremamnon.com##+js(rmnt, script, htmls)
+*$script,redirect-rule=noopjs,domain=coin-free.com|95news.com
+coin-free.com##+js(rmnt, script, htmls)
 actresstoday.com##+js(acs, eval, replace)
 fastream.to##+js(aopr, afScript)
 @@||fastream.to^$script,1p
@@ -13042,7 +12954,6 @@ genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,yamiisoku.com,mmiyue.com
 ||infolinks.com/|$xhr,3p,redirect=noop.txt
 ||realsrv.com/popunder1000.js$xhr,3p,redirect=noop.txt
 ||exdynsrv.com/video-slider.js$xhr,3p,redirect=noop.txt
-mymusicreviews.com##+js(aopr, chp_adblock_browser)
 nj.com##.ad-unit[id]
 kiplinger.com##.ad-unit, .fake
 livescience.com##.widget-ads
@@ -13054,7 +12965,6 @@ m4ufree.*##+js(aopr, BetterJsPop)
 glosbe.com###topBannerContainer
 ||www.sfr.fr^$script,redirect-rule=noop.js,domain=red-by-sfr.fr
 publicflashing.me##+js(aost, console, onload)
-@@||cdn.dqst.pl/assets/ads.js$xhr,domain=tko.pl
 plotaroute.com###RightPanelAds
 plotaroute.com###AdPanelRight
 plotaroute.com###Page:style(right: 0px !important;)
@@ -13086,9 +12996,6 @@ vaa.jp,yonelabo.com###nankafix
 svetserialu.to##+js(nowoif)
 onlytech.com##+js(acs, $, test)
 /fret/meow4/*$script,3p
-scjhg5oh.fun,a-b-f-dd-aa-bb-cctwd3a.fun,mjukb26l.fun,ghajini-4urg44yg.lol##+js(nowoif)
-scjhg5oh.fun,a-b-f-dd-aa-bb-cctwd3a.fun,mjukb26l.fun,ghajini-4urg44yg.lol##+js(acs, Math, localStorage['\x)
-@@?*=$xhr,1p,1p,method=get,domain=mjukb26l.fun|ghajini-4urg44yg.lol|scjhg5oh.fun|a-b-f-dd-aa-bb-cctwd3a.fun
 akoam.*##+js(nowoif)
 porner.tv##.sources
 porner.tv##.show.mobileSources
@@ -14823,7 +14730,7 @@ chip.de##.ae-banner
 chip.de##.RUC-DownloadButton-Wrap:has(> span:has-text(/^ANZEIGE$/))
 chip.de##div:not([id], [class]):has(> div:only-child > div:only-child > a[href^="https://www.chip.de/test-kaufberatung/"]:only-child > img[src^="https://quadro.burda-forward.de/"]:only-child)
 chip.de##div:not([id], [class]):has(> div:only-child > a[href^="https://www.chip.de/test-kaufberatung/"]:only-child > img[src^="https://quadro.burda-forward.de/"]:only-child)
-www.chip.de##+js(rmnt, script, /\, [0-9]{3}\)\]\; var /)
+www.chip.de##+js(rmnt, script, /\(\'[a-zA-Z]+\'\, [0-9]{3}\)\]\) \{/)
 www.chip.de##+js(rmnt, script, /\"\,\"clickp\"\:\"[0-9]{1\,2}\"/)
 ||nah-versorger.de^$3p
 ||stopundstart.de^$3p
@@ -20903,12 +20810,14 @@ sextb.*#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classna
 sextb.*##+js(trusted-replace-argument, HTMLHtmlElement.prototype.hasAttribute, 0, json:"lang", condition, data-adfree)
 @@||sextb.net^$ghide
 @@||sextb.cc^$ghide
-sextb.cc,sextb.net##+js(no-fetch-if, /googlesyndication\.com|doubleclick|4jis50fg/)
+sextb.cc,sextb.net##+js(no-fetch-if, mode:no-cors)
 sextb.cc,sextb.net##+js(aeld, load, adLoaded)
 sextb.cc,sextb.net##+js(aeld, error, adsbygoogle)
-sextb.cc,sextb.net##+js(set, __sxNoAds, true)
+f4splay.vip,f4jav.xyz##+js(nowoif, _blank)
+roshy.tv##+js(rmnt, script, initPopunder)
+||xyz/api/spots/*$frame,3p,redirect=noop.html,domain=sextb.cc|sextb.net
 ||4jis50fg.xyz^$3p,frame,redirect=noop.html
-f4splay.vip##.f4s-pause-ad
+f4jav.xyz,f4splay.vip##.f4s-pause-ad
 ||4jis50fg.xyz^
 audinifer.com,vibuxer.com##+js(rmnt, script, window.open)
 audinifer.com,vibuxer.com##body > div[style*="2147483647"]
@@ -21246,7 +21155,7 @@ manhwaclub.net##.adult-content.censored .main-col .c-page__content:style(opacity
 fc2stream.tv,mycloudz.cc##+js(acs, document.createElement, window.open)
 veronica.uk,mycloudz.cc##div[style^="position:fixed;inset:0;z-index:2147483647;background:black;opacity:"]
 mycloudz.cc##+js(acs, $, window.open)
-mycloudz.cc##+js(nowoif)
+javhd.today,mycloudz.cc##+js(nowoif)
 ||mycloudz.cc/assets/jquery/ev1.js
 thehealthsite.com##+js(acs, EventTarget.prototype.addEventListener, onerror)
 thehealthsite.com##.adBlocker-lightbox
@@ -22874,6 +22783,7 @@ wasmarcade.com##+js(nowoif, _blank)
 ||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect=noop.js:10,domain=zeta-ai.io
 ||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,redirect=noop.js,domain=zeta-ai.io
 zeta-ai.io##+js(set, googletag._loaded_, true)
+zeta-ai.io##+js(set, googletag.pubadsReady, true)
 imgtag.co.kr##+js(nosiif, adsbygoogle)
 imgtag.co.kr##.en-pt--ad
 imgtag.co.kr##.itgp-ad
@@ -22943,6 +22853,9 @@ anobii.com##+js(aost, ResizeObserver, checkBait)
 cracked-games.org##+js(nowoif)
 cracked-games.org##+js(rmnt, script, .offsetHeight)
 ||polybuzz.ai/api/ad/
+hesgoal.ltd,hesgoal.wiki##+js(rmnt, script, .offsetHeight)
+||qzzfaxvnzi.com^
+||vjopuvukfukqub.com^
 @@*$ghide,domain=gplinks.app|gplinks.biz|gplinks.br|gplinks.cc|gplinks.club|gplinks.co|gplinks.co.uk|gplinks.com|gplinks.com.br|gplinks.com.tr|gplinks.de|gplinks.es|gplinks.fr|gplinks.in|gplinks.info|gplinks.io|gplinks.it|gplinks.live|gplinks.me|gplinks.net|gplinks.nl|gplinks.online|gplinks.org|gplinks.pl|gplinks.pro|gplinks.ru|gplinks.site|gplinks.to|gplinks.top|gplinks.tv|gplinks.uk|gplinks.us|gplinks.ws|gplinks.xyz|skrresults.com
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)
@@ -23310,7 +23223,7 @@ cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(set, b
 cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(aeld, DOMContentLoaded, history.go)
 cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(nostif, offsetHeight)
 cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(aopr, app_vars.please_disable_adblock)
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(no-fetch-if, /scorecardresearch\.com|outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com/, , {"type": "opaque"})
+cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
 cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(set, vhit.detectAdblock, falseFunc)
 ||datadropspot.pro^$all
 *$script,redirect-rule=noopjs,domain=upfilesgo.com|upfiles.app|upfiles-urls.com
@@ -23323,7 +23236,7 @@ upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, click, shouldOpenPopUp)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(set, blurred, false)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, /blur|focus/)
 upfilesgo.com,upfiles.app,upfiles-urls.com##+js(trusted-set, document.visibilityState, json:"visible")
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(no-fetch-if, /scorecardresearch\.com|outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com/, , {"type": "opaque"})
+upfilesgo.com,upfiles.app,upfiles-urls.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
 upfilesgo.com##+js(set, vhit.detectAdblock, noopFunc)
 ||centratag.com^
 rentry.co##article:has(#download-your-archive-file)
@@ -24211,7 +24124,7 @@ pahe.ink##+js(set, Event.prototype.isTrusted, false)
 *$xhr,redirect-rule=nooptext,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$xhr,image,script,frame,stylesheet,1p,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 @@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-/^https:\/\/[^\/]+\/[0-9a-z]{12}\/[^?#]+/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
+/^https:\/\/[^\/]+\/[0-9a-z]{6}[-_]?[0-9a-z]{6}\/[^?#]+/$script,1p,important,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
 pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
 pahe.plus##+js(set, blurred, false)
 pahe.plus##+js(aopr, app_vars.force_disable_adblock)
@@ -24243,6 +24156,7 @@ intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||adfractal.com^
 ||admediacore.com^
 ||antiadblockcore.org^
+||ardance.org^
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(remove-node-text, script, /adb_detected|AdBlockCheck|;break;case \$\./i)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nowoif)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(no-fetch-if, googlesyndication)

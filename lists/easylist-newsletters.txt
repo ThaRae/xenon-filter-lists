@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-06 14:28 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6114 of 6114 upstream filters, as 6113 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-07 17:06 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6115 of 6115 upstream filters, as 6114 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -3883,6 +3883,7 @@ pbssocal.org##.ui-EmailAcquisition
 biztechmagazine.com,ptitchef.com##.ui-dialog
 bestreviews.com,biztechmagazine.com,madewell.com,ptitchef.com##.ui-widget-overlay
 forums.macrumors.com##.uix_sidebarInner
+unseen-japan.com##.uj-cta
 kyivindependent.com##.ukraine-daily-side-banner
 macleans.ca##.under-article-widget-nl
 hevodata.com##.under-hero-guide-banner
