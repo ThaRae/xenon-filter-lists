@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated_at": "2026-12-07 17:06 UTC",
+  "generated_at": "2026-12-08 16:47 UTC",
   "engine": "xenon",
   "resources": {
     "file": "resources/ublock-resources.json",
@@ -26,8 +26,8 @@
       "title": "uBlock filters \u2013 Ads",
       "group": "default",
       "file": "trusted-lists/ublock-filters.txt",
-      "bytes": 2337221,
-      "sha256": "c3217338b12e7f422248c5c9ef0c954de22813eca4d85147b7d0ef3015fdfb6c",
+      "bytes": 2338205,
+      "sha256": "0a7ff16e8edbca2bebaded45e74f14a6bd8f9b6d5a01cae2c2f0716484372a6f",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -51,10 +51,10 @@
         "homepage": "https://github.com/uBlockOrigin/uAssets"
       },
       "filters": {
-        "upstream": 23308,
-        "kept": 22708,
-        "output": 24170,
-        "kept_unchanged": 22253,
+        "upstream": 23321,
+        "kept": 22717,
+        "output": 24179,
+        "kept_unchanged": 22262,
         "translated": {
           "entity-domain-expanded": 277,
           "denyallow-to-exceptions": 230,
@@ -72,7 +72,7 @@
         "dropped": {
           "needs-engine:html-filtering": 133,
           "inert:to": 81,
-          "needs-engine:procedural-operator": 73,
+          "needs-engine:procedural-operator": 75,
           "inert:csp": 63,
           "generic-exception-applied": 50,
           "needs-engine:url-rewrite": 37,
@@ -80,7 +80,7 @@
           "regex-unsupported": 24,
           "needs-engine:popup": 22,
           "engine-rejects:scriptlet-args-could-not-be-parsed": 18,
-          "needs-engine:response-rewrite": 15,
+          "needs-engine:response-rewrite": 17,
           "engine-rejects:removeparam-regex-unsupported": 9,
           "strict-party": 8,
           "engine-rejects:empty-redirection": 8,
@@ -106,8 +106,8 @@
       "title": "uBlock filters \u2013 Badware risks",
       "group": "default",
       "file": "trusted-lists/ublock-badware.txt",
-      "bytes": 135295,
-      "sha256": "2cc8840e83721154176138c29cb53132fb882a342b862c84421bbc29a2b0abeb",
+      "bytes": 135244,
+      "sha256": "d33f835d3afc241debd6d2533fe3fadd63faf1e582cf3ab85e985d8385f851b3",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -115,16 +115,16 @@
       "upstream": {
         "url": "https://ublockorigin.github.io/uAssets/filters/badware.txt",
         "includes": [],
-        "bytes": 273712,
-        "sha256": "88857ff3a15652f27a84f906f2ba86ecb33f3521c39f5f9fda778c02e4bcf34b",
+        "bytes": 273102,
+        "sha256": "6e368eedbd4443b939c44e01380e1b009874091b1b3e91975d66cda93eac52b0",
         "license_header": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
         "homepage": "https://github.com/uBlockOrigin/uAssets"
       },
       "filters": {
-        "upstream": 4872,
-        "kept": 4592,
-        "output": 4584,
-        "kept_unchanged": 4583,
+        "upstream": 4870,
+        "kept": 4590,
+        "output": 4582,
+        "kept_unchanged": 4581,
         "translated": {
           "reason-stripped": 9
         },
@@ -144,7 +144,7 @@
       "group": "default",
       "file": "trusted-lists/ublock-privacy.txt",
       "bytes": 108896,
-      "sha256": "15d4161b334dc9dfa7b0d0de8fbeef9022564ef4ba3061ef5928fb3fab3595a2",
+      "sha256": "a4e12eb6f40dabf3d34150bd7fb2730610f5b05e0e7e10a98bf94c4eaaa8a9f1",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -194,7 +194,7 @@
       "group": "default",
       "file": "trusted-lists/ublock-unbreak.txt",
       "bytes": 173836,
-      "sha256": "526108b6f2071f24b60c12d4a6e37bdcb623ea5f357a11f0ebbf2aecf7e2421c",
+      "sha256": "4286b904d9faa5fdee7a4919b9e4dd4de1bb26a43d62a5538fd9b45c28fba529",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -243,7 +243,7 @@
       "group": "default",
       "file": "trusted-lists/ublock-quick-fixes.txt",
       "bytes": 63387,
-      "sha256": "85892f9d4a34021f63635956a1ba54cebcd1b7d82a0cb71a29b215cb72b2299b",
+      "sha256": "10b5cbf02d3f65ba551c6b187346053801d2fc8f64873f3b2bfad75bf6ebe4e2",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -282,8 +282,8 @@
       "title": "AdGuard \u2013 Ads",
       "group": "ads",
       "file": "lists/adguard-generic.txt",
-      "bytes": 6490316,
-      "sha256": "0ec2a4cc81fe064e2d327a1ee6fcfb4fba547ef293fb8ffe64a28ce06050d514",
+      "bytes": 6494841,
+      "sha256": "a5ea4a105a9491503cf083045910089cabe6c2b66bb8de06d609f30172ab3bab",
       "license": "GPL-3.0",
       "license_url": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
       "license_needs_review": false,
@@ -291,16 +291,16 @@
       "upstream": {
         "url": "https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt",
         "includes": [],
-        "bytes": 4449296,
-        "sha256": "b8527ed3be68985b598092edc1ea0c0093c292236e66083113eabdb70bd47eb7",
+        "bytes": 4454109,
+        "sha256": "0b67f007bf4cfb2ec3d5c9e0fe9947c09a89c6203e676a262090243d04c33d7d",
         "license_header": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
         "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters"
       },
       "filters": {
-        "upstream": 57158,
-        "kept": 56308,
-        "output": 56730,
-        "kept_unchanged": 56140,
+        "upstream": 57279,
+        "kept": 56428,
+        "output": 56850,
+        "kept_unchanged": 56260,
         "translated": {
           "entity-domain-expanded": 117,
           "denyallow-to-exceptions": 19,
@@ -325,6 +325,7 @@
           "inert:to": 4,
           "engine-rejects:removeparam-regex-unsupported": 2,
           "engine-rejects:match-case-without-full-regex": 2,
+          "engine-rejects:punycode-error": 1,
           "generic-style": 1,
           "regex-domain": 1,
           "generic-action": 1,
@@ -338,8 +339,8 @@
       "title": "EasyList",
       "group": "ads",
       "file": "lists/easylist.txt",
-      "bytes": 2125126,
-      "sha256": "1c246a7f9995e679dda4ea56e6e4984420ecbb3aa70181a8210848c0e8fdbe9c",
+      "bytes": 2134086,
+      "sha256": "14253f38fcec0ca4715f77a365a7af2fea45045e7a9efe77a8f219a473c7809a",
       "license": "GPL-3.0-or-later OR CC-BY-SA-3.0-or-later",
       "license_url": "https://easylist.to/pages/licence.html",
       "license_needs_review": false,
@@ -347,16 +348,16 @@
       "upstream": {
         "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt",
         "includes": [],
-        "bytes": 2137389,
-        "sha256": "bb99a0e853d7a918a85cc164d6c7ef856dd9e884018bc8f9a9bbc56627c29b7f",
+        "bytes": 2145611,
+        "sha256": "2e6d267003b1d5199f2ad17ee4ed8b96019d4bb05389d23a92ee157f2ff52871",
         "license_header": "https://easylist.to/pages/licence.html",
         "homepage": "https://easylist.to/"
       },
       "filters": {
-        "upstream": 81338,
-        "kept": 81274,
-        "output": 81272,
-        "kept_unchanged": 80979,
+        "upstream": 81725,
+        "kept": 81662,
+        "output": 81660,
+        "kept_unchanged": 81367,
         "translated": {
           "extended-marker": 293,
           "hostname-anchor-completed": 2,
@@ -365,7 +366,7 @@
         "dropped": {
           "cancelled-by-generic-exception": 54,
           "needs-engine:procedural-operator": 6,
-          "inert:csp": 4
+          "inert:csp": 3
         },
         "duplicates": 2
       }
@@ -376,7 +377,7 @@
       "group": "privacy",
       "file": "lists/adguard-spyware-url.txt",
       "bytes": 101803,
-      "sha256": "0fe2a801147f8e9d971b00369c3450b7fb8a5df337a306548f39afbd85ada97a",
+      "sha256": "57bce446bc14a298bf985c296c7fa4db9e836d9910302fde897def6688ac5499",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -414,8 +415,8 @@
       "title": "EasyPrivacy",
       "group": "privacy",
       "file": "lists/easyprivacy.txt",
-      "bytes": 1503982,
-      "sha256": "0dd591b9d4f5fa1ac52d8ac49faedf3759731881706e3324a99cc5047e91870d",
+      "bytes": 1504213,
+      "sha256": "b14f4cd00209a4d93330892eeae6b6d38f2068b0fb6e00965e6c2afe57dbd56b",
       "license": "GPL-3.0-or-later OR CC-BY-SA-3.0-or-later",
       "license_url": "https://easylist.to/pages/licence.html",
       "license_needs_review": false,
@@ -423,16 +424,16 @@
       "upstream": {
         "url": "https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt",
         "includes": [],
-        "bytes": 1516634,
-        "sha256": "094ba2ef1ffd2a9f478456fd1b8f33786edfbd17cd9ce7f81d38900b59c25e8a",
+        "bytes": 1516865,
+        "sha256": "6fbf59ccfeede1f1e3e24781b0ffec10e5532f99067830399921231a29e5f44e",
         "license_header": "https://easylist.to/pages/licence.html",
         "homepage": "https://easylist.to/"
       },
       "filters": {
-        "upstream": 56959,
-        "kept": 56955,
-        "output": 56950,
-        "kept_unchanged": 56946,
+        "upstream": 56971,
+        "kept": 56967,
+        "output": 56962,
+        "kept_unchanged": 56958,
         "translated": {
           "hostname-anchor-completed": 8,
           "entity-domain-expanded": 1
@@ -450,8 +451,8 @@
       "title": "Online Malicious URL Blocklist",
       "group": "malware",
       "file": "lists/urlhaus-1.txt",
-      "bytes": 17312874,
-      "sha256": "4c2c05110c6d05b06f031b716534b5dca1feedd684d6dc1bae5578ea50a3881b",
+      "bytes": 20051069,
+      "sha256": "af01443bc4372452efd85f8fa589d379037cec7c02ee7f2c9a6b5556c381a6de",
       "license": "CC0-1.0",
       "license_url": "https://gitlab.com/malware-filter/urlhaus-filter#license",
       "license_needs_review": false,
@@ -459,16 +460,16 @@
       "upstream": {
         "url": "https://malware-filter.gitlab.io/urlhaus-filter/urlhaus-filter-vivaldi-online.txt",
         "includes": [],
-        "bytes": 17312490,
-        "sha256": "c0f1ce51c7cf9cadf6a31926bdbc5956b1e29f176f8c1e599f9f86cde58e7e04",
+        "bytes": 20050685,
+        "sha256": "49e69f0ab03ddb0f2d5da6f849e09b463084d5b388834ee5ddcf2495f9d4de54",
         "license_header": "https://gitlab.com/malware-filter/urlhaus-filter#license",
         "homepage": "https://gitlab.com/malware-filter/urlhaus-filter#malicious-url-blocklist"
       },
       "filters": {
-        "upstream": 152831,
-        "kept": 152831,
-        "output": 152831,
-        "kept_unchanged": 152831,
+        "upstream": 180284,
+        "kept": 180284,
+        "output": 180284,
+        "kept_unchanged": 180284,
         "translated": {},
         "dropped": {},
         "duplicates": 0
@@ -479,8 +480,8 @@
       "title": "AdGuard \u2013 Cookie Notices",
       "group": "annoyances",
       "file": "lists/adguard-cookies.txt",
-      "bytes": 1323060,
-      "sha256": "1f03a3ba0dbc83d71368e526adbb421ce9e0dd951465560bfbb3057061e1af18",
+      "bytes": 1323479,
+      "sha256": "78f23c6c7a3d6ee3d268aaa82e97c896866cf13dcffc16b625bb97965a2538fc",
       "license": "GPL-3.0",
       "license_url": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
       "license_needs_review": false,
@@ -488,16 +489,16 @@
       "upstream": {
         "url": "https://filters.adtidy.org/extension/ublock/filters/18.txt",
         "includes": [],
-        "bytes": 1509203,
-        "sha256": "f43162240bee04ae3101cb7d9dfb7c1880235afdfc1be447fdc49f2e45e41ea3",
+        "bytes": 1509669,
+        "sha256": "89c28a179658cc989fc05ce7f1958ccda3ee4a2f47c9a85912b681e2fde9e4f8",
         "license_header": "https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE",
         "homepage": "https://github.com/AdguardTeam/AdguardFilters#adguard-filters"
       },
       "filters": {
-        "upstream": 20961,
-        "kept": 20902,
-        "output": 20901,
-        "kept_unchanged": 20888,
+        "upstream": 20968,
+        "kept": 20909,
+        "output": 20907,
+        "kept_unchanged": 20895,
         "translated": {
           "entity-domain-expanded": 13,
           "regex-lowercase-safe": 1
@@ -505,7 +506,7 @@
         "dropped": {
           "needs-engine:procedural-operator": 59
         },
-        "duplicates": 1
+        "duplicates": 2
       }
     },
     {
@@ -513,8 +514,8 @@
       "title": "EasyList \u2013 Cookie Notices",
       "group": "annoyances",
       "file": "lists/fanboy-cookiemonster.txt",
-      "bytes": 1197756,
-      "sha256": "9eb13b82232f6d2a8feb7960a4b0ade0f43160a6fbbe874ac924f743b8996c88",
+      "bytes": 1198397,
+      "sha256": "13bb53251e31742205a97e551701f33d2e9245ac7f4db735e73d1048f323e666",
       "license": "GPL-3.0-or-later OR CC-BY-SA-3.0-or-later",
       "license_url": "https://easylist.to/pages/licence.html",
       "license_needs_review": false,
@@ -522,16 +523,16 @@
       "upstream": {
         "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt",
         "includes": [],
-        "bytes": 1222576,
-        "sha256": "7998428142026a0eabf1a695f2b8f4127ce0e7e309ca05e04203e476ecad532e",
+        "bytes": 1223217,
+        "sha256": "7af9882be2778fea03856168f046147d695a3eee11ec877c7677590b5ea8c0aa",
         "license_header": "https://easylist.to/pages/licence.html",
         "homepage": "https://github.com/easylist/easylist#fanboy-lists"
       },
       "filters": {
-        "upstream": 28253,
-        "kept": 28253,
-        "output": 28251,
-        "kept_unchanged": 28191,
+        "upstream": 28256,
+        "kept": 28256,
+        "output": 28254,
+        "kept_unchanged": 28194,
         "translated": {
           "extended-marker": 58,
           "entity-domain-expanded": 4
@@ -546,7 +547,7 @@
       "group": "annoyances",
       "file": "trusted-lists/ublock-cookies-easylist.txt",
       "bytes": 315881,
-      "sha256": "76172904a94a73d16d044584e19e81810fccad87072e49334501c5a84a912491",
+      "sha256": "43e9975a736a9d461e0060d7f88abdf59a72118baca91c39bdd1da33caa41742",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
@@ -579,8 +580,8 @@
       "title": "EasyList \u2013 Newsletter Notices",
       "group": "annoyances",
       "file": "lists/easylist-newsletters.txt",
-      "bytes": 293688,
-      "sha256": "7052cf573e81643e3166ad9de84c83fbbafdf736ceef58efc8fa145a973300e9",
+      "bytes": 293837,
+      "sha256": "50504582a5f690b5856c6fcaf7046ac09bef2531ed5be3502b5c4bcbd86b25fc",
       "license": "GPL-3.0-or-later OR CC-BY-SA-3.0-or-later",
       "license_url": "https://easylist.to/pages/licence.html",
       "license_needs_review": false,
@@ -588,16 +589,16 @@
       "upstream": {
         "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt",
         "includes": [],
-        "bytes": 305075,
-        "sha256": "146717e3f947d0ba448db5374ff5fe1e099392f7df514a6d5244a1eacc85a47c",
+        "bytes": 305224,
+        "sha256": "b84b421c8a839d6527199d40ff982ffa714ebbe614902519e91e1878d2e4fd58",
         "license_header": "https://easylist.to/pages/licence.html",
         "homepage": "https://easylist.to/"
       },
       "filters": {
-        "upstream": 6115,
-        "kept": 6115,
-        "output": 6114,
-        "kept_unchanged": 5881,
+        "upstream": 6118,
+        "kept": 6118,
+        "output": 6117,
+        "kept_unchanged": 5884,
         "translated": {
           "extended-marker": 233,
           "plain-hostname": 1
@@ -612,7 +613,7 @@
       "group": "annoyances",
       "file": "lists/easylist-notifications.txt",
       "bytes": 72476,
-      "sha256": "ffb158605657f0c7ed2d4e9f6cfebc4d630a6127f640f1898b752e75526b4d1d",
+      "sha256": "bf0496582847c805bb43af401dfddff4169781446d58fd623ae55c45deb902dd",
       "license": "GPL-3.0-or-later OR CC-BY-SA-3.0-or-later",
       "license_url": "https://easylist.to/pages/licence.html",
       "license_needs_review": false,
@@ -643,7 +644,7 @@
       "group": "annoyances",
       "file": "trusted-lists/ublock-annoyances.txt",
       "bytes": 257307,
-      "sha256": "601b8dc28a83dc80d63416ee87a5f3214c5e14b1ed911419adccbc5b0ced6ef9",
+      "sha256": "4a0586903c1b00d65ee2947a6ba5137778665567fefd38c7cb49fabe0d99221f",
       "license": "GPL-3.0",
       "license_url": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "license_needs_review": false,
