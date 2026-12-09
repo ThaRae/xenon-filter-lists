@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/privacy.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-08 16:47 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 1553 of 1834 upstream filters, as 1702 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-09 19:00 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 1554 of 1835 upstream filters, as 1703 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||google-analytics.com/analytics.js$script,xhr,redirect=google-analytics_analytics.js:5
@@ -465,6 +465,7 @@ huntress.com##+js(set-local-storage-item, /builderVisitorId|snowplowOutQueue_cf/
 flo.com.tr##+js(remove-cookie, bunsar_visitor_id, when, scroll keydown)
 flo.com.tr##+js(set-local-storage-item, /__anon_id|efl-uuid/, $remove$)
 gala.com##+js(set-local-storage-item, _gal1, $remove$)
+$removeparam=googsrc
 $removeparam=gbraid
 $removeparam=wbraid
 $removeparam=gclsrc
