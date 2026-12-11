@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/annoyances.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-10 20:56 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 3377 of 3431 upstream filters, as 3374 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-11 22:00 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 3378 of 3432 upstream filters, as 3375 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ilovevaldinon.it##+js(acs, document.oncontextmenu)
@@ -917,7 +917,7 @@ tvnoov.com##+js(set, HTMLDivElement.prototype.oncontextmenu, trueFunc)
 televid.top,ontvtime.ru,zhdcdn1.li,freecam.ro##+js(aeld, contextmenu)
 televizia.org,webcamromania.ro##+js(aeld, contextmenu, preventDefault)
 canale-tv.net,tvron.*##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
-iplayerhls.com,morencius.com,hanerix.com,vibuxer.com,audinifer.com##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
+iplayerhls.com,morencius.com,hanerix.com,vibuxer.com,audinifer.com,minochinos.com,callistanise.com,bysefujedu.com##+js(set, HTMLDivElement.prototype.oncontextmenu, null)
 buzau.net##+js(aeld, contextmenu)
 newslive.com,livenewschat.eu##+js(aeld, contextmenu, preventDefault)
 kwik.cx##+js(aeld, contextmenu, preventDefault)
@@ -1007,6 +1007,7 @@ lesoleil.com##.leader-board-container
 adult-tv-channels.click##+js(set-session-storage-item, adp-closed, 1)
 neoseeker.com##+js(nostif, whetherdo)
 neoseeker.com##+js(rmnt, script, raptiveAdblockDetected)
+abyssplayer.com##.vjs-adblock-note
 ||holyclock.com^$3p
 ||shomershabes.com^$3p
 ||shomershabes.co.il^$3p
