@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-11 22:00 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6119 of 6119 upstream filters, as 6118 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-12 20:48 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6120 of 6120 upstream filters, as 6119 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -2599,6 +2599,7 @@ anthropocenemagazine.org,diycarserviceparts.co.uk,factkeepers.com,nutritioncare.
 realestatemagazine.ca##.et_newsletter_area
 sammyguru.com##.et_pb_row_0_tb_footer
 cocktailsaway.com##.et_pb_widget
+androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
 captainaltcoin.com##.exit-intent-acm
 bookmundi.com##.exit-modal
 publicdomainreview.org##.exit-modal__shade
