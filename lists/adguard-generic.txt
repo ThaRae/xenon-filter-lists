@@ -2,8 +2,8 @@
 ! Source: https://filters.adtidy.org/extension/ublock/filters/2_without_easylist.txt
 ! Homepage: https://github.com/AdguardTeam/AdguardFilters#adguard-filters
 ! License: GPL-3.0 (https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-12 20:48 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 56490 of 57340 upstream filters, as 56910 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-13 19:58 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 56485 of 57334 upstream filters, as 56905 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||app.mirozen.com^$3p
@@ -14843,7 +14843,7 @@ exeygo.com,exe-links.com##+js(no-setTimeout-if, checkAdblockUser)
 @@||exeygo.com^$generichide
 exeygo.com##+js(prevent-fetch, method:HEAD)
 softwaresolutionshere.com,freevpshere.com#@##leaderboard.ad
-softwaresolutionshere.com,freevpshere.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+softwaresolutionshere.com,freevpshere.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ckk.ai,xpshort.com#@#.ad-BANNER
 biolink.webtena.com,lite.liiingo.com##+js(no-setTimeout-if, ad_blocker_detector_modal)
 ##.ad-space:not(.textads)
@@ -15418,7 +15418,7 @@ uploadcloud.pro###container > div[id]:has(> div[class][style^="z-index: 999999; 
 up-4ever.net##+js(abort-on-property-write, __u4AbInit)
 ||cdn.jsdelivr.net/gh/The-3Labs-Team/js-anti-adblock@main/dist/antiAdBlocker.min.ob.js
 lineup11.net##+js(no-setTimeout-if, offsetHeight===0)
-minecraft-heads.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+minecraft-heads.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 @@||walftech.com^$generichide
 walftech.com##+js(no-window-open-if, _blank, 1)
 walftech.com##+js(no-setTimeout-if, window.getComputedStyle)
@@ -16231,12 +16231,10 @@ porn4f.org##+js(prevent-fetch, adsbygoogle)
 ipacrack.com##+js(prevent-fetch, thaudray.com)
 scimagoir.com,scimagojr.com##+js(addEventListener-defuser, load, msg_adblock_title)
 weshare.is,skycall.online##+js(prevent-fetch, pagead2.googlesyndication.com)
-myfxbook.com#@#.ad-box:not(#ad-banner):not(:empty)
 myfxbook.com#@#a[href^="https://pubads.g.doubleclick.net/"]
 myfxbook.com##+js(no-setTimeout-if, 0===!this.#ns())
 mediafire.com#@#.ad_unit
 mediafire.com##+js(set-constant, google_tag_manager, false)
-rimworldbase.com#@#.ad-box:not(#ad-banner):not(:empty)
 rimworldbase.com##+js(no-setTimeout-if, hasAdblock())
 worldmak.com##+js(remove-node-text, script, detectAdBlock)
 datanaukri.com,moviemaniak.com##+js(abort-on-stack-trace, Array.prototype.includes, adblockTrigger)
@@ -16388,7 +16386,7 @@ reverse-dictionary.virock.org##+js(set-constant, adsbygoogle, [])
 ludwig-van.com###ad_blocker
 ludwig-van.com#@##sidebar_ads
 getpaidtowritearticle.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-ebay.*#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+ebay.*#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 ebay.*###gh-bulletin-det[style*="height:1px"]:style(display: block !important;)
 @@||static.doubleclick.net/instream/ad_status.js$domain=3dzip.org
 @@||s.nitropay.com/ads-437.js$domain=wago.io
@@ -16745,7 +16743,6 @@ dsharer.com##+js(set-constant, showada, true)
 @@||drivemoe.com/-ads-banner.js
 drivemoe.com##+js(set-constant, showada, true)
 holiholic.com##+js(abort-on-property-read, initBlocked)
-snay.io#@#.ad-box:not(#ad-banner):not(:empty)
 snay.io##+js(no-setInterval-if, hasAdBlock)
 vectr.com##+js(no-setTimeout-if, showAdBlockDialog)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=copyseeker.net
@@ -16928,7 +16925,7 @@ techedubyte.com#@#[data-ad-width]
 techedubyte.com#@#[data-ad-module]
 techedubyte.com#@#[data-ad-manager-id]
 techedubyte.com#@#.ad-slot
-techedubyte.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+techedubyte.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 techedubyte.com##.adsbygoogle.Ad-Container.sidebar-ad.ad-slot.ad.ads.doubleclick.ad-placement.ad-placeholder.adbadge.BannerAd.adsbox:style(display: block !important;)
 @@||filelions.*/js/boxad.js
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=technorozen.com
@@ -17079,7 +17076,6 @@ free-sms-receive.com##+js(no-setTimeout-if, adb-mask, 1000)
 appnee.com##+js(abort-current-script, document.getElementById, alert)
 heavy.com###fp-popup-modal
 heavy.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-participation.dtect.io#@#.ad-box:not(#ad-banner):not(:empty)
 codingbeautydev.com###ez-content-blocker-container
 codingbeautydev.com##+js(set-constant, ezDetectAardvark, noopFunc)
 mcafee-com.com##+js(abort-current-script, document.createElement, adsBlocked)
@@ -17180,7 +17176,7 @@ bedfix.wurstclient.net#@#ins.adsbygoogle[data-ad-slot]
 bedfix.wurstclient.net##ins[data-ad-client^="ca-pub-"]:remove()
 ||mycoding.id/assets/seosecret/seosecretidnblockads.js
 ytstv.me,ytstvmovies.*##+js(abort-current-script, document.createElement, adsbygoogle.js)
-globalnews.ca#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+globalnews.ca#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 @@||tvfreak.cz/*/pubfig.min.js
 thequint.com##.textads.banner-ads.banner_ads.ad-unit.ad-zone.ad-space.adsbox:style(display: block !important;)
 javgg.net,javgg.co#@##AD_160
@@ -17672,7 +17668,6 @@ fastssh.com##+js(prevent-fetch, /pagead2\.googlesyndication\.com|www3\.doublecli
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,domain=fastssh.com
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xhr,redirect=googlesyndication_adsbygoogle.js,domain=fastssh.com,important,script
 @@||fastssh.com/dfp.min.js
-fastssh.com#@#.ad-box:not(#ad-banner):not(:empty)
 fastssh.com#@#.ad-wrapper
 ||ad-delivery.net/px.gif?$image,redirect=1x1.gif,domain=explorecams.com,important
 @@||ad-delivery.net/px.gif?$domain=explorecams.com
@@ -17780,7 +17775,6 @@ opentunnel.net#@#.textad
 opentunnel.net##body .textad:style(display: block !important;)
 opentunnel.net##+js(no-xhr-if, ad.plus)
 howdy.id##+js(prevent-fetch, /www3\.doubleclick\.net|pagead2\.googlesyndication\.com/)
-howdy.id#@#.ad-box:not(#ad-banner):not(:empty)
 howdy.id#@#.ad-wrapper
 supercloudsms.com###adb-mask
 @@||pagead2.googlesyndication.com/pagead/*?fcd=true$domain=adshnk.com
@@ -17792,7 +17786,6 @@ kpopjams.com###add-blocker-wrapper
 modshost.net###wrapfabtest:style(height: 1px !important; display: block !important;)
 gpudrops.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||woiden.id/dist/js/red.js
-woiden.id#@#.ad-box:not(#ad-banner):not(:empty)
 woiden.id#@#.ad-wrapper
 zeroupload.com###superadblocker
 zeroupload.com##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -18540,7 +18533,7 @@ hideandseek.world##+js(set-constant, canRunAds, true)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=toyoheadquarters.com
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication_adsbygoogle.js,important,domain=toyoheadquarters.com
 minecraftraffle.com##+js(abort-current-script, awm, window.location)
-check-plagiarism.com#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+check-plagiarism.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 check-plagiarism.com##body #detect[class]:style(display: block !important;)
 check-plagiarism.com##+js(set-constant, google_jobrunner, noopFunc)
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication_adsbygoogle.js,domain=check-plagiarism.com
@@ -19650,7 +19643,6 @@ offidocs.com##body > div[style*="text-align: center; z-index: 90000;"]
 @@||houstonpress.com/js_cache/ads.js
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=ditchthecarbs.com
 @@||phoenixnewtimes.com/js_cache/ads.js^
-surfline.com#@#.ad-box:not(#ad-banner):not(:empty)
 @@||cdn-surfline.com/quiver/*/scripts/$domain=surfline.com
 thememypc.net##.ABD_display_adblock:style(display: none!important;)
 thememypc.net##.ABD_display_noadblock:style(display: block!important;)
@@ -21133,6 +21125,9 @@ mob.hr###billboard_ad_container
 mob.hr##.side_banner
 ||mob.hr/blog/wp-content/uploads/noviupload/NOA-E1-BANNER
 ||mob.hr^*-300x250.
+||titulky.com/myban
+titulky.com##div[id^="head_"]:has(> div[id^="head_"][style]:only-child)
+titulky.com#@#+js(set, xmxalr, )
 pluska.sk###main-content > div.wrapper-padding:has(> div[style*="flex-grow:"] > div[id^="main-advertisement-wrapper"])
 pluska.sk##div[style*="flex-grow:"]:has(> div[id^="main-advertisement-wrapper"])
 startitup.sk##div[id*="taboola"]
