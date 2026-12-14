@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/privacy-removeparam.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-13 19:58 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 2541 of 2749 upstream filters, as 2635 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-14 22:46 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 2539 of 2747 upstream filters, as 2633 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 $removeparam=pjclid
@@ -2370,7 +2370,6 @@ $removeparam=search_domain,domain=ya.ru|yandex.app|yandex.biz|yandex.br|yandex.b
 ||google.*/search$removeparam=oq
 ||google.*/search$removeparam=oe
 ||google.*/websearch$removeparam=visit_id
-||google.*/search$removeparam=sa
 ||google.*/search$removeparam=source
 ||google.*/search$removeparam=aqs
 ||google.*/search$removeparam=sourceid
@@ -2380,7 +2379,6 @@ $removeparam=search_domain,domain=ya.ru|yandex.app|yandex.biz|yandex.br|yandex.b
 ||google.*/search$removeparam=uds
 ||google.*/search$removeparam=fbs
 ||google.*/search$removeparam=iflsig
-||google.*/search$removeparam=sstk
 ||google.*/webhp$removeparam=sca_esv
 ||google.*/webhp$removeparam=ved
 ||google.*/maps$removeparam=sca_esv
