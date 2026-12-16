@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/filters.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-16 01:16 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 22731 of 23327 upstream filters, as 24193 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-16 16:01 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 22729 of 23325 upstream filters, as 24191 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 *_ad_$media,domain=youtube.com,3p
@@ -12869,9 +12869,6 @@ dirp.me##+js(aopr, puShown)
 dirp.me##[data-href^="/vpn"]
 dirp.me##[id]:has-text(Provider)
 boainformacao.com.br##+js(no-xhr-if, adsbygoogle)
-pinterest.com##a[href*="&epik="]:upward([data-grid-item])
-pinterest.com##+js(json-edit, ..data.*[?.story_pin_data.has_affiliate_products==true])
-pinterest.com##+js(edit-inbound-object, Object.getPrototypeOf, 0, .payload.response.resource_response.data.*[?.is_promoted==true])
 pinterest.com##+js(edit-outbound-object, Array.prototype.filter, $.*[?.is_promoted==true])
 @@||pinterest.com^$ghide
 distrowatch.org##[href*="3cx"]:upward(tbody)
@@ -22876,6 +22873,7 @@ porofessor.gg##+js(rmnt, script, poroAdblockWall)
 express.co.uk##div[style^="bottom: 0px; left: 0px; position: fixed; width:"][style*="z-index: "]
 ||tranimaci.com/api/ads?$xhr,1p
 tranimaci.com##+js(trusted-replace-argument, JSON.parse, 0, repl:/"preRollAds":/"noPreRollAds":/, condition, preRollAds)
+@@||lequipe.fr^$ghide
 @@*$ghide,domain=gplinks.app|gplinks.biz|gplinks.br|gplinks.cc|gplinks.club|gplinks.co|gplinks.co.uk|gplinks.com|gplinks.com.br|gplinks.com.tr|gplinks.de|gplinks.es|gplinks.fr|gplinks.in|gplinks.info|gplinks.io|gplinks.it|gplinks.live|gplinks.me|gplinks.net|gplinks.nl|gplinks.online|gplinks.org|gplinks.pl|gplinks.pro|gplinks.ru|gplinks.site|gplinks.to|gplinks.top|gplinks.tv|gplinks.uk|gplinks.us|gplinks.ws|gplinks.xyz|skrresults.com
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)
