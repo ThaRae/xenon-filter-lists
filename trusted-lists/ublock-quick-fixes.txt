@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-18 11:23 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 425 of 456 upstream filters, as 426 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-19 10:49 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 434 of 465 upstream filters, as 435 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 @@||hb.vntsm.com/v4/live/vms/sites/aternos.org/index.js$script,domain=aternos.org
@@ -428,6 +428,15 @@ intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la#
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.replaceChild, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceWith, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.replaceChildren, Document.prototype.write Document.prototype.writeln Document.prototype.adoptNode Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.create, null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Object.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Reflect.setPrototypeOf, |null, abort, /^stackDepth:\d+(?:\t [^\t]*(?:injectedScript|inlineScript)[^\t]*)*(?:\t https?:\/\/[^\t ]+\/script\.min\.js[^\t ]*)+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, |/[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.writeln, |/[Ss][Hh][Aa][Dd][Oo][Ww][Rr][Oo][Oo][Tt]/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.write, /<[Tt][Ee][Mm][Pp][Ll][Aa][Tt][Ee]\s*$/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##:xpath('//*[contains(local-name(),"-")][@class][not(@id)][contains(@style,"z-index")]')
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:not(iframe)[class]:not([id])[style*="z-index:"][style*="position:"]:not(:has(iframe))
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##*:has(> style:first-child:has-text(all:initial))
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
 @@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com

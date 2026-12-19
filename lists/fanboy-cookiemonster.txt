@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt
 ! Homepage: https://github.com/easylist/easylist#fanboy-lists
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-18 11:23 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 28266 of 28266 upstream filters, as 28264 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-19 10:49 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 28269 of 28269 upstream filters, as 28267 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -consent-banner-
@@ -17243,6 +17243,7 @@ glashuette-original.com###js_dataNnoticeBackdrop
 glashuette-original.com###js_dataNnoticeBtns
 juno.co.uk###juno-cookie-consent
 2game.com###jvCookiePopup
+knoxcall.com###kc-consent-banner
 chipotle.com###ketch-consent-banner
 forbes.com###ketch-consent-overlay
 carmax.com###kmx-privacy-popup
@@ -18627,6 +18628,7 @@ audi.com##.ensPrivacyManager
 crunchyroll.com##.erc-anonymous-consent
 communitymarkethub.com##.et-cookies-popup-wrapper
 ml-quant.com##.ettof6h4
+blog.vvauban.com##.eu-cookie-notification-dialog
 airproducts.co.uk##.eu-dp
 componentsearchengine.com##.eu-message
 hotelesmares.com,niedersteinhof.it,skinmc.net##.eu-popup
@@ -26683,6 +26685,7 @@ avtocod.ru##cookie-accept-terms
 vmeste.mosreg.ru##dd-cookie-accept-banner
 sostav.ru##div:has(> p>a[href$="/page/policy"])
 rabota.sber.ru##div[class*="styled__CookieWrapper-"]
+mos.ru##div[class^="AcceptCookies_acceptCookies_"]
 meta-ratings.kz,metarating.com.ua,metaratings.by,metaratings.ru,metaratings.tj##div[class^="CookieAllowance-module-"]
 ggsel.net##div[class^="CookieBanner-module"]
 sberbank.com,sberbank.ru##div[class^="CookieWarning-"]
