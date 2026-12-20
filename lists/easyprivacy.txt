@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-19 10:49 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 57083 of 57087 upstream filters, as 57078 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-20 10:53 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 57090 of 57094 upstream filters, as 57085 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 &&sub19=undefined&sub20=undefined
@@ -462,6 +462,7 @@
 /awpys.log
 /awstats.js
 /awstats_misc_tracker
+/ayAnalytics.js
 /azion-pulse.js
 /aztracker.js
 /azzas-tracker-web@
@@ -6884,6 +6885,7 @@ omni.soundestlink.com$image
 ||anontimes.com^
 ||answerswave.com^
 ||anxiousapples.com^
+||apeorganics.com^
 ||applocus.com^
 ||applyless.com^
 ||appsecstudio.com^
@@ -6987,6 +6989,7 @@ omni.soundestlink.com$image
 ||berrytots.com^
 ||berserkhydrant.com^
 ||bestboundary.com^
+||bestcaradvice.com^
 ||bestclimbers.net^
 ||bestcoffeemachine.net^
 ||bestpriceonly.com^
@@ -7102,6 +7105,7 @@ omni.soundestlink.com$image
 ||brownboxgroup.com^
 ||browndogmanor.com^
 ||brownmouse.net^
+||browsecasts.com^
 ||browserguides.net^
 ||bruisebaseball.com^
 ||brunchforher.com^
@@ -7412,6 +7416,7 @@ omni.soundestlink.com$image
 ||dapperdiscussion.com^
 ||darkartsyoga.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
@@ -7441,6 +7446,7 @@ omni.soundestlink.com$image
 ||degreechariot.com^
 ||delicatecascade.com^
 ||deliciousducks.com^
+||deliciousrev.com^
 ||deltadigs.com^
 ||deluxecrate.com^
 ||demorewards.com^
@@ -7456,6 +7462,7 @@ omni.soundestlink.com$image
 ||dessertwhiskey.com^
 ||detailedgovernment.com^
 ||detailedkitten.com^
+||detailmgr.com^
 ||detectdinner.com^
 ||detectdiscovery.com^
 ||detourgame.com^

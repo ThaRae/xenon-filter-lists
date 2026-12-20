@@ -2,7 +2,7 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/annoyances-cookies.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-19 10:49 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Converted by xenon-ublock on 2026-12-20 10:53 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
 ! Kept 2388 of 2390 upstream filters, as 2378 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
@@ -2211,8 +2211,8 @@ teippimestarit.fi##+js(trusted-set-cookie, consent-policy, %7B%22ess%22%3A1%2C%2
 supreme.com##+js(trusted-set-local-storage-item, cookie_bar, 'manually closed')
 helsenorge.no##+js(trusted-set-cookie, HN-Cookie-Consent, base64:eyJWaWRlb0Nvb2tpZXMiOnRydWUsIkFuYWx5dGljc0Nvb2tpZXMiOmZhbHNlfQ==, , , domain, .helsenorge.no)
 imaios.com##+js(trusted-click-element, div#continueWithoutAccepting, , 1000)
-autotrack.nl,myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,www.dpgmediagroup.com##+js(trusted-click-element, [id^="pg-"][id*="shadow"] >>> button#pg-accept-btn)
-myprivacy.dpgmediagroup.net##+js(set-cookie, dummy, 1, , reload, 1)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(aeld, click, /isTrusted.*stopImmediatePropagation/)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(trusted-click-element, body > div[id] >>> #pg-modal #pg-accept-btn)
 viper.patriotmemory.com##+js(trusted-set-cookie, fs-cc, %257B%2522id%2522%253A%2522WsCwWq4mY23eR7nPDUKlP%2522%252C%2522consents%2522%253A%257B%2522analytics%2522%253Afalse%252C%2522essential%2522%253Atrue%252C%2522marketing%2522%253Afalse%252C%2522personalization%2522%253Atrue%252C%2522uncategorized%2522%253Afalse%257D%257D, 1year)
 migros.com.tr##+js(trusted-set-cookie, cookieSettings, %7B%22indicatorSeen%22%3Atrue%2C%22analyseCookies%22%3Afalse%2C%22marketingCookies%22%3Afalse%2C%22systemCookies%22%3Afalse%7D)
 migros.com.tr##+js(trusted-set-local-storage-item, efl-saved-consent, '{"categories":{"essential":true,"functional":false,"marketing":false,"other":false}}')

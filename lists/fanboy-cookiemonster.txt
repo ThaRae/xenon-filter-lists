@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt
 ! Homepage: https://github.com/easylist/easylist#fanboy-lists
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-19 10:49 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 28269 of 28269 upstream filters, as 28267 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-20 10:53 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 28270 of 28270 upstream filters, as 28268 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -consent-banner-
@@ -16831,6 +16831,7 @@ lucidsamples.com###blocksplash
 ab-biotics.com###bloquar_web
 marketplace.china-crunch.com###bls_cookie
 airfleets.net###blur
+bynogame.com###bngCookie
 afootballreport.com###botnot
 helitecnics.com###botonfooter
 neilpatel.com###bottom-bar
@@ -22560,7 +22561,7 @@ todoist.com##+js(set-local-storage-item, cookie-consent, '"denied"')
 gptgirlfriend.online##+js(set-local-storage-item, cookie-consent, 1)
 cua.ai##+js(set-local-storage-item, cookie-consent, accepted)
 addonup.com##+js(set-local-storage-item, cookie-consent, declined)
-emergetools.com##+js(set-local-storage-item, cookie-consent, false)
+emergetools.com,quantumcanary.org##+js(set-local-storage-item, cookie-consent, false)
 chessarena.gg##+js(set-local-storage-item, cookie-consent, necessary)
 intunedhq.com,openhardware.directory##+js(set-local-storage-item, cookie-consent, rejected)
 atlas.workland.com,jmonline.com.br,virginexperiencedays.co.uk##+js(set-local-storage-item, cookie-consent, true)
