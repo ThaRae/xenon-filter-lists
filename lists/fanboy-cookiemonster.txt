@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt
 ! Homepage: https://github.com/easylist/easylist#fanboy-lists
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-20 10:53 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 28270 of 28270 upstream filters, as 28268 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-21 13:03 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 28269 of 28269 upstream filters, as 28267 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -consent-banner-
@@ -12089,7 +12089,6 @@
 ##.css-cookie-banner
 ##.ct-cookie-consent-pop
 ##.ct-cookies-content
-##.ct-drawer-canvas
 ##.ct-ultimate-gdpr-cookie-fullPanel-overlay
 ##.cta-cookie
 ##.ctl_CookieWarning
@@ -16963,7 +16962,7 @@ peterchristian.co.uk,peterchristianoutfitters.com###cookie-acceptancce
 roguefitness.com###cookie-agree
 animatetimes.com,flagma.by,klook.com,opl.co.il###cookie-agreement
 shop.naturtrend.com###cookie-appliance-popup-box
-bing.com###cookie-banner
+bing.com,peachymango.org###cookie-banner
 team.repair###cookie-banner-ID
 vehgroshop.be###cookie-bar-modal
 velosure.co.uk###cookie-bar-template

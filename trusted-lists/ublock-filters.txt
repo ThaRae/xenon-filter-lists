@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/filters.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-20 10:53 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 22749 of 23346 upstream filters, as 24211 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-21 13:03 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 22758 of 23356 upstream filters, as 24220 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 *_ad_$media,domain=youtube.com,3p
@@ -7297,6 +7297,7 @@ nekolink.site##+js(aeld, /click|mouse/, [native code], elements, document)
 nekolink.site##+js(set, PlayerConfig.trusted, true)
 nekolink.site##+js(set, PlayerConfig.config.AffiliateAdViewLevel, 3)
 141jav.com,141tube.com,aagmaal.*,camcam.cc,evojav.pro,hentaianimezone.com,javneon.tv,javsaga.ninja,kaamuu.cfd,sohot.cyou,torrentkitty.one,webmaal.*##+js(set, univresalP, noopFunc)
+javeve.tv##+js(rmnt, script, univresalP)
 pahe.ink,pawastreams.pro,vikingf1le.us.to##+js(aeld, DOMContentLoaded, history.go)
 boobsrealm.com,dfilmizle.com##+js(aopr, initPu)
 asianpornjav.com##+js(set, puShown, true)
@@ -11488,7 +11489,7 @@ uploadshare.net##.advert-wrapper
 /vast.php?*&idzone=
 /vast.php?*exo*
 xnxx.com##.videoad-title
-xnxx.*,xvideos.*##+js(aeld, DOMContentLoaded, /dyn\.ads|loadAdsDelayed/)
+xnxx.*,xvideos.*##+js(aeld, DOMContentLoaded, /dyn\.ads|loadAdsDelayed|\bf\(\)/)
 xnxx.*,xvideos.*##+js(set, xv.sda.pp.init, noopFunc)
 xnxx.*,xvideos.*##+js(set, xv.conf.dyn.ads, undefined)
 xnxx.*,xvideos.*##+js(set, xv.conf.dyn.excld, undefined)
@@ -22291,6 +22292,7 @@ ilforumdeibrutti.is##+js(rmnt, script, /adblock|simgad|publishertag|ad-banner|ge
 ||ilforumdeibrutti.is/js/site-core.js
 ilforumdeibrutti.is##style:has-text(html.sc-ok):remove()
 ilforumdeibrutti.is###sc-loading
+||ilforumdeibrutti.is/js/fdb-ui.js
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=i24news.tv
 @@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$script,domain=i24news.tv
 aninami.site##+js(trusted-set-local-storage-item, aninami-smartlink-last, $now$)
@@ -22894,6 +22896,9 @@ freecode.sh##+js(no-fetch-if, method:HEAD)
 freecode.sh##.placement-card
 ||rizlcumc.de^
 ||myandroid.org/newjs/afi.js
+||onlymilfporn.com/static/js/breakingbad.js
+onlymilfporn.com#@#.ad-link:not(.adsbox)
+||csst.at/assets/local/v*/banners/
 @@*$ghide,domain=gplinks.app|gplinks.biz|gplinks.br|gplinks.cc|gplinks.club|gplinks.co|gplinks.co.uk|gplinks.com|gplinks.com.br|gplinks.com.tr|gplinks.de|gplinks.es|gplinks.fr|gplinks.in|gplinks.info|gplinks.io|gplinks.it|gplinks.live|gplinks.me|gplinks.net|gplinks.nl|gplinks.online|gplinks.org|gplinks.pl|gplinks.pro|gplinks.ru|gplinks.site|gplinks.to|gplinks.top|gplinks.tv|gplinks.uk|gplinks.us|gplinks.ws|gplinks.xyz|skrresults.com
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)
@@ -23253,29 +23258,31 @@ highkeyfinance.com,amanguides.com##+js(no-fetch-if, ads)
 highkeyfinance.com,amanguides.com###wpsafe-link:style(display: block !important;)
 blog.disheye.com###gourl:style(display: block !important;)
 amanguides.com,highkeyfinance.com##+js(rmnt, script, deblocker)
-*$script,redirect-rule=noopjs,domain=cuttty.com|cutlink.net|cutnet.net|exe-urls.com|exeygo.com|exnion.com
-@@*$ghide,domain=cuttty.com|cutlink.net|cutnet.net|exe-urls.com|exeygo.com|exnion.com
-@@||vhit.io/scripts/vhit.js$script,domain=cuttty.com|cutlink.net|cutnet.net|exe-urls.com|exeygo.com|exnion.com
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(set, blurred, false)
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(aeld, DOMContentLoaded, history.go)
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(nostif, offsetHeight)
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(aopr, app_vars.please_disable_adblock)
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
-cuttty.com,cutlink.net,cutnet.net,exe-urls.com,exeygo.com,exnion.com##+js(set, vhit.detectAdblock, falseFunc)
+*$script,redirect-rule=noopjs,domain=cuttty.com|exeygo.com
+@@*$ghide,domain=cuttty.com|exeygo.com
+@@||vhit.io/scripts/vhit.js$script,domain=cuttty.com|exeygo.com
+cuttty.com,exeygo.com##.steps-to-earn, .flex.share-icons-container, .register-banner, fieldset, .partners-container, .actions, .earning-steps, article:has(p), footer, header
+cuttty.com,exeygo.com##+js(set, blurred, false)
+cuttty.com,exeygo.com##+js(aeld, DOMContentLoaded, history.go)
+cuttty.com,exeygo.com##+js(nostif, offsetHeight)
+cuttty.com,exeygo.com##+js(aopr, app_vars.please_disable_adblock)
+cuttty.com,exeygo.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
+cuttty.com,exeygo.com##+js(set, vhit.detectAdblock, falseFunc)
+cuttty.com,exeygo.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*centratag\.com)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
 ||datadropspot.pro^$all
-*$script,redirect-rule=noopjs,domain=upfilesgo.com|upfiles.app|upfiles-urls.com
-@@*$ghide,domain=upfilesgo.com|upfiles.app|upfiles-urls.com
-@@||vhit.io/scripts/vhit.js$script,domain=upfilesgo.com|upfiles.app|upfiles-urls.com
-upfilesgo.com,upfiles.app,upfiles-urls.com##fieldset, .faqs, footer, .features
-upfilesgo.com,upfiles.app,upfiles-urls.com##.content:has(h2)
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, DOMContentLoaded, history.go)
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, click, shouldOpenPopUp)
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(set, blurred, false)
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(aeld, /blur|focus/)
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(trusted-set, document.visibilityState, json:"visible")
-upfilesgo.com,upfiles.app,upfiles-urls.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
-upfilesgo.com##+js(set, vhit.detectAdblock, noopFunc)
+*$script,redirect-rule=noopjs,domain=upfilesgo.com|upfiles-urls.com
+@@*$ghide,domain=upfilesgo.com|upfiles-urls.com
+@@||vhit.io/scripts/vhit.js$script,domain=upfilesgo.com|upfiles-urls.com
+upfilesgo.com,upfiles-urls.com##fieldset, .faqs, footer, .features
+upfilesgo.com,upfiles-urls.com##.content:has(h2)
+upfilesgo.com,upfiles-urls.com##+js(aeld, DOMContentLoaded, history.go)
+upfilesgo.com,upfiles-urls.com##+js(aeld, click, shouldOpenPopUp)
+upfilesgo.com,upfiles-urls.com##+js(set, blurred, false)
+upfilesgo.com,upfiles-urls.com##+js(aeld, /blur|focus/)
+upfilesgo.com,upfiles-urls.com##+js(trusted-set, document.visibilityState, json:"visible")
+upfilesgo.com,upfiles-urls.com##+js(no-fetch-if, /outbrain\.com|taboola\.com|criteo\.net|rubiconproject\.com|adform\.net|casalemedia\.com|adservice\.google\.com|adsboosters\.xyz|cleverwebserver\.com|orbsdiacle\.com|vaudona\.com|centratag\.com/, , {"type": "opaque"})
+upfilesgo.com,upfiles-urls.com##+js(trusted-suppress-native-method, fetch, '/^(?!(?!.*adservice\.google\.com)(?!.*casalemedia\.com)(?!.*adform\.net)(?!.*rubiconproject\.com)(?!.*criteo\.net)(?!.*taboola\.com)(?!.*outbrain\.com)(?!.*scorecardresearch\.com)(?!.*adsboosters\.xyz)(?!.*centratag\.com)(?!.*cleverwebserver\.com)(?!.*orbsdiacle\.com)(?!.*vaudona\.com))/', abort)
+upfilesgo.com,upfiles-urls.com##+js(set, vhit.detectAdblock, noopFunc)
 ||centratag.com^
 rentry.co##article:has(#download-your-archive-file)
 ||sharecube.pro^$all
@@ -24168,6 +24175,8 @@ pahe.ink##+js(aopw, onmousedown)
 pahe.ink##+js(trusted-override-element-method, HTMLAnchorElement.prototype.dispatchEvent, 'a[target], a[target][style*="display: none;"]')
 pahe.ink##+js(trusted-suppress-native-method, EventTarget.prototype.dispatchEvent, click|mousedown|pointerdown|touchstart, prevent)
 pahe.ink##+js(trusted-prevent-dom-bypass, Element.prototype.appendChild)
+pahe.ink##+js(trusted-suppress-native-method, Node.prototype.appendChild, /^https:\/\/admediacore\.com\//, abort)
+pahe.ink##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /^https:\/\/admediacore\.com\//, abort)
 pahe.ink##+js(set, Event.prototype.ctrlKey, true)
 pahe.ink##+js(set, Element.prototype.closest, falseFunc)
 pahe.ink##+js(set, Event.prototype.isTrusted, false)
