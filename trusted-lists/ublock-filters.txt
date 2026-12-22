@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/filters.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-21 13:03 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 22758 of 23356 upstream filters, as 24220 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-22 12:45 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 22765 of 23364 upstream filters, as 24227 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 *_ad_$media,domain=youtube.com,3p
@@ -6950,7 +6950,7 @@ tubev.sex##+js(aopw, displayCache)
 tubev.sex##[class^="sp_block"]
 pictoa.com##+js(aeld, , 0x)
 lovelynudez.com##+js(aopr, popit)
-asiansex.life,javbobo.com,nudismteens.com##+js(aopr, exoNoExternalUI38djdkjDDJsio96)
+asiansex.life,javbobo.com,nudismteens.com,thehentaiworld.com##+js(aopr, exoNoExternalUI38djdkjDDJsio96)
 hentaiocean.com##+js(acs, CustomEvent, ExoLoader)
 *$script,xhr,3p,domain=lovelynudez.com
 *$script,3p,domain=classicpornbest.com
@@ -7760,7 +7760,7 @@ mamastar.jp##+js(rmnt, script, : window\,)
 km77.com##+js(rmnt, script, await new Promise)
 akinator.com,km77.com,onlineradiobox.com,timeful.app,willyweather.*##+js(rmnt, script, &&window\,)
 automobile-catalog.com,hna.de,index.hr,motorbikecatalog.com,skinmc.net##+js(rmnt, script, \,window])
-9gag.com,1000rr.net,animalia.bio,daveockop.com,doviz.com,looopings.nl,pakkotoisto.com,worldjournal.com##+js(rmnt, script, void 0||window\,)
+9gag.com,1000rr.net,animalia.bio,daveockop.com,doviz.com,eponuda.com,looopings.nl,pakkotoisto.com,worldjournal.com##+js(rmnt, script, void 0||window\,)
 greenwichmeantime.com,higherorlowergame.com,mamastar.jp##+js(rmnt, script, void 0 || window\,)
 freemcserver.net##+js(rmnt, script, window\,void 0)
 base64decode.org,fandom.com,gamewith.jp,sms24.me,urldecoder.org##+js(rmnt, script, ').join(String.fromCharCode')
@@ -8160,7 +8160,7 @@ myvidster.com##div.details_ads:nth-of-type(2)
 myvidster.com##td[height="90"]
 avtub.net>>,funcrot.net>>,javnoni.*>>,javsek.net>>,pwerta.com>>,sulasok.*>>,sulasokvid.*>>,vidara.*>>##+js(rmnt, script, /h=decodeURIComponent|popundersPerIP|popup|\.onerror|WebAssembly/i)
 as9u7bgh9.com,dstyladsg.com,g8w90qhngo.com,gaqghe.com,gasobni.com,gjsabgs.com,gobsao8u.com,goqbiqgfas.com,gosbagotui.com,sugbaioug.com,vvaassjjav.xyz,oisauh.co##+js(rmnt, script, /h=decodeURIComponent|popundersPerIP|popup|\.onerror|WebAssembly/i)
-/^[0-9a-z]{5,12}\.[a-z]{3}\/e\/[0-9A-Za-z]{10,15}\b/##+js(aeld, click, /^function\(\)\{const t=Date\.now.+window\.open\(e\.url/)
+/^[0-9a-z]{5,12}\.[a-z]{3}\/e\/[0-9A-Za-z]{10,15}\b/##+js(nowoif, _blank)
 /assets/js/wynq.js|$script,3p
 hdmozi.hu,yabaisub.cloud###fakeplayer
 hdmozi.hu,yabaisub.cloud##+js(trusted-click-element, #player-option-1, , 500)
@@ -21838,8 +21838,11 @@ y8.com###request-play-game-ad:remove()
 @@||simpmusic.org^$ghide
 simpmusic.org##.ezoic-ad-slot
 simpmusic.org##[aria-label="Sponsored offers"]
-simpmusic.org##+js(no-xhr-if, googlesyndication)
 simpmusic.org##+js(nowoif, _blank)
+simpmusic.org##div[tabindex="-1"]:not([class], [id]):has(> .flex > section > header > div > span:has-text(/adblock|ad block/i) )
+simpmusic.org##html:style(overflow: auto !important;)
+||simpmusic.org/api/adblock-rules
+simpmusic.org##+js(no-xhr-if, googlesyndication)
 myaew.com##+js(no-fetch-if, imasdk)
 microsip.org##+js(rmnt, script, /google_esf|ins\.adsbygoogle/)
 streamdesi.com##+js(nowoif, _blank)
@@ -22899,6 +22902,10 @@ freecode.sh##.placement-card
 ||onlymilfporn.com/static/js/breakingbad.js
 onlymilfporn.com#@#.ad-link:not(.adsbox)
 ||csst.at/assets/local/v*/banners/
+meinvz.eu##+js(set, adblock_detector, false)
+meinvz.eu##+js(nostif, .offsetHeight)
+meinvz.eu##+js(rmnt, script, adblock-detector)
+lustfocus.net###clickfakeplayer[href]:remove-attr(href)
 @@*$ghide,domain=gplinks.app|gplinks.biz|gplinks.br|gplinks.cc|gplinks.club|gplinks.co|gplinks.co.uk|gplinks.com|gplinks.com.br|gplinks.com.tr|gplinks.de|gplinks.es|gplinks.fr|gplinks.in|gplinks.info|gplinks.io|gplinks.it|gplinks.live|gplinks.me|gplinks.net|gplinks.nl|gplinks.online|gplinks.org|gplinks.pl|gplinks.pro|gplinks.ru|gplinks.site|gplinks.to|gplinks.top|gplinks.tv|gplinks.uk|gplinks.us|gplinks.ws|gplinks.xyz|skrresults.com
 skrresults.com##+js(set, document.hidden, false)
 skrresults.com##+js(aopw, AdBDetected)

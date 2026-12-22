@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-21 13:03 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6125 of 6125 upstream filters, as 6124 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-22 12:45 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6127 of 6127 upstream filters, as 6126 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -2394,6 +2394,7 @@ aseannow.com##.cl-dialog
 aspicyperspective.com,dailyveganmeal.com,downshiftology.com,feastingathome.com,foodiecrush.com,healthyrecipesblogs.com,neighborfoodblog.com,ohsheglows.com,ohsweetbasil.com,onceuponachef.com,prowrestlingstories.com,rakskitchen.net,sundaysuppermovement.com,thecountrycook.net,wideopencountry.com,wyseguide.com##.cls-inserted
 spectator.com.au##.cm-form-container
 medpagetoday.com##.cme-join
+cryptonomist.ch##.cn-news
 coasttocoastam.com##.coast-zone
 reclaimthenet.org##.code-block
 7wdata.be##.code-block-2
@@ -3206,7 +3207,7 @@ bitcoinist.com,darkreading.com,everydayhealth.com,gamedeveloper.com,historyextra
 audacy.com##.newsletter-sign-up--station
 paycom.com##.newsletter-sign-up-col
 capitaltransport.com##.newsletter-sign-up-wrapper
-dailymail.co.uk,dailymail.com##.newsletter-sign-up_2K2O1Qev
+dailymail.com##.newsletter-sign-up_f8VahQzx
 news24.com##.newsletter-signup--group
 foreignpolicy.com##.newsletter-signup-and-ads
 tweaktown.com##.newsletter-signup-bottom
@@ -3914,6 +3915,7 @@ theshoecompany.ca##.vip-enrollment-banner
 wateronline.com##.vm-hello-bar
 wateronline.com##.vm-newsletter-signup-bait
 wateronline.com##.vm-newsletterbribe
+voiceoverherald.com##.voh-sub
 biblegateway.com##.votd-subscribe-form
 vectorwire.ai##.vw-article-subscribe
 vectorwire.ai##.vw-footer-sub
