@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/badware.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-23 12:23 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 4454 of 4734 upstream filters, as 4446 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-24 12:32 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 4456 of 4736 upstream filters, as 4448 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||flexytalk.net^
@@ -4452,3 +4452,5 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||saltercapital.com.au^$doc
 ##div[style="text-align:center;"]:has(> a[href="#"][onclick^="var t=document.getElementById('installCode');"], > a[href="#"][onclick^="var t=document.getElementById('crackCode');"])
 ||tenies-online.uno^$doc
+||d33f51dyacx7bd.cloudfront.net^$all
+||dcbbwymp1bhlf.cloudfront.net^$all
