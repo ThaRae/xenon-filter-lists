@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/unbreak.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-25 12:17 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 2485 of 2555 upstream filters, as 2485 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-26 11:44 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 2486 of 2556 upstream filters, as 2486 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 @@||awstrack.me/*auth.coindesk.com$doc,popup
@@ -2491,3 +2491,4 @@ firstinspires.org##+js(set, googleAnalytics, noopFunc)
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=ekstrabladet.dk
 ||dmt.fidelity.com/prod/meas/$badfilter
 @@||tili.sanoma.fi^$cname
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=thegatewaypundit.com
