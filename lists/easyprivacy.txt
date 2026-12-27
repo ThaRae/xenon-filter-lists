@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-26 11:44 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 57200 of 57204 upstream filters, as 57195 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-27 11:51 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 57220 of 57224 upstream filters, as 57214 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 &&sub19=undefined&sub20=undefined
@@ -3209,6 +3209,7 @@ _WebVitalsReporter_
 .backblaze.com/e2t/$image
 .backcountry.com/o/$image
 .bahn.de/op/$image
+.baitoru.com/c/*.gif
 .benchurl.com/c/o?$image
 .bhphotovideo.com/mo/
 .birdsend.net/o/$image
@@ -3298,6 +3299,7 @@ _WebVitalsReporter_
 .nordvpn.com/q/$image
 .oculus.com/collect/
 .online.costco.com/t?$image
+.openbank.com//r/?id=$image
 .personaclick.com/track/$image
 .pledgebox.com/t/$image
 .pstmrk.it/open^
@@ -3344,6 +3346,7 @@ _WebVitalsReporter_
 .vzbv.de/-open2/$image
 .vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
+.webcas.net/mail/u/l?
 .webex.com/q/
 .wix.com/_api/ping/
 .zalando.com/images/probe.png
@@ -3378,6 +3381,7 @@ _WebVitalsReporter_
 /condor.slgnt.eu/optiext/optiextension.dll?$image
 /cp.gap.com/o/*$image
 /e.customeriomail.com/e/o/*$image
+/em.lycbiz.com/trk?$image
 /email-link.adtidy.org/open/*$image
 /email-pixel?
 /email.t.*/o/*$image
@@ -3393,6 +3397,7 @@ _WebVitalsReporter_
 /eventing.coursera.org/img/*
 /exmo.email/open.html
 /gate.amnesty-international.*/open.php?
+/gif.mb.softbank.jp/img.gif?cid=$image
 /github.com/notifications/beacon=$image
 /global-cdm.net:443/sap/public/cuan/*/pixel.gif
 /go.email.fly.io/e/o/*$image
@@ -3458,6 +3463,7 @@ _WebVitalsReporter_
 /pqt.email/o/*$image
 /prod-puc-all/*/open^$image
 /px/track?
+/r.rakuten.co.jp/*.gif$image
 /redir.inxmail-commerce.com/r/*$image
 /rover.ebay.com/roveropen/*
 /rw/beacon_
@@ -3486,11 +3492,13 @@ _WebVitalsReporter_
 /tracking.srv2.de/op/*$image
 /tracking/email.php
 /trcksp.
+/ums.jejuair.net/tms-msg-api/tracking?$image
 /us.list-manage.com^*?e=*&c2id=$image
 /us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
+/x.com/scribe/ibis?
 /znsrc.com/c/*$image
 /znsrc.com/o/*$image
 ://2ip.*/member_photo/$third-party
@@ -7535,6 +7543,7 @@ omni.soundestlink.com$image
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||draftsbox.com^
 ||dragcal.com^
 ||dragonbats.com^
 ||dragonlace.net^
@@ -7848,6 +7857,7 @@ omni.soundestlink.com$image
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
+||funwithamber.com^
 ||furiousvinyl.com^
 ||furryfork.com^
 ||fusedcontent.com^
@@ -8058,6 +8068,7 @@ omni.soundestlink.com$image
 ||hypnoticwound.com^
 ||hystericalcloth.com^
 ||hystericalfinger.com^
+||icebinder.com^
 ||icywinter.com^
 ||ideamornings.com^
 ||idlecollect.com^
@@ -8186,6 +8197,7 @@ omni.soundestlink.com$image
 ||landwestern.com^
 ||largebrass.com^
 ||largetony.com^
+||lashparlor.com^
 ||lastanonymous.com^
 ||lasttaco.com^
 ||laughcloth.com^
@@ -8204,6 +8216,7 @@ omni.soundestlink.com$image
 ||leapquick.com^
 ||leftliquid.com^
 ||lemonsandjoy.com^
+||lessongoods.com^
 ||lessonsnetwork.com^
 ||letsruminate.com^
 ||libraryfacts.com^
@@ -8223,6 +8236,7 @@ omni.soundestlink.com$image
 ||limitowl.com^
 ||limotrolley.com^
 ||linkmil.com^
+||linkpremiere.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -8294,6 +8308,7 @@ omni.soundestlink.com$image
 ||maliciousmusic.com^
 ||manamoment.com^
 ||manateemotors.com^
+||mandalafairy.com^
 ||mangamad.com^
 ||manilazoo.com^
 ||mansempire.com^
@@ -9020,6 +9035,7 @@ omni.soundestlink.com$image
 ||sendingpanel.com^
 ||sendingspire.com^
 ||seniordynamic.com^
+||senscal.com^
 ||sentinelp.com^
 ||sentrymagic.com^
 ||separatesort.com^
@@ -9231,6 +9247,7 @@ omni.soundestlink.com$image
 ||springsnails.com^
 ||sproutingbag.com^
 ||sprysummit.com^
+||spudgap.com^
 ||spuriousair.com^
 ||spurioussquirrel.com^
 ||spuriousstranger.com^
@@ -9314,6 +9331,7 @@ omni.soundestlink.com$image
 ||strokesystem.com^
 ||strongercity.com^
 ||studioalkaline.com^
+||studioportray.com^
 ||studycooking.com^
 ||stupendoussleet.com^
 ||stupendoussnow.com^
@@ -18518,7 +18536,7 @@ usaa.com##+js(set-cookie, GPC, 1, , reload, 1)
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com,walterfootball.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
@@ -55784,6 +55802,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/

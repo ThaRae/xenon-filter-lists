@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-notifications.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-26 11:44 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 1698 of 1698 upstream filters, as 1694 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-27 11:51 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 1700 of 1700 upstream filters, as 1696 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -push-notification.$domain=~github.com
@@ -1477,6 +1477,7 @@ speedtest.net##.\!z-\[3500\]:has-text(Speedtest is better with the app)
 goodreads.com##+js(set-cookie, blocking_sign_in_interstitial, true)
 reddit.com###app-upsell-blocking-bottom-sheet-seo
 reddit.com###configured-xpromo-mweb3x_mid_funnel_blocking_v1_30s
+reddit.com###desktop-dynamic-upsell-dialog
 reddit.com###xpromo-small-header.mr-xs
 reddit.com##+js(aeld, block-body-scrolling)
 reddit.com##+js(rc, scroll-disabled, body, stay)
@@ -1491,6 +1492,7 @@ reddit.com##.XPromoPopup__overlay
 reddit.com##.rpl-scroll-lock:style(overflow: auto !important;)
 amp.reddit.com##.upsell_banner
 reddit.com##.v2 > shreddit-async-loader
+reddit.com##body.rpl-scroll-lock:style(overflow:auto!important)
 reddit.com##body.scroll-disabled:style(overflow: visible!important; position: static!important;)
 reddit.com##body:style(pointer-events:auto !important;)
 reddit.com##shreddit-async-loader[bundlename="app_selector"]
