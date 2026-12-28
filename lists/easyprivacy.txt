@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-27 11:51 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 57220 of 57224 upstream filters, as 57214 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-28 14:24 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 57239 of 57243 upstream filters, as 57233 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 &&sub19=undefined&sub20=undefined
@@ -6994,6 +6994,7 @@ omni.soundestlink.com$image
 ||beancontrol.com^
 ||beandelight.com^
 ||beastbook.net^
+||beasthabits.com^
 ||beautifulrope.com^
 ||beautylulu.com^
 ||becomemummy.com^
@@ -7024,6 +7025,7 @@ omni.soundestlink.com$image
 ||bewilderedblade.com^
 ||beyondgoodness.com^
 ||bhcumsc.com^
+||bidfall.com^
 ||bidpapers.com^
 ||bigfishapparel.com^
 ||biggerbling.com^
@@ -7188,6 +7190,9 @@ omni.soundestlink.com$image
 ||captivatingpanorama.com^
 ||captivatingperformance.com^
 ||carbongarden.net^
+||carcheetah.com^
+||cardcoyote.com^
+||cardmanor.com^
 ||cardmethod.com^
 ||cardproducer.com^
 ||carefuldolls.com^
@@ -7279,6 +7284,7 @@ omni.soundestlink.com$image
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||cloudroute.net^
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
@@ -8088,6 +8094,7 @@ omni.soundestlink.com$image
 ||incompetentjoke.com^
 ||inconclusiveaction.com^
 ||indieskills.com^
+||indoorluxury.com^
 ||indscout.com^
 ||infamousstream.com^
 ||infinityhedge.com^
@@ -8260,6 +8267,7 @@ omni.soundestlink.com$image
 ||longingtrees.com^
 ||longloops.com^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loosecase.com^
 ||looseloaf.com^
 ||looseunits.com^
@@ -8312,6 +8320,7 @@ omni.soundestlink.com$image
 ||mangamad.com^
 ||manilazoo.com^
 ||mansempire.com^
+||mansionroar.com^
 ||manydiamonds.com^
 ||manyfishes.com^
 ||mapbasin.com^
@@ -8326,6 +8335,7 @@ omni.soundestlink.com$image
 ||marriedmailbox.com^
 ||marriedvalue.com^
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||mascguys.com^
 ||maskdomains.com^
 ||maskedadmin.com^
@@ -8431,15 +8441,18 @@ omni.soundestlink.com$image
 ||mundanenail.com^
 ||mushroomgods.com^
 ||mushywaste.com^
+||musicactivists.com^
 ||musicenforcer.com^
 ||musicflashcard.com^
 ||muteknife.com^
 ||mutemailbox.com^
 ||mutualdocs.com^
 ||mysketchpad.com^
+||myskinguru.com^
 ||mysticalagoon.com^
 ||mythweaver.net^
 ||nablounge.com^
+||nailcal.com^
 ||naillearn.com^
 ||naivestatement.com^
 ||nappyattack.com^
@@ -8461,6 +8474,7 @@ omni.soundestlink.com$image
 ||neighborlywatch.com^
 ||neonsites.com^
 ||nerdworldcon.com^
+||nerdyflair.com^
 ||nervoussummer.com^
 ||nestbuyers.com^
 ||netandbytes.com^
@@ -8566,6 +8580,7 @@ omni.soundestlink.com$image
 ||originblocks.com^
 ||orionember.com^
 ||ourblogthing.com^
+||ourcozycubbyhole.com^
 ||oursustainable.com^
 ||outdoorsoil.com^
 ||outdoorthingy.com^
@@ -8659,6 +8674,7 @@ omni.soundestlink.com$image
 ||planebasin.com^
 ||plantcourse.com^
 ||plantscafe.net^
+||playdynamo.com^
 ||playerhappy.com^
 ||playerscache.com^
 ||playfulriver.com^
@@ -9064,6 +9080,7 @@ omni.soundestlink.com$image
 ||shatterloop.com^
 ||sheargovernor.com^
 ||shesubscriptions.com^
+||shinycreated.com^
 ||shinypond.com^
 ||shipsboats.com^
 ||shipsonwheels.com^
@@ -9095,6 +9112,7 @@ omni.soundestlink.com$image
 ||siliconslow.com^
 ||siliconuser.com^
 ||silkyslumber.com^
+||sillyconfusion.com^
 ||sillyscrew.com^
 ||simplenaming.com^
 ||simplesafari.com^
@@ -15275,6 +15293,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js
