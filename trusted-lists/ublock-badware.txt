@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/badware.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2026-12-28 14:24 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 4461 of 4741 upstream filters, as 4453 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-29 13:36 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 4512 of 4792 upstream filters, as 4504 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 ||flexytalk.net^
@@ -1230,6 +1230,7 @@ cracksmid.com##div[style=""] > center > center
 ||vn-ku88.net^$all
 ||cb-customa.com^$all
 ||googlea.eu.cc^$all
+||backgrounddownload.com^$all
 ||webuzz.me^$doc
 ||gokinjolove.jp^$all
 ||gokinjolove.net^$all
@@ -2441,6 +2442,56 @@ cracksmid.com##div[style=""] > center > center
 ||ejpjeip.com^$doc
 ||jpjeip.com^$doc
 ||pjpjeip.com^$doc
+||true-connection.jp^$doc
+||goldenft.com^$doc
+||goldenlp.com^$doc
+||inoinoriris.com^$doc
+||inoinoris.com^$doc
+||inonoinorias.com^$doc
+||inorinorinos.com^$doc
+||retro-showacircle.net^$doc
+||s1-shoshowa.org^$doc
+||www.wellmarry.com^$doc
+||seraphia.site^$doc
+||aitaine.jp^$doc
+||bmieoahe.click^$doc
+||connect-sp.org^$doc
+||helios-sols.com^$doc
+||frost-thatch.com^$doc
+||tumble-wool.com^$doc
+||james-halo.com^$doc
+||fearlessepic.net^$doc
+||goalworship.net^$doc
+||kernelprevail.com^$doc
+||notedlocate.net^$doc
+||saint-gmn.com^$doc
+||watch-wordle.com^$doc
+||lowelovi.com^$doc
+||lovelowi.com^$doc
+||orakuru-letter.com^$doc
+||ol08-birthmoon.orakuru-letter-lp.com^$doc
+||bbs-jubilant.com^$doc
+||bbs-glisten.com^$doc
+||joshdlkja4f.site^$doc
+||start-jeat.com^$doc
+||start1123.com^$doc
+||universe-tokyo.info^$doc
+||ueac-eafj.com^$doc
+||pp2612as.com^$doc
+||eve.eve--eve-dear.com^$doc
+||love.pure-iron.net^$doc
+||ot2601.com^$doc
+||cancel2026.click^$doc
+||do2601.com^$doc
+||pc2601.com^$doc
+||vip-user.com^$doc
+||gold.p2-time.com^$doc
+||ccer-xwfs.com^$doc
+||pc-he12.com^$doc
+||pg-kakuri26.click^$doc
+||afmy-yhfy.com^$doc
+||pure.mail-ash.com^$doc
+||kakuri2026.click^$doc
 ||webogram.ru^$all
 ||xn--80affa3aj0al.xn--80asehdb^$all
 ||telegr.am/user_mgt/login$all
