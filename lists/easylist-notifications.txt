@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-notifications.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-29 13:36 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 1700 of 1700 upstream filters, as 1696 filters; the rest cannot take
+! Converted by xenon-ublock on 2026-12-30 12:54 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 1701 of 1701 upstream filters, as 1697 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -push-notification.$domain=~github.com
@@ -1044,6 +1044,7 @@ coinmarketcap.com##.app-banner-new
 video.twimg-image.com##.app-bar
 republika.rs##.app-box
 financialexpress.com,indianexpress.com##.app-btn
+sale.heyagoto.com##.app-dl
 klook.com##.app-download
 aljazeera.com,ebay.com##.app-download-banner
 sportskeeda.com##.app-download-modal
