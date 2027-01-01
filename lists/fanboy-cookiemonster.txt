@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt
 ! Homepage: https://github.com/easylist/easylist#fanboy-lists
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-31 13:11 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 28317 of 28317 upstream filters, as 28315 filters; the rest cannot take
+! Converted by xenon-ublock on 2027-01-01 13:43 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 28319 of 28319 upstream filters, as 28317 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -consent-banner-
@@ -24138,6 +24138,7 @@ fromagesuisse.ch###legalnotice
 manceraparfums.com###mancera_cookie_consent_banner
 ma-calculatrice.fr###manger-des-minis-gateaux
 skitour.fr###masque
+rockstarmag.fr###mcm-banner
 cuevana3.io###mdl-ads
 maxifoot.fr###mfcok1
 fidinn.com,hairprice.fr,lorexfor-bois-de-chauffage.com,novastore.fr,tec-racing.fr###mi-container
@@ -24168,6 +24169,7 @@ clinique-veterinaire.fr###userConsentPolicy
 terre-des-seniors.fr###valid-cookies
 vidal.fr###vidal_consent
 rencontres-linux.quebec###website_cookies_bar
+lequipe.fr##.Alerts__item--catchupCMP
 fretlink.com##.CookieWarning-module--cookies--2BTTW
 pepr-forestt.fr##.Cookiebar-container
 pharmacieduboulevard-tarbes.pharminfo.fr##.NavigationTracker__container

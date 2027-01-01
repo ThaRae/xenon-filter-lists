@@ -2,8 +2,8 @@
 ! Source: https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt
 ! Homepage: https://easylist.to/
 ! License: GPL-3.0-or-later OR CC-BY-SA-3.0-or-later (https://easylist.to/pages/licence.html)
-! Converted by xenon-ublock on 2026-12-31 13:11 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 6131 of 6131 upstream filters, as 6130 filters; the rest cannot take
+! Converted by xenon-ublock on 2027-01-01 13:43 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 6135 of 6135 upstream filters, as 6134 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 -footer-newsletter.
@@ -1720,6 +1720,7 @@ mapyourshow.com###newsletterform
 cyclinguptodate.com,dartsnieuws.com,usnews.com###newsletters
 kyivindependent.com###newsletters-subscribe-box
 lapresse.ca###newsletters-subscription-box-root
+thenextweb.com###newslettersignup
 webpronews.com###nl-cat-bar
 webpronews.com###nl-cat-box
 silicon.co.uk,silicon.de,silicon.es,silicon.fr,silicon.pt###nl-overlay
@@ -4521,6 +4522,9 @@ monroenews.com,nationalobserver.com,npr.org,poconorecord.com,thebulletin.org,vic
 404media.co,broadbandbreakfast.com##body,html:style(overflow: auto !important; position: initial !important;)
 press.princeton.edu##+js(set-cookie, block-popuproadblock, true)
 sweet-shop.si##+js(set-cookie, aonehidepopupnewsletter1727208240, 1)
+jeuxvideo.com###newsletter-popin
+jeuxvideo.com##+js(remove-class, modal-generic-mode, html)
+jeuxvideo.com##.modal-generic-overflow
 diastixo.gr##+js(set-cookie, the_cookie719, true)
 inverse.com##.Hsp
 inverse.com##body:style(overflow: auto !important; position: initial !important;)
