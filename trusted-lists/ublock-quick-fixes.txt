@@ -2,16 +2,22 @@
 ! Source: https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt
 ! Homepage: https://github.com/uBlockOrigin/uAssets
 ! License: GPL-3.0 (https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE)
-! Converted by xenon-ublock on 2027-01-01 13:43 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
-! Kept 408 of 471 upstream filters, as 409 filters; the rest cannot take
+! Converted by xenon-ublock on 2027-01-02 12:19 UTC for Ladybird's content blocker with xenon-ublock's engine/patches (adblock 0.13.3 with css-validation, uBlock Origin's resources).
+! Kept 416 of 483 upstream filters, as 417 filters; the rest cannot take
 ! effect in Ladybird. See report.md and dropped/ next to this file for what was dropped and why.
 !
 @@||hb.vntsm.com/v4/live/vms/sites/aternos.org/index.js$script,domain=aternos.org
 @@||cdn.snigelweb.com/adengine/aternos.org/loader.js$script,domain=aternos.org
-aternos.org##.header-center:style(margin-top:-5000px !important;)
-aternos.org##.sidebar:style(width: 1.745px !important; padding: 1px !important)
-aternos.org##.ad-dfp:style(min-height: 0.1485mm !important; height: 0.1485mm !important;)
-aternos.org###placement-takeover
+aternos.org##body > .body > .header > .header-center:style(margin-top: -5000px !important;)
+aternos.org##body > .body .sidebar:has(> .display):style(width: 0 !important; min-width: 0 !important; padding: 0 !important; overflow: hidden !important;)
+aternos.org##body > .body .display:style(height: 0 !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important;)
+aternos.org##body > .navigation-mobile .display:style(height: 0 !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important;)
+aternos.org##body > .body .instream
+aternos.org##body > #placement-takeover
+aternos.org##+js(ra, onload, script[id][onload], asap, quitAfter, 10)
+aternos.org##+js(aeld, load, /\}\)\(\)\?\(\(\)=>/, elements, window)
+aternos.org##+js(set, sclXtlkEpCbw, 1)
+aternos.org##+js(set, _pbjsGlobals, [])
 www.youtube.com##+js(rpnt, script, /(\(function serverContract\(\)|^if \(window\.ytcsi|^writeEmbed)/, (()=>{if("YOUTUBE_PREMIUM_LOGO"===window.ytInitialData?.topbar?.desktopTopbarRenderer?.logo?.topbarLogoRenderer?.iconImage?.iconType||"YOUTUBE_PREMIUM_LOGO"===document.getElementById("masthead")?.attributes?.["logo-type"]?.value||location.href.startsWith("https://www.youtube.com/tv#/"))return;const e=window.ytcfg.data_.INNERTUBE_CONTEXT.client.userAgent;var t;t=location.href.startsWith("https://www.youtube.com/embed/")?["eafg"]:["channel"\,"oaeb"\,"eafg"];let r=!1\,o=t;const a=t=>{if(t){let r=e?.match?.(/Mozilla\/5\.0 \([^)]+/)?.[0];window.ytcfg.data_.INNERTUBE_CONTEXT.client.userAgent=r?e.replace?.(r\,r+"; "+t):e}else window.ytcfg.data_.INNERTUBE_CONTEXT.client.userAgent=e}\,n=()=>{let e=document.getElementById("movie_player");return{player:e\,response:e?.getPlayerResponse?.()\,stats:e?.getStatsForNerds?.()\,progress:e?.getProgressState?.()\,buffer:e?.getPlayerStateObject?.()?.isBuffering}}\,s=(e\,t\,r)=>e&&"0.00 s"===t?.buffer_health_seconds&&"0x0"===t?.resolution&&r.length>0\,l=()=>{let{player:e\,response:t\,stats:a\,buffer:l}=n();!r&&e&&s(l\,a\,o)&&(t?.playbackTracking?.videostatsPlaybackUrl?.baseUrl?.includes?.("reloadxhr")&&(o=o.slice(1))\,r=!0)};document.addEventListener("DOMContentLoaded"\,(function(){const e=()=>{let e\,l\,{player:i\,response:d\,stats:c\,progress:p\,buffer:y}=n();if(i&&(window.location.href.includes("/watch?")||window.location.href.includes("/embed/"))){if(p&&p.duration>0&&(p.loaded<p.duration||p.duration-p.current>1)||d?.videoDetails?.isLive){if(c&&!c?.debug_info?.startsWith?.("SSAP\, AD")){const t=new URLSearchParams(window.location.search)\,n=d.videoDetails?.videoId\,u=d.playerConfig?.playbackStartConfig?.startSeconds||parseInt(t.get("t")\,10)||0\,g=d.playabilityStatus?.errorScreen\,w=JSON.stringify(g?.playerErrorMessageRenderer?.subreason?.runs||g?.playerInterstitialRenderer?.content?.interstitialViewModel?.description?.commandRuns);return void("UNPLAYABLE"===d?.playabilityStatus?.status&&!g?.playerErrorMessageRenderer?.playerCaptchaViewModel&&w?.includes?.("WEB_PAGE_TYPE_UNKNOWN")&&w?.includes?.("https://support.google.com/youtube/answer/3037019")?(o=o.slice(1)\,o.length>0?a(o[0]):a("")\,r=!1\,i.loadVideoById(n\,u)):0===o.length?(r=!1\,a("")):s(y\,c\,o)&&r?(a(o[0])\,r=!1\,i.loadVideoById(n\,u)):!r&&p.current-u>.1&&p.current-u<5&&location.href.includes("&list=")&&null===i.getPlaylistId?.()&&(e=document.querySelector("yt-playlist-manager")\,l=e?.getPlaylistData?.()\,l&&(e.setPlaylistData?.(l)\,e.setPlayerPlaybackControlData?.({playlistPanelRenderer:l}))))}c&&p.duration>0&&i.seekTo?.(p.duration)}}else o=t};e()\,new MutationObserver((()=>{e()})).observe(document\,{childList:!0\,subtree:!0})}))\,window.Map.prototype.has=new Proxy(window.Map.prototype.has\,{apply:(e\,t\,o)=>("onSnackbarMessage"!==o?.[0]||r||l()\,Reflect.apply(e\,t\,o))})\,window.Array.prototype.push=new Proxy(window.Array.prototype.push\,{apply:(e\,t\,r)=>{let o=r?.[0];return!o||"object"!=typeof o||"Uint8Array"!==o.constructor.name||o.buffer?.byteLength!==o.length||105!==o.length&&104!==o.length||l()\,Reflect.apply(e\,t\,r)}});const i={apply:(e\,t\,r)=>{const o=r[0];return"function"==typeof o&&o.toString().includes("onAbnormalityDetected")&&(r[0]=function(){})\,Reflect.apply(e\,t\,r)}};window.Promise.prototype.then=new Proxy(window.Promise.prototype.then\,i)})();$1, sedCount, 1, excludes, MutationObserver, condition, /serverContract|js_ld|writeEmbed/)
 www.youtube.com##+js(trusted-edit-inbound-object, JSON.stringify, 0, [?.attestationRequest][?.context.client.userAgent*="channel"].context.client[?.clientName=="WEB"]+={"clientScreen":"CHANNEL"})
 www.youtube.com##+js(trusted-edit-inbound-object, JSON.stringify, 0, [?.attestationRequest][?.context.client.userAgent*="oaeb"]+={"params":"oAEBogYBLg"})
@@ -84,12 +90,12 @@ web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.proto
 web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.prototype.insertAdjacentElement, XMLHttpRequest.prototype)
 web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.prototype.prepend, Object.getOwnPropertyDescriptor)
 web.facebook.com,www.facebook.com##+js(trusted-prevent-dom-bypass, Element.prototype.prepend, XMLHttpRequest.prototype)
-||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=brittanytotalunder.com,important
-brittanytotalunder.com##+js(nowoif)
-brittanytotalunder.com##+js(set, console.clear, undefined)
-brittanytotalunder.com##+js(acs, globalThis, break;case)
-brittanytotalunder.com##+js(acs, WebAssembly, atob)
-||brittanytotalunder.com^$badfilter
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=michelewrongrise.com,important
+michelewrongrise.com##+js(nowoif)
+michelewrongrise.com##+js(set, console.clear, undefined)
+michelewrongrise.com##+js(acs, globalThis, break;case)
+michelewrongrise.com##+js(acs, WebAssembly, atob)
+||michelewrongrise.com^$badfilter
 @@||pagead2.googlesyndication.com^$script,domain=next-episode.net
 *$image,redirect-rule=1x1.gif,domain=japscan.app|japscan.biz|japscan.br|japscan.cc|japscan.club|japscan.co|japscan.co.uk|japscan.com|japscan.com.br|japscan.com.tr|japscan.de|japscan.es|japscan.fr|japscan.in|japscan.info|japscan.io|japscan.it|japscan.live|japscan.lol|japscan.me|japscan.net|japscan.nl|japscan.online|japscan.org|japscan.pl|japscan.pro|japscan.ru|japscan.site|japscan.to|japscan.top|japscan.tv|japscan.uk|japscan.us|japscan.ws|japscan.xyz
 *$script,redirect-rule=noop.js,domain=japscan.app|japscan.biz|japscan.br|japscan.cc|japscan.club|japscan.co|japscan.co.uk|japscan.com|japscan.com.br|japscan.com.tr|japscan.de|japscan.es|japscan.fr|japscan.in|japscan.info|japscan.io|japscan.it|japscan.live|japscan.lol|japscan.me|japscan.net|japscan.nl|japscan.online|japscan.org|japscan.pl|japscan.pro|japscan.ru|japscan.site|japscan.to|japscan.top|japscan.tv|japscan.uk|japscan.us|japscan.ws|japscan.xyz
@@ -329,6 +335,8 @@ aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, /dd133\.co
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(aeld, DOMContentLoaded, please_disable_adblock)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, /\;break\;case|adblock_message/)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(set, blurred, false)
+aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rpnt, script, '/^(?=[\s\S]*\bapp_vars\b[\s\S]*"captcha_type")/', '(()=>{if(self.captchaShort)return;captchaShort=1;["jquery/3.6.4/jquery","twitter-bootstrap/3.4.1/js/bootstrap","clipboard.js/2.0.11/clipboard"].forEach(s=>document.write("<script src=https://cdnjs.cloudflare.com/ajax/libs/"+s+".min.js><"+"/script>"));addEventListener("DOMContentLoaded",()=>{let J=jQuery,V=app_vars,Q=s=>document.querySelector(s),G=Q("#go-link"),C=Q("#captchaShortlink"),N=+V.counter_value,T;if(G&&Q("#timer"))T=setInterval(()=>{J("#timer").text(--N);if(N<1){clearInterval(T);J.ajax({type:"POST",dataType:"json",url:G.getAttribute("action"),data:J(G).serialize(),success(r){r.url?J("a.get-link").attr("href",r.url).removeClass("disabled").text(V.get_link):alert(r.message)}})}},1e3);else if(C&&V.captcha_type=="turnstile"){self.onloadTurnstileCallback=()=>turnstile.render(C,{sitekey:V.turnstile_site_key,callback(){Q("#link-view .btn-captcha").disabled=false}});T=document.createElement("script");T.src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onloadTurnstileCallback&render=explicit";document.head.append(T)}else if(T=Q("script[data-s],script[src*=\"/script.min.js\"]")){N=new XMLHttpRequest;N.open("GET",T.dataset.s||T.src,false);N.send();T=N.responseText;N=T.search(/var captchaShort;|window\.onload = function|var onloadTurnstileCallback/);if(N>0)(0,eval)(T.slice(N))}})})();')
+||shrinkearn.com^$script,important,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 pahe.plus##+js(disable-newtab-links)
 pahe.plus##+js(set, blurred, false)
 pahe.plus##+js(set, onclick, null)
